@@ -1,0 +1,1114 @@
+{
+  "name": "plastic-waste-by-country",
+  "title": "Plastic Waste by Country and Region",
+  "description": "How much plastic the world uses, throws away, recycles and loses to rivers and seas, by region, with projections to 2060. Only 9% of the 350 million tonnes of plastic waste in 2019 was recycled.",
+  "status": "structured",
+  "keywords": [
+    "plastic waste by country",
+    "plastic pollution",
+    "ocean plastic",
+    "plastic recycling rate",
+    "mismanaged plastic waste",
+    "plastic leakage to oceans",
+    "plastics use",
+    "plastic waste projections 2060",
+    "OECD Global Plastics Outlook"
+  ],
+  "licenses": [
+    {
+      "name": "OECD Terms and Conditions (Data)",
+      "path": "https://www.oecd.org/en/about/terms-conditions.html"
+    }
+  ],
+  "sources": [
+    {
+      "title": "OECD, Global Plastics Outlook: plastic waste, 1990-2019 (OECD Data Explorer dataflow OECD.ENV.EEI:DSD_PW@DF_PW) and projections to 2060 (DF_PW_P)",
+      "path": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PW@DF_PW/latest"
+    },
+    {
+      "title": "OECD, Global Plastics Outlook: plastic leakage, 1990-2019 (DSD_PL@DF_PL) and projections (DF_PL_P)",
+      "path": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PL@DF_PL/latest"
+    },
+    {
+      "title": "OECD, Global Plastics Outlook: plastics use, 1990-2019 (DSD_PU@DF_PU) and projections (DF_PU_P)",
+      "path": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PU@DF_PU/latest"
+    },
+    {
+      "title": "OECD, Global Plastics Outlook (2022) and Global Plastics Outlook: Policy Scenarios to 2060 (2022)",
+      "path": "https://doi.org/10.1787/de747aef-en"
+    },
+    {
+      "title": "OECD, Global Plastics Outlook: Policy Scenarios to 2060 (projections)",
+      "path": "https://doi.org/10.1787/aa1edf33-en"
+    },
+    {
+      "title": "OECD Data Explorer SDMX API (how the data were retrieved)",
+      "path": "https://sdmx.oecd.org/public/rest/"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-04"
+  },
+  "resources": [
+    {
+      "path": "data/plastic-waste.csv",
+      "name": "plastic-waste",
+      "title": "Plastic waste by end-of-life fate, by region, year and scenario",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "OECD region code: W for World or one of the 15 regions of OECD's ENV-Linkages model (CAN, USA, CHN and IND are single countries; the others are groups, see the README).",
+            "constraints": {
+              "enum": [
+                "W",
+                "CAN",
+                "USA",
+                "EUOECD",
+                "OECDA_O",
+                "OECDS",
+                "OECDEXEU",
+                "EUXOECD",
+                "ESXOECD_O",
+                "CHN",
+                "IND",
+                "A8",
+                "F98",
+                "F_O",
+                "O6",
+                "S_O"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region or country name as OECD gives it. 'World' for W."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year: 1990 to 2019 for estimates, 2019 to 2060 for projections."
+          },
+          {
+            "name": "scenario",
+            "type": "string",
+            "description": "historical = OECD estimate for 1990-2019. baseline = OECD's projection with no new policy, 2019-2060, for every region. global-ambition and region-action = OECD's two policy scenarios, World only. 2019 appears in both historical and baseline: the projection starts from a slightly revised 2019.",
+            "constraints": {
+              "enum": [
+                "historical",
+                "baseline",
+                "global-ambition",
+                "region-action"
+              ]
+            }
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "OECD = value copied from OECD. 'sum of OECD regions' = a World row for the historical estimates, which OECD publishes only by region; computed by adding the 15 regions.",
+            "constraints": {
+              "enum": [
+                "OECD",
+                "sum of OECD regions"
+              ]
+            }
+          },
+          {
+            "name": "total",
+            "type": "number",
+            "description": "Plastic waste generated. Historical: 2000-2019 (OECD gives no waste total before 2000). Equals the sum of the fates.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "recycled",
+            "type": "number",
+            "description": "Waste that ends up recycled, after sorting and processing losses (OECD fate REC). About 9% of the world total in 2019; about 15% is collected for recycling.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "incinerated",
+            "type": "number",
+            "description": "Waste incinerated (OECD fate INC). Blank for Other Africa 2000-2018, where OECD gives no figure and the other fates add up to the total within rounding (implying about zero).",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "landfilled",
+            "type": "number",
+            "description": "Waste landfilled (OECD fate LAN).",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "mismanaged_or_littered",
+            "type": "number",
+            "description": "Mismanaged plus littered waste: waste not collected or not disposed of in a controlled way. Historical = mismanaged + littered (computed). Projections: OECD's 'Mismanaged' value, whose fates add to the total only if it includes littered waste.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "mismanaged",
+            "type": "number",
+            "description": "Mismanaged waste (OECD fate MIS), historical only; littered waste is separate.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "littered",
+            "type": "number",
+            "description": "Littered waste (OECD fate LIT), historical only.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "collected_for_recycling",
+            "type": "number",
+            "description": "Plastic waste collected for recycling, before sorting losses (OECD measure PW_RECYCL). Historical only, 1990-2019.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "region_code",
+          "scenario",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/plastic-leakage.csv",
+      "name": "plastic-leakage",
+      "title": "Plastic leakage to the environment and to water, by region, year and scenario",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "OECD region code: W for World or one of the 15 regions of OECD's ENV-Linkages model (CAN, USA, CHN and IND are single countries; the others are groups, see the README).",
+            "constraints": {
+              "enum": [
+                "W",
+                "CAN",
+                "USA",
+                "EUOECD",
+                "OECDA_O",
+                "OECDS",
+                "OECDEXEU",
+                "EUXOECD",
+                "ESXOECD_O",
+                "CHN",
+                "IND",
+                "A8",
+                "F98",
+                "F_O",
+                "O6",
+                "S_O"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region or country name as OECD gives it. 'World' for W."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year: 1990 to 2019 for estimates, 2019 to 2060 for projections."
+          },
+          {
+            "name": "scenario",
+            "type": "string",
+            "description": "historical = OECD estimate for 1990-2019. baseline = OECD's projection with no new policy, 2019-2060, for every region. global-ambition and region-action = OECD's two policy scenarios, World only. 2019 appears in both historical and baseline: the projection starts from a slightly revised 2019.",
+            "constraints": {
+              "enum": [
+                "historical",
+                "baseline",
+                "global-ambition",
+                "region-action"
+              ]
+            }
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "OECD = value copied from OECD. 'sum of OECD regions' = a World row for the historical estimates, which OECD publishes only by region; computed by adding the 15 regions.",
+            "constraints": {
+              "enum": [
+                "OECD",
+                "sum of OECD regions"
+              ]
+            }
+          },
+          {
+            "name": "leakage_total",
+            "type": "number",
+            "description": "Plastic leaking into the environment, macroplastics plus microplastics. Projections only (2019-2060).",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "leakage_macro",
+            "type": "number",
+            "description": "Macroplastic leakage. Projections only.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "leakage_micro",
+            "type": "number",
+            "description": "Microplastic leakage (tyre wear, textiles, pellets, paint and the like). Projections only.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "leakage_mismanaged_littered_waste",
+            "type": "number",
+            "description": "Leakage from mismanaged and littered waste, labelled 'Total leakage to the environment' in OECD's historical file (1990-2019). The projection file reports macro- and microplastic leakage instead; the two files give 19.2 and 19.4 million tonnes for the world in 2019 (macro), and OECD does not state that they measure the same thing, so do not join them into one line without saying so.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "leakage_to_water",
+            "type": "number",
+            "description": "Plastic leaking from mismanaged waste and litter into rivers, lakes and the sea (OECD 'Plastic leakage to water'). Historical 2000-2019; World only in projections.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "transport_to_oceans",
+            "type": "number",
+            "description": "Plastic carried by rivers into the ocean in the year. Historical 2000-2019; World only in projections.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "stock_rivers_lakes",
+            "type": "number",
+            "description": "Accumulated stock of plastic in rivers and lakes at the end of the year. Historical 2000-2019. In regional projections OECD calls it 'freshwater' stock; the 2019 regional values add up to the World figure for rivers and lakes.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "stock_oceans",
+            "type": "number",
+            "description": "Accumulated stock of plastic in the oceans at the end of the year. Historical 2000-2019.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "region_code",
+          "scenario",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/plastics-use.csv",
+      "name": "plastics-use",
+      "title": "Plastics use by region, year and scenario",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "OECD region code: W for World or one of the 15 regions of OECD's ENV-Linkages model (CAN, USA, CHN and IND are single countries; the others are groups, see the README).",
+            "constraints": {
+              "enum": [
+                "W",
+                "CAN",
+                "USA",
+                "EUOECD",
+                "OECDA_O",
+                "OECDS",
+                "OECDEXEU",
+                "EUXOECD",
+                "ESXOECD_O",
+                "CHN",
+                "IND",
+                "A8",
+                "F98",
+                "F_O",
+                "O6",
+                "S_O"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region or country name as OECD gives it. 'World' for W."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year: 1990 to 2019 for estimates, 2019 to 2060 for projections."
+          },
+          {
+            "name": "scenario",
+            "type": "string",
+            "description": "historical = OECD estimate for 1990-2019. baseline = OECD's projection with no new policy, 2019-2060, for every region. global-ambition and region-action = OECD's two policy scenarios, World only. 2019 appears in both historical and baseline: the projection starts from a slightly revised 2019.",
+            "constraints": {
+              "enum": [
+                "historical",
+                "baseline",
+                "global-ambition",
+                "region-action"
+              ]
+            }
+          },
+          {
+            "name": "basis",
+            "type": "string",
+            "description": "OECD = value copied from OECD. 'sum of OECD regions' = a World row for the historical estimates, which OECD publishes only by region; computed by adding the 15 regions.",
+            "constraints": {
+              "enum": [
+                "OECD",
+                "sum of OECD regions"
+              ]
+            }
+          },
+          {
+            "name": "use",
+            "type": "number",
+            "description": "Plastics use (primary plastics plus recycled plastics put to use), 1990-2019 for estimates and 2019-2060 for projections.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "region_code",
+          "scenario",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/plastics-use-world-breakdown.csv",
+      "name": "plastics-use-world-breakdown",
+      "title": "World plastics use by polymer, application and primary or secondary",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "Calendar year."
+          },
+          {
+            "name": "scenario",
+            "type": "string",
+            "description": "historical, baseline, global-ambition or region-action (see plastics-use). Polymer and application have baseline projections only; primary/secondary has all three scenarios.",
+            "constraints": {
+              "enum": [
+                "historical",
+                "baseline",
+                "global-ambition",
+                "region-action"
+              ]
+            }
+          },
+          {
+            "name": "dimension",
+            "type": "string",
+            "description": "Which breakdown the row belongs to: polymer, application or type (primary or secondary plastics). Each dimension's categories add up to the World total in plastics-use.",
+            "constraints": {
+              "enum": [
+                "polymer",
+                "application",
+                "type"
+              ]
+            }
+          },
+          {
+            "name": "category_code",
+            "type": "string",
+            "description": "OECD code of the category."
+          },
+          {
+            "name": "category",
+            "type": "string",
+            "description": "OECD's category name."
+          },
+          {
+            "name": "use",
+            "type": "number",
+            "description": "Plastics use in the category.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "scenario",
+          "dimension",
+          "category_code",
+          "year"
+        ]
+      }
+    },
+    {
+      "path": "data/regions-2019.csv",
+      "name": "regions-2019",
+      "title": "The 15 regions in 2019, side by side",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "fields": [
+          {
+            "name": "region_code",
+            "type": "string",
+            "description": "OECD region code.",
+            "constraints": {
+              "enum": [
+                "CAN",
+                "USA",
+                "EUOECD",
+                "OECDA_O",
+                "OECDS",
+                "OECDEXEU",
+                "EUXOECD",
+                "ESXOECD_O",
+                "CHN",
+                "IND",
+                "A8",
+                "F98",
+                "F_O",
+                "O6",
+                "S_O"
+              ]
+            }
+          },
+          {
+            "name": "region",
+            "type": "string",
+            "description": "Region or country name as OECD gives it."
+          },
+          {
+            "name": "year",
+            "type": "integer",
+            "description": "2019, the latest estimate year."
+          },
+          {
+            "name": "use",
+            "type": "number",
+            "description": "Plastics use in 2019.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "waste",
+            "type": "number",
+            "description": "Plastic waste generated in 2019.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "recycled",
+            "type": "number",
+            "description": "Recycled waste.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "incinerated",
+            "type": "number",
+            "description": "Incinerated waste.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "landfilled",
+            "type": "number",
+            "description": "Landfilled waste.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "mismanaged_or_littered",
+            "type": "number",
+            "description": "Mismanaged plus littered waste.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "mismanaged_or_littered_share_pct",
+            "type": "number",
+            "description": "Mismanaged or littered waste as a percentage of the region's waste (computed).",
+            "unit": "percent",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "leakage_mismanaged_littered_waste",
+            "type": "number",
+            "description": "Leakage from mismanaged and littered waste, labelled 'Total leakage to the environment' in OECD's historical file (1990-2019). The projection file reports macro- and microplastic leakage instead; the two files give 19.2 and 19.4 million tonnes for the world in 2019 (macro), and OECD does not state that they measure the same thing, so do not join them into one line without saying so.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "leakage_to_water",
+            "type": "number",
+            "description": "Plastic leaking into rivers, lakes and the sea.",
+            "unit": "million tonnes",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ],
+        "primaryKey": [
+          "region_code"
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "world-plastic-waste",
+      "title": "World plastic waste, 2000 to 2060",
+      "resourceName": "plastic-waste",
+      "specType": "plot",
+      "description": "Plastic waste has more than doubled since 2000, from 156 to 353 million tonnes in 2019. OECD's baseline projection has it near 1,000 million tonnes by 2060; under its Global Ambition policy scenario it is about 680, with most of it recycled.",
+      "spec": {
+        "height": 400,
+        "marginLeft": 56,
+        "x": {
+          "tickFormat": "d",
+          "label": "Year"
+        },
+        "y": {
+          "tickFormat": ",d",
+          "grid": true,
+          "domain": [
+            0,
+            1100
+          ],
+          "label": "Million tonnes of plastic waste"
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 2019
+              }
+            ],
+            "x": "year",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "total",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "filter": [
+              {
+                "field": "region_code",
+                "eq": "W"
+              },
+              {
+                "field": "scenario",
+                "eq": "historical"
+              },
+              {
+                "field": "total",
+                "notNull": true
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "total",
+            "stroke": "#111827",
+            "filter": [
+              {
+                "field": "region_code",
+                "eq": "W"
+              },
+              {
+                "field": "scenario",
+                "eq": "historical"
+              },
+              {
+                "field": "total",
+                "notNull": true
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "total",
+            "stroke": "#111827",
+            "strokeDasharray": "4,4",
+            "filter": [
+              {
+                "field": "region_code",
+                "eq": "W"
+              },
+              {
+                "field": "scenario",
+                "eq": "baseline"
+              },
+              {
+                "field": "total",
+                "notNull": true
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "total",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "filter": [
+              {
+                "field": "region_code",
+                "eq": "W"
+              },
+              {
+                "field": "scenario",
+                "eq": "global-ambition"
+              },
+              {
+                "field": "total",
+                "notNull": true
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2019,
+                "v": 353,
+                "label": "2019: about 350"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -12,
+            "dx": -6,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2060,
+                "v": 1014,
+                "label": "2060 baseline: about 1,000"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2060,
+                "v": 679,
+                "label": "Global Ambition: about 680"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": 0,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    },
+    {
+      "name": "mismanaged-waste-by-region",
+      "title": "Mismanaged plastic waste by region, 2019",
+      "resourceName": "regions-2019",
+      "specType": "plot",
+      "description": "Plastic waste that is mismanaged or littered, in million tonnes. China, Other Asia and Other Africa account for half of the 79 million tonnes worldwide. In Other Africa it is 64% of the region's plastic waste, in the United States 4%.",
+      "spec": {
+        "height": 420,
+        "marginLeft": 210,
+        "x": {
+          "tickFormat": ",d",
+          "label": "Million tonnes, 2019",
+          "domain": [
+            0,
+            21
+          ]
+        },
+        "y": {
+          "grid": false
+        },
+        "marks": [
+          {
+            "type": "barX",
+            "x": "mismanaged_or_littered",
+            "y": "region",
+            "fill": "#111827",
+            "sort": "mismanaged_or_littered"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "region": "Canada",
+                "v": 0.474725,
+                "label": "0.5"
+              },
+              {
+                "region": "United States",
+                "v": 2.587695,
+                "label": "2.6"
+              },
+              {
+                "region": "European Union countries in OECD",
+                "v": 2.313658,
+                "label": "2.3"
+              },
+              {
+                "region": "Other OECD America",
+                "v": 2.377575,
+                "label": "2.4"
+              },
+              {
+                "region": "OECD Asia",
+                "v": 0.278673,
+                "label": "0.3"
+              },
+              {
+                "region": "Non-European Union countries in OECD Europe",
+                "v": 1.352447,
+                "label": "1.4"
+              },
+              {
+                "region": "European Union non-OECD countries",
+                "v": 0.263721,
+                "label": "0.3"
+              },
+              {
+                "region": "Other non-OECD Eurasia",
+                "v": 6.610657,
+                "label": "6.6"
+              },
+              {
+                "region": "China (People’s Republic of)",
+                "v": 17.702494,
+                "label": "17.7"
+              },
+              {
+                "region": "India",
+                "v": 8.558165,
+                "label": "8.6"
+              },
+              {
+                "region": "Latin America",
+                "v": 8.159869,
+                "label": "8.2"
+              },
+              {
+                "region": "Middle East and North Africa",
+                "v": 6.732529,
+                "label": "6.7"
+              },
+              {
+                "region": "Other Africa",
+                "v": 10.335598,
+                "label": "10.3"
+              },
+              {
+                "region": "Australia and New Zealand",
+                "v": 0.127853,
+                "label": "0.1"
+              },
+              {
+                "region": "Other Asia",
+                "v": 11.45402,
+                "label": "11.5"
+              }
+            ],
+            "x": "v",
+            "y": "region",
+            "text": "label",
+            "textAnchor": "start",
+            "dx": 4
+          }
+        ]
+      }
+    },
+    {
+      "name": "plastic-leakage-world",
+      "title": "Plastic leaking into the environment since 1990",
+      "resourceName": "plastic-leakage",
+      "specType": "plot",
+      "description": "OECD's estimate of plastic leaking from mismanaged and littered waste rose from 5 to 19 million tonnes between 1990 and 2019. Its projection of macroplastic leakage reaches 38 by 2060 on current policy, and about 1 under Global Ambition. Microplastics add 3 in 2019 (not drawn).",
+      "spec": {
+        "height": 400,
+        "marginLeft": 48,
+        "x": {
+          "tickFormat": "d",
+          "label": "Year"
+        },
+        "y": {
+          "tickFormat": ",d",
+          "grid": true,
+          "domain": [
+            0,
+            42
+          ],
+          "label": "Million tonnes leaking into the environment"
+        },
+        "marks": [
+          {
+            "type": "ruleX",
+            "staticData": [
+              {
+                "year": 2019
+              }
+            ],
+            "x": "year",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "tip": false
+          },
+          {
+            "type": "areaY",
+            "x": "year",
+            "y": "leakage_mismanaged_littered_waste",
+            "fill": "#111827",
+            "fillOpacity": 0.06,
+            "filter": [
+              {
+                "field": "region_code",
+                "eq": "W"
+              },
+              {
+                "field": "scenario",
+                "eq": "historical"
+              },
+              {
+                "field": "leakage_mismanaged_littered_waste",
+                "notNull": true
+              }
+            ],
+            "tip": false
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "leakage_mismanaged_littered_waste",
+            "stroke": "#111827",
+            "filter": [
+              {
+                "field": "region_code",
+                "eq": "W"
+              },
+              {
+                "field": "scenario",
+                "eq": "historical"
+              },
+              {
+                "field": "leakage_mismanaged_littered_waste",
+                "notNull": true
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "leakage_macro",
+            "stroke": "#111827",
+            "strokeDasharray": "4,4",
+            "filter": [
+              {
+                "field": "region_code",
+                "eq": "W"
+              },
+              {
+                "field": "scenario",
+                "eq": "baseline"
+              },
+              {
+                "field": "leakage_macro",
+                "notNull": true
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "line",
+            "x": "year",
+            "y": "leakage_macro",
+            "stroke": "#8b929d",
+            "strokeDasharray": "4,4",
+            "filter": [
+              {
+                "field": "region_code",
+                "eq": "W"
+              },
+              {
+                "field": "scenario",
+                "eq": "global-ambition"
+              },
+              {
+                "field": "leakage_macro",
+                "notNull": true
+              }
+            ],
+            "sort": "year"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 1990,
+                "v": 4.9,
+                "label": "1990: about 5"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -10,
+            "dx": 6,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2019,
+                "v": 19.2,
+                "label": "2019: about 19"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -12,
+            "dx": -6,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2060,
+                "v": 38.4,
+                "label": "2060 baseline: about 38"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": 0,
+            "textAnchor": "end"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "year": 2060,
+                "v": 1.2,
+                "label": "Global Ambition: about 1"
+              }
+            ],
+            "x": "year",
+            "y": "v",
+            "text": "label",
+            "dy": -8,
+            "dx": 0,
+            "textAnchor": "end"
+          }
+        ]
+      }
+    }
+  ]
+}

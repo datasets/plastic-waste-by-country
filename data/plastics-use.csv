@@ -1,0 +1,1237 @@
+region_code,region,year,scenario,basis,use
+W,World,1990,historical,OECD,129.887
+W,World,1991,historical,OECD,134.87
+W,World,1992,historical,OECD,143.569
+W,World,1993,historical,OECD,149.685
+W,World,1994,historical,OECD,164.447
+W,World,1995,historical,OECD,170.917
+W,World,1996,historical,OECD,183.44
+W,World,1997,historical,OECD,197.228
+W,World,1998,historical,OECD,206.397
+W,World,1999,historical,OECD,222.145
+W,World,2000,historical,OECD,234.008
+W,World,2001,historical,OECD,239.907
+W,World,2002,historical,OECD,255.48
+W,World,2003,historical,OECD,266.323
+W,World,2004,historical,OECD,283.508
+W,World,2005,historical,OECD,291.788
+W,World,2006,historical,OECD,310.465
+W,World,2007,historical,OECD,328.116
+W,World,2008,historical,OECD,312.909
+W,World,2009,historical,OECD,321.169
+W,World,2010,historical,OECD,348.88
+W,World,2011,historical,OECD,363.27
+W,World,2012,historical,OECD,377.301
+W,World,2013,historical,OECD,393.737
+W,World,2014,historical,OECD,401.032
+W,World,2015,historical,OECD,412.751
+W,World,2016,historical,OECD,419.97
+W,World,2017,historical,OECD,432.184
+W,World,2018,historical,OECD,446.2
+W,World,2019,historical,OECD,459.746
+W,World,2019,baseline,OECD,459.746
+W,World,2020,baseline,OECD,449.531
+W,World,2021,baseline,OECD,461.094
+W,World,2022,baseline,OECD,475.387
+W,World,2023,baseline,OECD,489.137
+W,World,2024,baseline,OECD,502.504
+W,World,2025,baseline,OECD,516.021
+W,World,2026,baseline,OECD,529.853
+W,World,2027,baseline,OECD,543.706
+W,World,2028,baseline,OECD,558.319
+W,World,2029,baseline,OECD,573.418
+W,World,2030,baseline,OECD,589.063
+W,World,2031,baseline,OECD,605.118
+W,World,2032,baseline,OECD,621.587
+W,World,2033,baseline,OECD,638.383
+W,World,2034,baseline,OECD,655.58
+W,World,2035,baseline,OECD,673.012
+W,World,2036,baseline,OECD,690.637
+W,World,2037,baseline,OECD,708.871
+W,World,2038,baseline,OECD,727.434
+W,World,2039,baseline,OECD,746.369
+W,World,2040,baseline,OECD,765.653
+W,World,2041,baseline,OECD,785.107
+W,World,2042,baseline,OECD,804.786
+W,World,2043,baseline,OECD,824.846
+W,World,2044,baseline,OECD,845.301
+W,World,2045,baseline,OECD,866.099
+W,World,2046,baseline,OECD,887.245
+W,World,2047,baseline,OECD,908.608
+W,World,2048,baseline,OECD,930.508
+W,World,2049,baseline,OECD,952.802
+W,World,2050,baseline,OECD,975.63
+W,World,2051,baseline,OECD,998.801
+W,World,2052,baseline,OECD,1022.427
+W,World,2053,baseline,OECD,1046.618
+W,World,2054,baseline,OECD,1071.278
+W,World,2055,baseline,OECD,1096.502
+W,World,2056,baseline,OECD,1122.099
+W,World,2057,baseline,OECD,1148.338
+W,World,2058,baseline,OECD,1175.081
+W,World,2059,baseline,OECD,1202.569
+W,World,2060,baseline,OECD,1230.627
+W,World,2019,global-ambition,OECD,459.746
+W,World,2020,global-ambition,OECD,449.531
+W,World,2021,global-ambition,OECD,461.094
+W,World,2022,global-ambition,OECD,467.061
+W,World,2023,global-ambition,OECD,463.093
+W,World,2024,global-ambition,OECD,459.117
+W,World,2025,global-ambition,OECD,455.545
+W,World,2026,global-ambition,OECD,452.446
+W,World,2027,global-ambition,OECD,449.374
+W,World,2028,global-ambition,OECD,446.983
+W,World,2029,global-ambition,OECD,444.929
+W,World,2030,global-ambition,OECD,443.179
+W,World,2031,global-ambition,OECD,452.923
+W,World,2032,global-ambition,OECD,462.879
+W,World,2033,global-ambition,OECD,472.981
+W,World,2034,global-ambition,OECD,483.298
+W,World,2035,global-ambition,OECD,493.695
+W,World,2036,global-ambition,OECD,504.168
+W,World,2037,global-ambition,OECD,515.017
+W,World,2038,global-ambition,OECD,526.044
+W,World,2039,global-ambition,OECD,537.268
+W,World,2040,global-ambition,OECD,548.682
+W,World,2041,global-ambition,OECD,560.277
+W,World,2042,global-ambition,OECD,571.983
+W,World,2043,global-ambition,OECD,583.928
+W,World,2044,global-ambition,OECD,596.109
+W,World,2045,global-ambition,OECD,608.489
+W,World,2046,global-ambition,OECD,621.093
+W,World,2047,global-ambition,OECD,633.814
+W,World,2048,global-ambition,OECD,646.88
+W,World,2049,global-ambition,OECD,660.228
+W,World,2050,global-ambition,OECD,673.989
+W,World,2051,global-ambition,OECD,687.898
+W,World,2052,global-ambition,OECD,702.143
+W,World,2053,global-ambition,OECD,716.694
+W,World,2054,global-ambition,OECD,731.565
+W,World,2055,global-ambition,OECD,746.824
+W,World,2056,global-ambition,OECD,762.31
+W,World,2057,global-ambition,OECD,778.237
+W,World,2058,global-ambition,OECD,794.3
+W,World,2059,global-ambition,OECD,810.614
+W,World,2060,global-ambition,OECD,827.145
+W,World,2019,region-action,OECD,459.746
+W,World,2020,region-action,OECD,449.531
+W,World,2021,region-action,OECD,461.094
+W,World,2022,region-action,OECD,473.082
+W,World,2023,region-action,OECD,483.412
+W,World,2024,region-action,OECD,493.29
+W,World,2025,region-action,OECD,503.249
+W,World,2026,region-action,OECD,513.454
+W,World,2027,region-action,OECD,523.582
+W,World,2028,region-action,OECD,534.391
+W,World,2029,region-action,OECD,545.588
+W,World,2030,region-action,OECD,557.216
+W,World,2031,region-action,OECD,567.95
+W,World,2032,region-action,OECD,578.947
+W,World,2033,region-action,OECD,590.116
+W,World,2034,region-action,OECD,601.489
+W,World,2035,region-action,OECD,612.954
+W,World,2036,region-action,OECD,624.446
+W,World,2037,region-action,OECD,636.351
+W,World,2038,region-action,OECD,648.407
+W,World,2039,region-action,OECD,660.64
+W,World,2040,region-action,OECD,673.035
+W,World,2041,region-action,OECD,687.568
+W,World,2042,region-action,OECD,702.219
+W,World,2043,region-action,OECD,717.138
+W,World,2044,region-action,OECD,732.326
+W,World,2045,region-action,OECD,747.724
+W,World,2046,region-action,OECD,763.45
+W,World,2047,region-action,OECD,779.292
+W,World,2048,region-action,OECD,795.517
+W,World,2049,region-action,OECD,812.032
+W,World,2050,region-action,OECD,828.98
+W,World,2051,region-action,OECD,846.129
+W,World,2052,region-action,OECD,863.615
+W,World,2053,region-action,OECD,881.506
+W,World,2054,region-action,OECD,899.819
+W,World,2055,region-action,OECD,918.55
+W,World,2056,region-action,OECD,937.555
+W,World,2057,region-action,OECD,957.052
+W,World,2058,region-action,OECD,976.946
+W,World,2059,region-action,OECD,997.457
+W,World,2060,region-action,OECD,1018.09
+CAN,Canada,1990,historical,OECD,3.6702
+CAN,Canada,1991,historical,OECD,3.7493
+CAN,Canada,1992,historical,OECD,3.9257
+CAN,Canada,1993,historical,OECD,4.0249
+CAN,Canada,1994,historical,OECD,4.3474
+CAN,Canada,1995,historical,OECD,4.4413
+CAN,Canada,1996,historical,OECD,4.6842
+CAN,Canada,1997,historical,OECD,4.9479
+CAN,Canada,1998,historical,OECD,5.0857
+CAN,Canada,1999,historical,OECD,5.3749
+CAN,Canada,2000,historical,OECD,5.5582
+CAN,Canada,2001,historical,OECD,5.5922
+CAN,Canada,2002,historical,OECD,5.8427
+CAN,Canada,2003,historical,OECD,5.9738
+CAN,Canada,2004,historical,OECD,6.2353
+CAN,Canada,2005,historical,OECD,6.2902
+CAN,Canada,2006,historical,OECD,6.558
+CAN,Canada,2007,historical,OECD,6.7888
+CAN,Canada,2008,historical,OECD,6.3391
+CAN,Canada,2009,historical,OECD,6.3683
+CAN,Canada,2010,historical,OECD,6.759
+CAN,Canada,2011,historical,OECD,6.8732
+CAN,Canada,2012,historical,OECD,6.9686
+CAN,Canada,2013,historical,OECD,7.0956
+CAN,Canada,2014,historical,OECD,7.0481
+CAN,Canada,2015,historical,OECD,7.0706
+CAN,Canada,2016,historical,OECD,6.9957
+CAN,Canada,2017,historical,OECD,7.2153
+CAN,Canada,2018,historical,OECD,7.371
+CAN,Canada,2019,historical,OECD,7.539
+CAN,Canada,2019,baseline,OECD,7.539
+CAN,Canada,2020,baseline,OECD,7.2458
+CAN,Canada,2021,baseline,OECD,7.3772
+CAN,Canada,2022,baseline,OECD,7.5839
+CAN,Canada,2023,baseline,OECD,7.7209
+CAN,Canada,2024,baseline,OECD,7.8605
+CAN,Canada,2025,baseline,OECD,7.98
+CAN,Canada,2026,baseline,OECD,8.1056
+CAN,Canada,2027,baseline,OECD,8.2252
+CAN,Canada,2028,baseline,OECD,8.3396
+CAN,Canada,2029,baseline,OECD,8.453
+CAN,Canada,2030,baseline,OECD,8.569
+CAN,Canada,2031,baseline,OECD,8.6842
+CAN,Canada,2032,baseline,OECD,8.8029
+CAN,Canada,2033,baseline,OECD,8.9245
+CAN,Canada,2034,baseline,OECD,9.0588
+CAN,Canada,2035,baseline,OECD,9.1978
+CAN,Canada,2036,baseline,OECD,9.3382
+CAN,Canada,2037,baseline,OECD,9.4867
+CAN,Canada,2038,baseline,OECD,9.6508
+CAN,Canada,2039,baseline,OECD,9.8278
+CAN,Canada,2040,baseline,OECD,10.018
+CAN,Canada,2041,baseline,OECD,10.2065
+CAN,Canada,2042,baseline,OECD,10.3995
+CAN,Canada,2043,baseline,OECD,10.5958
+CAN,Canada,2044,baseline,OECD,10.7935
+CAN,Canada,2045,baseline,OECD,10.9891
+CAN,Canada,2046,baseline,OECD,11.1851
+CAN,Canada,2047,baseline,OECD,11.3852
+CAN,Canada,2048,baseline,OECD,11.595
+CAN,Canada,2049,baseline,OECD,11.7936
+CAN,Canada,2050,baseline,OECD,11.9806
+CAN,Canada,2051,baseline,OECD,12.2059
+CAN,Canada,2052,baseline,OECD,12.4358
+CAN,Canada,2053,baseline,OECD,12.6687
+CAN,Canada,2054,baseline,OECD,12.9063
+CAN,Canada,2055,baseline,OECD,13.1469
+CAN,Canada,2056,baseline,OECD,13.393
+CAN,Canada,2057,baseline,OECD,13.6422
+CAN,Canada,2058,baseline,OECD,13.8969
+CAN,Canada,2059,baseline,OECD,14.1552
+CAN,Canada,2060,baseline,OECD,14.411
+USA,United States,1990,historical,OECD,41.9889
+USA,United States,1991,historical,OECD,42.84
+USA,United States,1992,historical,OECD,44.7974
+USA,United States,1993,historical,OECD,45.8691
+USA,United States,1994,historical,OECD,49.477
+USA,United States,1995,historical,OECD,50.4756
+USA,United States,1996,historical,OECD,53.1603
+USA,United States,1997,historical,OECD,56.0708
+USA,United States,1998,historical,OECD,57.5461
+USA,United States,1999,historical,OECD,60.7238
+USA,United States,2000,historical,OECD,62.6939
+USA,United States,2001,historical,OECD,62.9744
+USA,United States,2002,historical,OECD,65.6833
+USA,United States,2003,historical,OECD,67.0392
+USA,United States,2004,historical,OECD,69.8464
+USA,United States,2005,historical,OECD,70.3297
+USA,United States,2006,historical,OECD,73.1813
+USA,United States,2007,historical,OECD,75.6045
+USA,United States,2008,historical,OECD,70.4501
+USA,United States,2009,historical,OECD,70.6221
+USA,United States,2010,historical,OECD,74.7751
+USA,United States,2011,historical,OECD,75.8496
+USA,United States,2012,historical,OECD,76.7036
+USA,United States,2013,historical,OECD,77.8909
+USA,United States,2014,historical,OECD,77.1518
+USA,United States,2015,historical,OECD,77.1835
+USA,United States,2016,historical,OECD,77.8227
+USA,United States,2017,historical,OECD,79.8026
+USA,United States,2018,historical,OECD,82.4247
+USA,United States,2019,historical,OECD,84.3059
+USA,United States,2019,baseline,OECD,84.3059
+USA,United States,2020,baseline,OECD,80.7884
+USA,United States,2021,baseline,OECD,81.9355
+USA,United States,2022,baseline,OECD,84.7666
+USA,United States,2023,baseline,OECD,87.3797
+USA,United States,2024,baseline,OECD,88.7597
+USA,United States,2025,baseline,OECD,90.0236
+USA,United States,2026,baseline,OECD,91.285
+USA,United States,2027,baseline,OECD,92.5659
+USA,United States,2028,baseline,OECD,93.8829
+USA,United States,2029,baseline,OECD,95.2016
+USA,United States,2030,baseline,OECD,96.5566
+USA,United States,2031,baseline,OECD,97.9892
+USA,United States,2032,baseline,OECD,99.4573
+USA,United States,2033,baseline,OECD,100.9587
+USA,United States,2034,baseline,OECD,102.5235
+USA,United States,2035,baseline,OECD,104.1951
+USA,United States,2036,baseline,OECD,106.0034
+USA,United States,2037,baseline,OECD,107.8744
+USA,United States,2038,baseline,OECD,109.8205
+USA,United States,2039,baseline,OECD,111.8766
+USA,United States,2040,baseline,OECD,114.0255
+USA,United States,2041,baseline,OECD,116.1517
+USA,United States,2042,baseline,OECD,118.3195
+USA,United States,2043,baseline,OECD,120.5097
+USA,United States,2044,baseline,OECD,122.7502
+USA,United States,2045,baseline,OECD,125.0913
+USA,United States,2046,baseline,OECD,127.5025
+USA,United States,2047,baseline,OECD,129.9116
+USA,United States,2048,baseline,OECD,132.3958
+USA,United States,2049,baseline,OECD,134.9554
+USA,United States,2050,baseline,OECD,137.6112
+USA,United States,2051,baseline,OECD,140.2395
+USA,United States,2052,baseline,OECD,142.9143
+USA,United States,2053,baseline,OECD,145.6335
+USA,United States,2054,baseline,OECD,148.3997
+USA,United States,2055,baseline,OECD,151.2111
+USA,United States,2056,baseline,OECD,154.0733
+USA,United States,2057,baseline,OECD,156.9854
+USA,United States,2058,baseline,OECD,159.9518
+USA,United States,2059,baseline,OECD,162.9746
+USA,United States,2060,baseline,OECD,165.8957
+EUOECD,European Union countries in OECD,1990,historical,OECD,32.8194
+EUOECD,European Union countries in OECD,1991,historical,OECD,33.4454
+EUOECD,European Union countries in OECD,1992,historical,OECD,34.9293
+EUOECD,European Union countries in OECD,1993,historical,OECD,35.7164
+EUOECD,European Union countries in OECD,1994,historical,OECD,38.4694
+EUOECD,European Union countries in OECD,1995,historical,OECD,39.1844
+EUOECD,European Union countries in OECD,1996,historical,OECD,41.1993
+EUOECD,European Union countries in OECD,1997,historical,OECD,43.3769
+EUOECD,European Union countries in OECD,1998,historical,OECD,44.4327
+EUOECD,European Union countries in OECD,1999,historical,OECD,46.7901
+EUOECD,European Union countries in OECD,2000,historical,OECD,48.2022
+EUOECD,European Union countries in OECD,2001,historical,OECD,48.3047
+EUOECD,European Union countries in OECD,2002,historical,OECD,50.2569
+EUOECD,European Union countries in OECD,2003,historical,OECD,51.1577
+EUOECD,European Union countries in OECD,2004,historical,OECD,53.1486
+EUOECD,European Union countries in OECD,2005,historical,OECD,53.3543
+EUOECD,European Union countries in OECD,2006,historical,OECD,55.3383
+EUOECD,European Union countries in OECD,2007,historical,OECD,56.9738
+EUOECD,European Union countries in OECD,2008,historical,OECD,52.8945
+EUOECD,European Union countries in OECD,2009,historical,OECD,52.8157
+EUOECD,European Union countries in OECD,2010,historical,OECD,55.7507
+EUOECD,European Union countries in OECD,2011,historical,OECD,56.3662
+EUOECD,European Union countries in OECD,2012,historical,OECD,56.7996
+EUOECD,European Union countries in OECD,2013,historical,OECD,57.4599
+EUOECD,European Union countries in OECD,2014,historical,OECD,56.6822
+EUOECD,European Union countries in OECD,2015,historical,OECD,56.774
+EUOECD,European Union countries in OECD,2016,historical,OECD,58.4043
+EUOECD,European Union countries in OECD,2017,historical,OECD,60.7629
+EUOECD,European Union countries in OECD,2018,historical,OECD,62.4055
+EUOECD,European Union countries in OECD,2019,historical,OECD,63.6734
+EUOECD,European Union countries in OECD,2019,baseline,OECD,63.6734
+EUOECD,European Union countries in OECD,2020,baseline,OECD,62.2447
+EUOECD,European Union countries in OECD,2021,baseline,OECD,62.7511
+EUOECD,European Union countries in OECD,2022,baseline,OECD,63.2841
+EUOECD,European Union countries in OECD,2023,baseline,OECD,63.8872
+EUOECD,European Union countries in OECD,2024,baseline,OECD,64.616
+EUOECD,European Union countries in OECD,2025,baseline,OECD,65.4658
+EUOECD,European Union countries in OECD,2026,baseline,OECD,66.4195
+EUOECD,European Union countries in OECD,2027,baseline,OECD,67.3806
+EUOECD,European Union countries in OECD,2028,baseline,OECD,68.4432
+EUOECD,European Union countries in OECD,2029,baseline,OECD,69.562
+EUOECD,European Union countries in OECD,2030,baseline,OECD,70.722
+EUOECD,European Union countries in OECD,2031,baseline,OECD,71.9382
+EUOECD,European Union countries in OECD,2032,baseline,OECD,73.1656
+EUOECD,European Union countries in OECD,2033,baseline,OECD,74.4069
+EUOECD,European Union countries in OECD,2034,baseline,OECD,75.6864
+EUOECD,European Union countries in OECD,2035,baseline,OECD,76.9916
+EUOECD,European Union countries in OECD,2036,baseline,OECD,78.337
+EUOECD,European Union countries in OECD,2037,baseline,OECD,79.7027
+EUOECD,European Union countries in OECD,2038,baseline,OECD,81.1002
+EUOECD,European Union countries in OECD,2039,baseline,OECD,82.5447
+EUOECD,European Union countries in OECD,2040,baseline,OECD,84.029
+EUOECD,European Union countries in OECD,2041,baseline,OECD,85.5727
+EUOECD,European Union countries in OECD,2042,baseline,OECD,87.158
+EUOECD,European Union countries in OECD,2043,baseline,OECD,88.8118
+EUOECD,European Union countries in OECD,2044,baseline,OECD,90.5243
+EUOECD,European Union countries in OECD,2045,baseline,OECD,92.2708
+EUOECD,European Union countries in OECD,2046,baseline,OECD,94.0774
+EUOECD,European Union countries in OECD,2047,baseline,OECD,95.9141
+EUOECD,European Union countries in OECD,2048,baseline,OECD,97.8223
+EUOECD,European Union countries in OECD,2049,baseline,OECD,99.774
+EUOECD,European Union countries in OECD,2050,baseline,OECD,101.7944
+EUOECD,European Union countries in OECD,2051,baseline,OECD,103.8311
+EUOECD,European Union countries in OECD,2052,baseline,OECD,105.9149
+EUOECD,European Union countries in OECD,2053,baseline,OECD,108.0699
+EUOECD,European Union countries in OECD,2054,baseline,OECD,110.273
+EUOECD,European Union countries in OECD,2055,baseline,OECD,112.5595
+EUOECD,European Union countries in OECD,2056,baseline,OECD,114.8965
+EUOECD,European Union countries in OECD,2057,baseline,OECD,117.3261
+EUOECD,European Union countries in OECD,2058,baseline,OECD,119.8033
+EUOECD,European Union countries in OECD,2059,baseline,OECD,122.382
+EUOECD,European Union countries in OECD,2060,baseline,OECD,124.8904
+OECDA_O,Other OECD America,1990,historical,OECD,4.8443
+OECDA_O,Other OECD America,1991,historical,OECD,4.9913
+OECDA_O,Other OECD America,1992,historical,OECD,5.2719
+OECDA_O,Other OECD America,1993,historical,OECD,5.4536
+OECDA_O,Other OECD America,1994,historical,OECD,5.9444
+OECDA_O,Other OECD America,1995,historical,OECD,6.1295
+OECDA_O,Other OECD America,1996,historical,OECD,6.5263
+OECDA_O,Other OECD America,1997,historical,OECD,6.9609
+OECDA_O,Other OECD America,1998,historical,OECD,7.226
+OECDA_O,Other OECD America,1999,historical,OECD,7.7145
+OECDA_O,Other OECD America,2000,historical,OECD,8.0605
+OECDA_O,Other OECD America,2001,historical,OECD,8.1962
+OECDA_O,Other OECD America,2002,historical,OECD,8.6565
+OECDA_O,Other OECD America,2003,historical,OECD,8.9493
+OECDA_O,Other OECD America,2004,historical,OECD,9.4476
+OECDA_O,Other OECD America,2005,historical,OECD,9.6422
+OECDA_O,Other OECD America,2006,historical,OECD,10.1731
+OECDA_O,Other OECD America,2007,historical,OECD,10.6604
+OECDA_O,Other OECD America,2008,historical,OECD,10.0797
+OECDA_O,Other OECD America,2009,historical,OECD,10.2571
+OECDA_O,Other OECD America,2010,historical,OECD,11.0207
+OECDA_O,Other OECD America,2011,historical,OECD,11.3493
+OECDA_O,Other OECD America,2012,historical,OECD,11.6574
+OECDA_O,Other OECD America,2013,historical,OECD,12.0298
+OECDA_O,Other OECD America,2014,historical,OECD,12.1154
+OECDA_O,Other OECD America,2015,historical,OECD,12.393
+OECDA_O,Other OECD America,2016,historical,OECD,12.4843
+OECDA_O,Other OECD America,2017,historical,OECD,12.5225
+OECDA_O,Other OECD America,2018,historical,OECD,12.8097
+OECDA_O,Other OECD America,2019,historical,OECD,13.1231
+OECDA_O,Other OECD America,2019,baseline,OECD,13.1231
+OECDA_O,Other OECD America,2020,baseline,OECD,12.9858
+OECDA_O,Other OECD America,2021,baseline,OECD,13.1076
+OECDA_O,Other OECD America,2022,baseline,OECD,13.3971
+OECDA_O,Other OECD America,2023,baseline,OECD,13.6488
+OECDA_O,Other OECD America,2024,baseline,OECD,13.9386
+OECDA_O,Other OECD America,2025,baseline,OECD,14.2469
+OECDA_O,Other OECD America,2026,baseline,OECD,14.563
+OECDA_O,Other OECD America,2027,baseline,OECD,14.8668
+OECDA_O,Other OECD America,2028,baseline,OECD,15.2016
+OECDA_O,Other OECD America,2029,baseline,OECD,15.5357
+OECDA_O,Other OECD America,2030,baseline,OECD,15.8863
+OECDA_O,Other OECD America,2031,baseline,OECD,16.2521
+OECDA_O,Other OECD America,2032,baseline,OECD,16.6265
+OECDA_O,Other OECD America,2033,baseline,OECD,17.0044
+OECDA_O,Other OECD America,2034,baseline,OECD,17.4059
+OECDA_O,Other OECD America,2035,baseline,OECD,17.7985
+OECDA_O,Other OECD America,2036,baseline,OECD,18.211
+OECDA_O,Other OECD America,2037,baseline,OECD,18.6339
+OECDA_O,Other OECD America,2038,baseline,OECD,19.059
+OECDA_O,Other OECD America,2039,baseline,OECD,19.4905
+OECDA_O,Other OECD America,2040,baseline,OECD,19.9367
+OECDA_O,Other OECD America,2041,baseline,OECD,20.3871
+OECDA_O,Other OECD America,2042,baseline,OECD,20.8502
+OECDA_O,Other OECD America,2043,baseline,OECD,21.317
+OECDA_O,Other OECD America,2044,baseline,OECD,21.7873
+OECDA_O,Other OECD America,2045,baseline,OECD,22.2562
+OECDA_O,Other OECD America,2046,baseline,OECD,22.7277
+OECDA_O,Other OECD America,2047,baseline,OECD,23.1963
+OECDA_O,Other OECD America,2048,baseline,OECD,23.6768
+OECDA_O,Other OECD America,2049,baseline,OECD,24.1574
+OECDA_O,Other OECD America,2050,baseline,OECD,24.6457
+OECDA_O,Other OECD America,2051,baseline,OECD,25.1074
+OECDA_O,Other OECD America,2052,baseline,OECD,25.5693
+OECDA_O,Other OECD America,2053,baseline,OECD,26.0295
+OECDA_O,Other OECD America,2054,baseline,OECD,26.4891
+OECDA_O,Other OECD America,2055,baseline,OECD,26.9462
+OECDA_O,Other OECD America,2056,baseline,OECD,27.4037
+OECDA_O,Other OECD America,2057,baseline,OECD,27.8606
+OECDA_O,Other OECD America,2058,baseline,OECD,28.3201
+OECDA_O,Other OECD America,2059,baseline,OECD,28.7815
+OECDA_O,Other OECD America,2060,baseline,OECD,29.251
+OECDS,OECD Asia,1990,historical,OECD,5.9317
+OECDS,OECD Asia,1991,historical,OECD,6.1393
+OECDS,OECD Asia,1992,historical,OECD,6.514
+OECDS,OECD Asia,1993,historical,OECD,6.7695
+OECDS,OECD Asia,1994,historical,OECD,7.4129
+OECDS,OECD Asia,1995,historical,OECD,7.6795
+OECDS,OECD Asia,1996,historical,OECD,8.2153
+OECDS,OECD Asia,1997,historical,OECD,8.8041
+OECDS,OECD Asia,1998,historical,OECD,9.1834
+OECDS,OECD Asia,1999,historical,OECD,9.8519
+OECDS,OECD Asia,2000,historical,OECD,10.3442
+OECDS,OECD Asia,2001,historical,OECD,10.5704
+OECDS,OECD Asia,2002,historical,OECD,11.2198
+OECDS,OECD Asia,2003,historical,OECD,11.6578
+OECDS,OECD Asia,2004,historical,OECD,12.3695
+OECDS,OECD Asia,2005,historical,OECD,12.6892
+OECDS,OECD Asia,2006,historical,OECD,13.4573
+OECDS,OECD Asia,2007,historical,OECD,14.1758
+OECDS,OECD Asia,2008,historical,OECD,13.4746
+OECDS,OECD Asia,2009,historical,OECD,13.785
+OECDS,OECD Asia,2010,historical,OECD,14.8574
+OECDS,OECD Asia,2011,historical,OECD,15.349
+OECDS,OECD Asia,2012,historical,OECD,15.8164
+OECDS,OECD Asia,2013,historical,OECD,16.3751
+OECDS,OECD Asia,2014,historical,OECD,16.5464
+OECDS,OECD Asia,2015,historical,OECD,17.0449
+OECDS,OECD Asia,2016,historical,OECD,17.3639
+OECDS,OECD Asia,2017,historical,OECD,17.7941
+OECDS,OECD Asia,2018,historical,OECD,17.954
+OECDS,OECD Asia,2019,historical,OECD,18.2069
+OECDS,OECD Asia,2019,baseline,OECD,18.2069
+OECDS,OECD Asia,2020,baseline,OECD,17.8576
+OECDS,OECD Asia,2021,baseline,OECD,18.0587
+OECDS,OECD Asia,2022,baseline,OECD,18.2228
+OECDS,OECD Asia,2023,baseline,OECD,18.4329
+OECDS,OECD Asia,2024,baseline,OECD,18.6778
+OECDS,OECD Asia,2025,baseline,OECD,18.9588
+OECDS,OECD Asia,2026,baseline,OECD,19.2643
+OECDS,OECD Asia,2027,baseline,OECD,19.5806
+OECDS,OECD Asia,2028,baseline,OECD,19.9183
+OECDS,OECD Asia,2029,baseline,OECD,20.2632
+OECDS,OECD Asia,2030,baseline,OECD,20.6098
+OECDS,OECD Asia,2031,baseline,OECD,20.9796
+OECDS,OECD Asia,2032,baseline,OECD,21.3558
+OECDS,OECD Asia,2033,baseline,OECD,21.7444
+OECDS,OECD Asia,2034,baseline,OECD,22.1346
+OECDS,OECD Asia,2035,baseline,OECD,22.5363
+OECDS,OECD Asia,2036,baseline,OECD,22.9398
+OECDS,OECD Asia,2037,baseline,OECD,23.3467
+OECDS,OECD Asia,2038,baseline,OECD,23.756
+OECDS,OECD Asia,2039,baseline,OECD,24.1544
+OECDS,OECD Asia,2040,baseline,OECD,24.5506
+OECDS,OECD Asia,2041,baseline,OECD,24.9419
+OECDS,OECD Asia,2042,baseline,OECD,25.3282
+OECDS,OECD Asia,2043,baseline,OECD,25.7099
+OECDS,OECD Asia,2044,baseline,OECD,26.0794
+OECDS,OECD Asia,2045,baseline,OECD,26.4463
+OECDS,OECD Asia,2046,baseline,OECD,26.803
+OECDS,OECD Asia,2047,baseline,OECD,27.1668
+OECDS,OECD Asia,2048,baseline,OECD,27.5258
+OECDS,OECD Asia,2049,baseline,OECD,27.8832
+OECDS,OECD Asia,2050,baseline,OECD,28.2495
+OECDS,OECD Asia,2051,baseline,OECD,28.6428
+OECDS,OECD Asia,2052,baseline,OECD,29.0514
+OECDS,OECD Asia,2053,baseline,OECD,29.4687
+OECDS,OECD Asia,2054,baseline,OECD,29.9011
+OECDS,OECD Asia,2055,baseline,OECD,30.3394
+OECDS,OECD Asia,2056,baseline,OECD,30.7912
+OECDS,OECD Asia,2057,baseline,OECD,31.2446
+OECDS,OECD Asia,2058,baseline,OECD,31.7116
+OECDS,OECD Asia,2059,baseline,OECD,32.182
+OECDS,OECD Asia,2060,baseline,OECD,32.6089
+OECDEXEU,Non-European Union countries in OECD Europe,1990,historical,OECD,8.1322
+OECDEXEU,Non-European Union countries in OECD Europe,1991,historical,OECD,8.3541
+OECDEXEU,Non-European Union countries in OECD Europe,1992,historical,OECD,8.7973
+OECDEXEU,Non-European Union countries in OECD Europe,1993,historical,OECD,9.0727
+OECDEXEU,Non-European Union countries in OECD Europe,1994,historical,OECD,9.8586
+OECDEXEU,Non-European Union countries in OECD Europe,1995,historical,OECD,10.1337
+OECDEXEU,Non-European Union countries in OECD Europe,1996,historical,OECD,10.7554
+OECDEXEU,Non-European Union countries in OECD Europe,1997,historical,OECD,11.4345
+OECDEXEU,Non-European Union countries in OECD Europe,1998,historical,OECD,11.8311
+OECDEXEU,Non-European Union countries in OECD Europe,1999,historical,OECD,12.589
+OECDEXEU,Non-European Union countries in OECD Europe,2000,historical,OECD,13.1092
+OECDEXEU,Non-European Union countries in OECD Europe,2001,historical,OECD,13.2841
+OECDEXEU,Non-European Union countries in OECD Europe,2002,historical,OECD,13.9813
+OECDEXEU,Non-European Union countries in OECD Europe,2003,historical,OECD,14.4032
+OECDEXEU,Non-European Union countries in OECD Europe,2004,historical,OECD,15.1504
+OECDEXEU,Non-European Union countries in OECD Europe,2005,historical,OECD,15.406
+OECDEXEU,Non-European Union countries in OECD Europe,2006,historical,OECD,16.1939
+OECDEXEU,Non-European Union countries in OECD Europe,2007,historical,OECD,16.9056
+OECDEXEU,Non-European Union countries in OECD Europe,2008,historical,OECD,15.9235
+OECDEXEU,Non-European Union countries in OECD Europe,2009,historical,OECD,16.1405
+OECDEXEU,Non-European Union countries in OECD Europe,2010,historical,OECD,17.2742
+OECDEXEU,Non-European Union countries in OECD Europe,2011,historical,OECD,17.7183
+OECDEXEU,Non-European Union countries in OECD Europe,2012,historical,OECD,18.1252
+OECDEXEU,Non-European Union countries in OECD Europe,2013,historical,OECD,18.6266
+OECDEXEU,Non-European Union countries in OECD Europe,2014,historical,OECD,18.6795
+OECDEXEU,Non-European Union countries in OECD Europe,2015,historical,OECD,19.045
+OECDEXEU,Non-European Union countries in OECD Europe,2016,historical,OECD,19.5695
+OECDEXEU,Non-European Union countries in OECD Europe,2017,historical,OECD,20.3318
+OECDEXEU,Non-European Union countries in OECD Europe,2018,historical,OECD,20.8772
+OECDEXEU,Non-European Union countries in OECD Europe,2019,historical,OECD,21.3707
+OECDEXEU,Non-European Union countries in OECD Europe,2019,baseline,OECD,21.3707
+OECDEXEU,Non-European Union countries in OECD Europe,2020,baseline,OECD,21.1534
+OECDEXEU,Non-European Union countries in OECD Europe,2021,baseline,OECD,21.8875
+OECDEXEU,Non-European Union countries in OECD Europe,2022,baseline,OECD,22.4182
+OECDEXEU,Non-European Union countries in OECD Europe,2023,baseline,OECD,22.8924
+OECDEXEU,Non-European Union countries in OECD Europe,2024,baseline,OECD,23.4682
+OECDEXEU,Non-European Union countries in OECD Europe,2025,baseline,OECD,24.0718
+OECDEXEU,Non-European Union countries in OECD Europe,2026,baseline,OECD,24.6871
+OECDEXEU,Non-European Union countries in OECD Europe,2027,baseline,OECD,25.3378
+OECDEXEU,Non-European Union countries in OECD Europe,2028,baseline,OECD,26.0103
+OECDEXEU,Non-European Union countries in OECD Europe,2029,baseline,OECD,26.698
+OECDEXEU,Non-European Union countries in OECD Europe,2030,baseline,OECD,27.4003
+OECDEXEU,Non-European Union countries in OECD Europe,2031,baseline,OECD,28.1224
+OECDEXEU,Non-European Union countries in OECD Europe,2032,baseline,OECD,28.8579
+OECDEXEU,Non-European Union countries in OECD Europe,2033,baseline,OECD,29.6052
+OECDEXEU,Non-European Union countries in OECD Europe,2034,baseline,OECD,30.3657
+OECDEXEU,Non-European Union countries in OECD Europe,2035,baseline,OECD,31.149
+OECDEXEU,Non-European Union countries in OECD Europe,2036,baseline,OECD,31.9706
+OECDEXEU,Non-European Union countries in OECD Europe,2037,baseline,OECD,32.8056
+OECDEXEU,Non-European Union countries in OECD Europe,2038,baseline,OECD,33.6625
+OECDEXEU,Non-European Union countries in OECD Europe,2039,baseline,OECD,34.5488
+OECDEXEU,Non-European Union countries in OECD Europe,2040,baseline,OECD,35.4577
+OECDEXEU,Non-European Union countries in OECD Europe,2041,baseline,OECD,36.3736
+OECDEXEU,Non-European Union countries in OECD Europe,2042,baseline,OECD,37.3155
+OECDEXEU,Non-European Union countries in OECD Europe,2043,baseline,OECD,38.2795
+OECDEXEU,Non-European Union countries in OECD Europe,2044,baseline,OECD,39.2659
+OECDEXEU,Non-European Union countries in OECD Europe,2045,baseline,OECD,40.2724
+OECDEXEU,Non-European Union countries in OECD Europe,2046,baseline,OECD,41.2985
+OECDEXEU,Non-European Union countries in OECD Europe,2047,baseline,OECD,42.3401
+OECDEXEU,Non-European Union countries in OECD Europe,2048,baseline,OECD,43.4016
+OECDEXEU,Non-European Union countries in OECD Europe,2049,baseline,OECD,44.4751
+OECDEXEU,Non-European Union countries in OECD Europe,2050,baseline,OECD,45.57
+OECDEXEU,Non-European Union countries in OECD Europe,2051,baseline,OECD,46.6744
+OECDEXEU,Non-European Union countries in OECD Europe,2052,baseline,OECD,47.7964
+OECDEXEU,Non-European Union countries in OECD Europe,2053,baseline,OECD,48.9319
+OECDEXEU,Non-European Union countries in OECD Europe,2054,baseline,OECD,50.0882
+OECDEXEU,Non-European Union countries in OECD Europe,2055,baseline,OECD,51.2623
+OECDEXEU,Non-European Union countries in OECD Europe,2056,baseline,OECD,52.4652
+OECDEXEU,Non-European Union countries in OECD Europe,2057,baseline,OECD,53.6909
+OECDEXEU,Non-European Union countries in OECD Europe,2058,baseline,OECD,54.949
+OECDEXEU,Non-European Union countries in OECD Europe,2059,baseline,OECD,56.2336
+OECDEXEU,Non-European Union countries in OECD Europe,2060,baseline,OECD,57.5282
+EUXOECD,European Union non-OECD countries,1990,historical,OECD,1.154
+EUXOECD,European Union non-OECD countries,1991,historical,OECD,1.1866
+EUXOECD,European Union non-OECD countries,1992,historical,OECD,1.2507
+EUXOECD,European Union non-OECD countries,1993,historical,OECD,1.2911
+EUXOECD,European Union non-OECD countries,1994,historical,OECD,1.4043
+EUXOECD,European Union non-OECD countries,1995,historical,OECD,1.445
+EUXOECD,European Union non-OECD countries,1996,historical,OECD,1.5352
+EUXOECD,European Union non-OECD countries,1997,historical,OECD,1.6339
+EUXOECD,European Union non-OECD countries,1998,historical,OECD,1.6924
+EUXOECD,European Union non-OECD countries,1999,historical,OECD,1.8028
+EUXOECD,European Union non-OECD countries,2000,historical,OECD,1.8795
+EUXOECD,European Union non-OECD countries,2001,historical,OECD,1.9068
+EUXOECD,European Union non-OECD countries,2002,historical,OECD,2.0093
+EUXOECD,European Union non-OECD countries,2003,historical,OECD,2.0724
+EUXOECD,European Union non-OECD countries,2004,historical,OECD,2.1827
+EUXOECD,European Union non-OECD countries,2005,historical,OECD,2.2224
+EUXOECD,European Union non-OECD countries,2006,historical,OECD,2.3391
+EUXOECD,European Union non-OECD countries,2007,historical,OECD,2.4452
+EUXOECD,European Union non-OECD countries,2008,historical,OECD,2.3063
+EUXOECD,European Union non-OECD countries,2009,historical,OECD,2.3411
+EUXOECD,European Union non-OECD countries,2010,historical,OECD,2.5169
+EUXOECD,European Union non-OECD countries,2011,historical,OECD,2.5936
+EUXOECD,European Union non-OECD countries,2012,historical,OECD,2.6658
+EUXOECD,European Union non-OECD countries,2013,historical,OECD,2.7529
+EUXOECD,European Union non-OECD countries,2014,historical,OECD,2.7744
+EUXOECD,European Union non-OECD countries,2015,historical,OECD,2.8177
+EUXOECD,European Union non-OECD countries,2016,historical,OECD,2.9695
+EUXOECD,European Union non-OECD countries,2017,historical,OECD,3.1411
+EUXOECD,European Union non-OECD countries,2018,historical,OECD,3.2383
+EUXOECD,European Union non-OECD countries,2019,historical,OECD,3.3225
+EUXOECD,European Union non-OECD countries,2019,baseline,OECD,3.3225
+EUXOECD,European Union non-OECD countries,2020,baseline,OECD,3.3968
+EUXOECD,European Union non-OECD countries,2021,baseline,OECD,3.3973
+EUXOECD,European Union non-OECD countries,2022,baseline,OECD,3.4033
+EUXOECD,European Union non-OECD countries,2023,baseline,OECD,3.488
+EUXOECD,European Union non-OECD countries,2024,baseline,OECD,3.5675
+EUXOECD,European Union non-OECD countries,2025,baseline,OECD,3.6518
+EUXOECD,European Union non-OECD countries,2026,baseline,OECD,3.7318
+EUXOECD,European Union non-OECD countries,2027,baseline,OECD,3.8117
+EUXOECD,European Union non-OECD countries,2028,baseline,OECD,3.8947
+EUXOECD,European Union non-OECD countries,2029,baseline,OECD,3.9793
+EUXOECD,European Union non-OECD countries,2030,baseline,OECD,4.0641
+EUXOECD,European Union non-OECD countries,2031,baseline,OECD,4.1543
+EUXOECD,European Union non-OECD countries,2032,baseline,OECD,4.2409
+EUXOECD,European Union non-OECD countries,2033,baseline,OECD,4.3291
+EUXOECD,European Union non-OECD countries,2034,baseline,OECD,4.4156
+EUXOECD,European Union non-OECD countries,2035,baseline,OECD,4.503
+EUXOECD,European Union non-OECD countries,2036,baseline,OECD,4.5901
+EUXOECD,European Union non-OECD countries,2037,baseline,OECD,4.6826
+EUXOECD,European Union non-OECD countries,2038,baseline,OECD,4.7764
+EUXOECD,European Union non-OECD countries,2039,baseline,OECD,4.874
+EUXOECD,European Union non-OECD countries,2040,baseline,OECD,4.9733
+EUXOECD,European Union non-OECD countries,2041,baseline,OECD,5.0851
+EUXOECD,European Union non-OECD countries,2042,baseline,OECD,5.2006
+EUXOECD,European Union non-OECD countries,2043,baseline,OECD,5.3201
+EUXOECD,European Union non-OECD countries,2044,baseline,OECD,5.4425
+EUXOECD,European Union non-OECD countries,2045,baseline,OECD,5.5663
+EUXOECD,European Union non-OECD countries,2046,baseline,OECD,5.6876
+EUXOECD,European Union non-OECD countries,2047,baseline,OECD,5.8095
+EUXOECD,European Union non-OECD countries,2048,baseline,OECD,5.932
+EUXOECD,European Union non-OECD countries,2049,baseline,OECD,6.0529
+EUXOECD,European Union non-OECD countries,2050,baseline,OECD,6.1774
+EUXOECD,European Union non-OECD countries,2051,baseline,OECD,6.3022
+EUXOECD,European Union non-OECD countries,2052,baseline,OECD,6.4271
+EUXOECD,European Union non-OECD countries,2053,baseline,OECD,6.553
+EUXOECD,European Union non-OECD countries,2054,baseline,OECD,6.6802
+EUXOECD,European Union non-OECD countries,2055,baseline,OECD,6.8082
+EUXOECD,European Union non-OECD countries,2056,baseline,OECD,6.9326
+EUXOECD,European Union non-OECD countries,2057,baseline,OECD,7.0575
+EUXOECD,European Union non-OECD countries,2058,baseline,OECD,7.1829
+EUXOECD,European Union non-OECD countries,2059,baseline,OECD,7.3101
+EUXOECD,European Union non-OECD countries,2060,baseline,OECD,7.4383
+ESXOECD_O,Other non-OECD Eurasia,1990,historical,OECD,5.4695
+ESXOECD_O,Other non-OECD Eurasia,1991,historical,OECD,5.7402
+ESXOECD_O,Other non-OECD Eurasia,1992,historical,OECD,6.175
+ESXOECD_O,Other non-OECD Eurasia,1993,historical,OECD,6.5052
+ESXOECD_O,Other non-OECD Eurasia,1994,historical,OECD,7.2201
+ESXOECD_O,Other non-OECD Eurasia,1995,historical,OECD,7.5801
+ESXOECD_O,Other non-OECD Eurasia,1996,historical,OECD,8.2166
+ESXOECD_O,Other non-OECD Eurasia,1997,historical,OECD,8.9212
+ESXOECD_O,Other non-OECD Eurasia,1998,historical,OECD,9.4266
+ESXOECD_O,Other non-OECD Eurasia,1999,historical,OECD,10.2429
+ESXOECD_O,Other non-OECD Eurasia,2000,historical,OECD,10.8919
+ESXOECD_O,Other non-OECD Eurasia,2001,historical,OECD,11.2705
+ESXOECD_O,Other non-OECD Eurasia,2002,historical,OECD,12.1125
+ESXOECD_O,Other non-OECD Eurasia,2003,historical,OECD,12.7412
+ESXOECD_O,Other non-OECD Eurasia,2004,historical,OECD,13.6849
+ESXOECD_O,Other non-OECD Eurasia,2005,historical,OECD,14.2092
+ESXOECD_O,Other non-OECD Eurasia,2006,historical,OECD,15.2508
+ESXOECD_O,Other non-OECD Eurasia,2007,historical,OECD,16.2569
+ESXOECD_O,Other non-OECD Eurasia,2008,historical,OECD,15.6355
+ESXOECD_O,Other non-OECD Eurasia,2009,historical,OECD,16.1832
+ESXOECD_O,Other non-OECD Eurasia,2010,historical,OECD,17.5956
+ESXOECD_O,Other non-OECD Eurasia,2011,historical,OECD,18.3379
+ESXOECD_O,Other non-OECD Eurasia,2012,historical,OECD,19.0634
+ESXOECD_O,Other non-OECD Eurasia,2013,historical,OECD,19.9116
+ESXOECD_O,Other non-OECD Eurasia,2014,historical,OECD,20.2985
+ESXOECD_O,Other non-OECD Eurasia,2015,historical,OECD,21.1734
+ESXOECD_O,Other non-OECD Eurasia,2016,historical,OECD,20.4401
+ESXOECD_O,Other non-OECD Eurasia,2017,historical,OECD,20.3527
+ESXOECD_O,Other non-OECD Eurasia,2018,historical,OECD,20.8503
+ESXOECD_O,Other non-OECD Eurasia,2019,historical,OECD,20.9538
+ESXOECD_O,Other non-OECD Eurasia,2019,baseline,OECD,20.9538
+ESXOECD_O,Other non-OECD Eurasia,2020,baseline,OECD,19.2103
+ESXOECD_O,Other non-OECD Eurasia,2021,baseline,OECD,19.2844
+ESXOECD_O,Other non-OECD Eurasia,2022,baseline,OECD,19.549
+ESXOECD_O,Other non-OECD Eurasia,2023,baseline,OECD,19.7007
+ESXOECD_O,Other non-OECD Eurasia,2024,baseline,OECD,19.839
+ESXOECD_O,Other non-OECD Eurasia,2025,baseline,OECD,19.9924
+ESXOECD_O,Other non-OECD Eurasia,2026,baseline,OECD,20.189
+ESXOECD_O,Other non-OECD Eurasia,2027,baseline,OECD,20.3664
+ESXOECD_O,Other non-OECD Eurasia,2028,baseline,OECD,20.6298
+ESXOECD_O,Other non-OECD Eurasia,2029,baseline,OECD,20.9297
+ESXOECD_O,Other non-OECD Eurasia,2030,baseline,OECD,21.3121
+ESXOECD_O,Other non-OECD Eurasia,2031,baseline,OECD,21.6631
+ESXOECD_O,Other non-OECD Eurasia,2032,baseline,OECD,22.076
+ESXOECD_O,Other non-OECD Eurasia,2033,baseline,OECD,22.5159
+ESXOECD_O,Other non-OECD Eurasia,2034,baseline,OECD,23.0227
+ESXOECD_O,Other non-OECD Eurasia,2035,baseline,OECD,23.5224
+ESXOECD_O,Other non-OECD Eurasia,2036,baseline,OECD,23.9887
+ESXOECD_O,Other non-OECD Eurasia,2037,baseline,OECD,24.5085
+ESXOECD_O,Other non-OECD Eurasia,2038,baseline,OECD,25.0495
+ESXOECD_O,Other non-OECD Eurasia,2039,baseline,OECD,25.5459
+ESXOECD_O,Other non-OECD Eurasia,2040,baseline,OECD,26.0455
+ESXOECD_O,Other non-OECD Eurasia,2041,baseline,OECD,26.5416
+ESXOECD_O,Other non-OECD Eurasia,2042,baseline,OECD,26.985
+ESXOECD_O,Other non-OECD Eurasia,2043,baseline,OECD,27.4198
+ESXOECD_O,Other non-OECD Eurasia,2044,baseline,OECD,27.8518
+ESXOECD_O,Other non-OECD Eurasia,2045,baseline,OECD,28.2919
+ESXOECD_O,Other non-OECD Eurasia,2046,baseline,OECD,28.7213
+ESXOECD_O,Other non-OECD Eurasia,2047,baseline,OECD,29.1454
+ESXOECD_O,Other non-OECD Eurasia,2048,baseline,OECD,29.617
+ESXOECD_O,Other non-OECD Eurasia,2049,baseline,OECD,30.1357
+ESXOECD_O,Other non-OECD Eurasia,2050,baseline,OECD,30.7048
+ESXOECD_O,Other non-OECD Eurasia,2051,baseline,OECD,31.3369
+ESXOECD_O,Other non-OECD Eurasia,2052,baseline,OECD,32.046
+ESXOECD_O,Other non-OECD Eurasia,2053,baseline,OECD,32.8314
+ESXOECD_O,Other non-OECD Eurasia,2054,baseline,OECD,33.6847
+ESXOECD_O,Other non-OECD Eurasia,2055,baseline,OECD,34.6005
+ESXOECD_O,Other non-OECD Eurasia,2056,baseline,OECD,35.5496
+ESXOECD_O,Other non-OECD Eurasia,2057,baseline,OECD,36.5425
+ESXOECD_O,Other non-OECD Eurasia,2058,baseline,OECD,37.563
+ESXOECD_O,Other non-OECD Eurasia,2059,baseline,OECD,38.6074
+ESXOECD_O,Other non-OECD Eurasia,2060,baseline,OECD,39.7201
+CHN,China (People’s Republic of),1990,historical,OECD,7.834
+CHN,China (People’s Republic of),1991,historical,OECD,8.8947
+CHN,China (People’s Republic of),1992,historical,OECD,10.2758
+CHN,China (People’s Republic of),1993,historical,OECD,11.5533
+CHN,China (People’s Republic of),1994,historical,OECD,13.6132
+CHN,China (People’s Republic of),1995,historical,OECD,15.1033
+CHN,China (People’s Republic of),1996,historical,OECD,17.232
+CHN,China (People’s Republic of),1997,historical,OECD,19.6237
+CHN,China (People’s Republic of),1998,historical,OECD,21.6808
+CHN,China (People’s Republic of),1999,historical,OECD,24.5644
+CHN,China (People’s Republic of),2000,historical,OECD,27.1683
+CHN,China (People’s Republic of),2001,historical,OECD,29.1749
+CHN,China (People’s Republic of),2002,historical,OECD,32.4729
+CHN,China (People’s Republic of),2003,historical,OECD,35.3117
+CHN,China (People’s Republic of),2004,historical,OECD,39.1415
+CHN,China (People’s Republic of),2005,historical,OECD,41.8779
+CHN,China (People’s Republic of),2006,historical,OECD,46.2497
+CHN,China (People’s Republic of),2007,historical,OECD,50.6625
+CHN,China (People’s Republic of),2008,historical,OECD,50.0114
+CHN,China (People’s Republic of),2009,historical,OECD,53.0694
+CHN,China (People’s Republic of),2010,historical,OECD,59.5238
+CHN,China (People’s Republic of),2011,historical,OECD,63.9238
+CHN,China (People’s Republic of),2012,historical,OECD,68.4049
+CHN,China (People’s Republic of),2013,historical,OECD,73.4764
+CHN,China (People’s Republic of),2014,historical,OECD,76.9597
+CHN,China (People’s Republic of),2015,historical,OECD,81.7645
+CHN,China (People’s Republic of),2016,historical,OECD,84.1698
+CHN,China (People’s Republic of),2017,historical,OECD,86.9416
+CHN,China (People’s Republic of),2018,historical,OECD,90.4694
+CHN,China (People’s Republic of),2019,historical,OECD,94.0061
+CHN,China (People’s Republic of),2019,baseline,OECD,94.0061
+CHN,China (People’s Republic of),2020,baseline,OECD,93.348
+CHN,China (People’s Republic of),2021,baseline,OECD,96.3108
+CHN,China (People’s Republic of),2022,baseline,OECD,100.1918
+CHN,China (People’s Republic of),2023,baseline,OECD,103.7622
+CHN,China (People’s Republic of),2024,baseline,OECD,107.1886
+CHN,China (People’s Republic of),2025,baseline,OECD,110.4717
+CHN,China (People’s Republic of),2026,baseline,OECD,113.6972
+CHN,China (People’s Republic of),2027,baseline,OECD,116.8694
+CHN,China (People’s Republic of),2028,baseline,OECD,120.0348
+CHN,China (People’s Republic of),2029,baseline,OECD,123.2457
+CHN,China (People’s Republic of),2030,baseline,OECD,126.4884
+CHN,China (People’s Republic of),2031,baseline,OECD,129.7602
+CHN,China (People’s Republic of),2032,baseline,OECD,133.0406
+CHN,China (People’s Republic of),2033,baseline,OECD,136.2894
+CHN,China (People’s Republic of),2034,baseline,OECD,139.4751
+CHN,China (People’s Republic of),2035,baseline,OECD,142.562
+CHN,China (People’s Republic of),2036,baseline,OECD,145.5225
+CHN,China (People’s Republic of),2037,baseline,OECD,148.3574
+CHN,China (People’s Republic of),2038,baseline,OECD,151.0834
+CHN,China (People’s Republic of),2039,baseline,OECD,153.7103
+CHN,China (People’s Republic of),2040,baseline,OECD,156.2096
+CHN,China (People’s Republic of),2041,baseline,OECD,158.5991
+CHN,China (People’s Republic of),2042,baseline,OECD,160.9666
+CHN,China (People’s Republic of),2043,baseline,OECD,163.3104
+CHN,China (People’s Republic of),2044,baseline,OECD,165.5955
+CHN,China (People’s Republic of),2045,baseline,OECD,167.7845
+CHN,China (People’s Republic of),2046,baseline,OECD,169.9279
+CHN,China (People’s Republic of),2047,baseline,OECD,172.0469
+CHN,China (People’s Republic of),2048,baseline,OECD,174.1838
+CHN,China (People’s Republic of),2049,baseline,OECD,176.3137
+CHN,China (People’s Republic of),2050,baseline,OECD,178.4853
+CHN,China (People’s Republic of),2051,baseline,OECD,180.7213
+CHN,China (People’s Republic of),2052,baseline,OECD,182.9978
+CHN,China (People’s Republic of),2053,baseline,OECD,185.3032
+CHN,China (People’s Republic of),2054,baseline,OECD,187.6452
+CHN,China (People’s Republic of),2055,baseline,OECD,189.9958
+CHN,China (People’s Republic of),2056,baseline,OECD,192.5107
+CHN,China (People’s Republic of),2057,baseline,OECD,195.0488
+CHN,China (People’s Republic of),2058,baseline,OECD,197.6395
+CHN,China (People’s Republic of),2059,baseline,OECD,200.2515
+CHN,China (People’s Republic of),2060,baseline,OECD,203.1203
+IND,India,1990,historical,OECD,1.8874
+IND,India,1991,historical,OECD,2.1368
+IND,India,1992,historical,OECD,2.4625
+IND,India,1993,historical,OECD,2.7628
+IND,India,1994,historical,OECD,3.2492
+IND,India,1995,historical,OECD,3.5988
+IND,India,1996,historical,OECD,4.0998
+IND,India,1997,historical,OECD,4.6624
+IND,India,1998,historical,OECD,5.1446
+IND,India,1999,historical,OECD,5.8221
+IND,India,2000,historical,OECD,6.4323
+IND,India,2001,historical,OECD,6.9004
+IND,India,2002,historical,OECD,7.6732
+IND,India,2003,historical,OECD,8.3366
+IND,India,2004,historical,OECD,9.233
+IND,India,2005,historical,OECD,9.8706
+IND,India,2006,historical,OECD,10.8928
+IND,India,2007,historical,OECD,11.9235
+IND,India,2008,historical,OECD,11.7622
+IND,India,2009,historical,OECD,12.4731
+IND,India,2010,historical,OECD,14.7007
+IND,India,2011,historical,OECD,16.5003
+IND,India,2012,historical,OECD,18.3714
+IND,India,2013,historical,OECD,20.4535
+IND,India,2014,historical,OECD,22.132
+IND,India,2015,historical,OECD,22.1516
+IND,India,2016,historical,OECD,24.1435
+IND,India,2017,historical,OECD,25.9636
+IND,India,2018,historical,OECD,27.5074
+IND,India,2019,historical,OECD,29.3334
+IND,India,2019,baseline,OECD,29.3334
+IND,India,2020,baseline,OECD,26.9048
+IND,India,2021,baseline,OECD,29.2774
+IND,India,2022,baseline,OECD,31.3728
+IND,India,2023,baseline,OECD,33.86
+IND,India,2024,baseline,OECD,36.5148
+IND,India,2025,baseline,OECD,39.268
+IND,India,2026,baseline,OECD,42.0639
+IND,India,2027,baseline,OECD,44.9012
+IND,India,2028,baseline,OECD,47.8006
+IND,India,2029,baseline,OECD,50.7797
+IND,India,2030,baseline,OECD,53.8483
+IND,India,2031,baseline,OECD,57.035
+IND,India,2032,baseline,OECD,60.2901
+IND,India,2033,baseline,OECD,63.6137
+IND,India,2034,baseline,OECD,66.9923
+IND,India,2035,baseline,OECD,70.4684
+IND,India,2036,baseline,OECD,74.0035
+IND,India,2037,baseline,OECD,77.5666
+IND,India,2038,baseline,OECD,81.1765
+IND,India,2039,baseline,OECD,84.856
+IND,India,2040,baseline,OECD,88.5718
+IND,India,2041,baseline,OECD,92.2475
+IND,India,2042,baseline,OECD,95.9151
+IND,India,2043,baseline,OECD,99.5694
+IND,India,2044,baseline,OECD,103.2517
+IND,India,2045,baseline,OECD,107.0022
+IND,India,2046,baseline,OECD,110.7637
+IND,India,2047,baseline,OECD,114.5039
+IND,India,2048,baseline,OECD,118.2837
+IND,India,2049,baseline,OECD,121.9979
+IND,India,2050,baseline,OECD,125.6441
+IND,India,2051,baseline,OECD,129.3623
+IND,India,2052,baseline,OECD,133.0346
+IND,India,2053,baseline,OECD,136.6462
+IND,India,2054,baseline,OECD,140.2046
+IND,India,2055,baseline,OECD,143.6811
+IND,India,2056,baseline,OECD,147.105
+IND,India,2057,baseline,OECD,150.4616
+IND,India,2058,baseline,OECD,153.7862
+IND,India,2059,baseline,OECD,157.0715
+IND,India,2060,baseline,OECD,160.432
+A8,Latin America,1990,historical,OECD,3.6506
+A8,Latin America,1991,historical,OECD,3.9543
+A8,Latin America,1992,historical,OECD,4.3833
+A8,Latin America,1993,historical,OECD,4.7511
+A8,Latin America,1994,historical,OECD,5.4181
+A8,Latin America,1995,historical,OECD,5.8372
+A8,Latin America,1996,historical,OECD,6.4856
+A8,Latin America,1997,historical,OECD,7.2099
+A8,Latin America,1998,historical,OECD,7.7926
+A8,Latin America,1999,historical,OECD,8.653
+A8,Latin America,2000,historical,OECD,9.3947
+A8,Latin America,2001,historical,OECD,9.9176
+A8,Latin America,2002,historical,OECD,10.8656
+A8,Latin America,2003,historical,OECD,11.6433
+A8,Latin America,2004,historical,OECD,12.7309
+A8,Latin America,2005,historical,OECD,13.4484
+A8,Latin America,2006,historical,OECD,14.6763
+A8,Latin America,2007,historical,OECD,15.898
+A8,Latin America,2008,historical,OECD,15.5299
+A8,Latin America,2009,historical,OECD,16.3177
+A8,Latin America,2010,historical,OECD,17.8616
+A8,Latin America,2011,historical,OECD,18.7393
+A8,Latin America,2012,historical,OECD,19.6092
+A8,Latin America,2013,historical,OECD,20.6153
+A8,Latin America,2014,historical,OECD,21.1515
+A8,Latin America,2015,historical,OECD,22.6737
+A8,Latin America,2016,historical,OECD,21.2767
+A8,Latin America,2017,historical,OECD,21.4374
+A8,Latin America,2018,historical,OECD,21.992
+A8,Latin America,2019,historical,OECD,22.8634
+A8,Latin America,2019,baseline,OECD,22.8634
+A8,Latin America,2020,baseline,OECD,23.2463
+A8,Latin America,2021,baseline,OECD,24.1864
+A8,Latin America,2022,baseline,OECD,24.9145
+A8,Latin America,2023,baseline,OECD,25.6274
+A8,Latin America,2024,baseline,OECD,26.3253
+A8,Latin America,2025,baseline,OECD,26.9734
+A8,Latin America,2026,baseline,OECD,27.5905
+A8,Latin America,2027,baseline,OECD,28.1728
+A8,Latin America,2028,baseline,OECD,28.7858
+A8,Latin America,2029,baseline,OECD,29.396
+A8,Latin America,2030,baseline,OECD,30.0246
+A8,Latin America,2031,baseline,OECD,30.6657
+A8,Latin America,2032,baseline,OECD,31.3143
+A8,Latin America,2033,baseline,OECD,31.9587
+A8,Latin America,2034,baseline,OECD,32.5867
+A8,Latin America,2035,baseline,OECD,33.1222
+A8,Latin America,2036,baseline,OECD,33.5908
+A8,Latin America,2037,baseline,OECD,34.3455
+A8,Latin America,2038,baseline,OECD,35.1015
+A8,Latin America,2039,baseline,OECD,35.8653
+A8,Latin America,2040,baseline,OECD,36.6269
+A8,Latin America,2041,baseline,OECD,37.3823
+A8,Latin America,2042,baseline,OECD,38.1404
+A8,Latin America,2043,baseline,OECD,38.9053
+A8,Latin America,2044,baseline,OECD,39.6733
+A8,Latin America,2045,baseline,OECD,40.4307
+A8,Latin America,2046,baseline,OECD,41.1974
+A8,Latin America,2047,baseline,OECD,41.9486
+A8,Latin America,2048,baseline,OECD,42.687
+A8,Latin America,2049,baseline,OECD,43.4366
+A8,Latin America,2050,baseline,OECD,44.2037
+A8,Latin America,2051,baseline,OECD,44.962
+A8,Latin America,2052,baseline,OECD,45.7288
+A8,Latin America,2053,baseline,OECD,46.5093
+A8,Latin America,2054,baseline,OECD,47.2982
+A8,Latin America,2055,baseline,OECD,48.1035
+A8,Latin America,2056,baseline,OECD,48.9193
+A8,Latin America,2057,baseline,OECD,49.7541
+A8,Latin America,2058,baseline,OECD,50.6032
+A8,Latin America,2059,baseline,OECD,51.4761
+A8,Latin America,2060,baseline,OECD,52.3783
+F98,Middle East and North Africa,1990,historical,OECD,5.6271
+F98,Middle East and North Africa,1991,historical,OECD,5.8643
+F98,Middle East and North Africa,1992,historical,OECD,6.2651
+F98,Middle East and North Africa,1993,historical,OECD,6.5554
+F98,Middle East and North Africa,1994,historical,OECD,7.2276
+F98,Middle East and North Africa,1995,historical,OECD,7.5385
+F98,Middle East and North Africa,1996,historical,OECD,8.1192
+F98,Middle East and North Africa,1997,historical,OECD,8.7599
+F98,Middle East and North Africa,1998,historical,OECD,9.1988
+F98,Middle East and North Africa,1999,historical,OECD,9.9346
+F98,Middle East and North Africa,2000,historical,OECD,10.5008
+F98,Middle East and North Africa,2001,historical,OECD,10.8018
+F98,Middle East and North Africa,2002,historical,OECD,11.5416
+F98,Middle East and North Africa,2003,historical,OECD,12.0715
+F98,Middle East and North Africa,2004,historical,OECD,12.8928
+F98,Middle East and North Africa,2005,historical,OECD,13.3129
+F98,Middle East and North Africa,2006,historical,OECD,14.2112
+F98,Middle East and North Africa,2007,historical,OECD,15.0677
+F98,Middle East and North Africa,2008,historical,OECD,14.4155
+F98,Middle East and North Africa,2009,historical,OECD,14.8431
+F98,Middle East and North Africa,2010,historical,OECD,16.1919
+F98,Middle East and North Africa,2011,historical,OECD,16.9302
+F98,Middle East and North Africa,2012,historical,OECD,17.6568
+F98,Middle East and North Africa,2013,historical,OECD,18.5015
+F98,Middle East and North Africa,2014,historical,OECD,18.9206
+F98,Middle East and North Africa,2015,historical,OECD,19.4333
+F98,Middle East and North Africa,2016,historical,OECD,20.1918
+F98,Middle East and North Africa,2017,historical,OECD,19.9676
+F98,Middle East and North Africa,2018,historical,OECD,20.3533
+F98,Middle East and North Africa,2019,historical,OECD,21.1704
+F98,Middle East and North Africa,2019,baseline,OECD,21.1704
+F98,Middle East and North Africa,2020,baseline,OECD,21.4883
+F98,Middle East and North Africa,2021,baseline,OECD,21.9143
+F98,Middle East and North Africa,2022,baseline,OECD,22.6105
+F98,Middle East and North Africa,2023,baseline,OECD,23.2479
+F98,Middle East and North Africa,2024,baseline,OECD,23.8718
+F98,Middle East and North Africa,2025,baseline,OECD,24.5567
+F98,Middle East and North Africa,2026,baseline,OECD,25.3423
+F98,Middle East and North Africa,2027,baseline,OECD,26.1299
+F98,Middle East and North Africa,2028,baseline,OECD,27.03
+F98,Middle East and North Africa,2029,baseline,OECD,28.0111
+F98,Middle East and North Africa,2030,baseline,OECD,29.0301
+F98,Middle East and North Africa,2031,baseline,OECD,30.0629
+F98,Middle East and North Africa,2032,baseline,OECD,31.133
+F98,Middle East and North Africa,2033,baseline,OECD,32.2079
+F98,Middle East and North Africa,2034,baseline,OECD,33.3459
+F98,Middle East and North Africa,2035,baseline,OECD,34.4641
+F98,Middle East and North Africa,2036,baseline,OECD,35.5742
+F98,Middle East and North Africa,2037,baseline,OECD,36.6971
+F98,Middle East and North Africa,2038,baseline,OECD,37.8849
+F98,Middle East and North Africa,2039,baseline,OECD,39.1144
+F98,Middle East and North Africa,2040,baseline,OECD,40.3905
+F98,Middle East and North Africa,2041,baseline,OECD,41.7193
+F98,Middle East and North Africa,2042,baseline,OECD,43.0924
+F98,Middle East and North Africa,2043,baseline,OECD,44.5804
+F98,Middle East and North Africa,2044,baseline,OECD,46.1426
+F98,Middle East and North Africa,2045,baseline,OECD,47.695
+F98,Middle East and North Africa,2046,baseline,OECD,49.2973
+F98,Middle East and North Africa,2047,baseline,OECD,50.8943
+F98,Middle East and North Africa,2048,baseline,OECD,52.5263
+F98,Middle East and North Africa,2049,baseline,OECD,54.2169
+F98,Middle East and North Africa,2050,baseline,OECD,56.0177
+F98,Middle East and North Africa,2051,baseline,OECD,57.6834
+F98,Middle East and North Africa,2052,baseline,OECD,59.3763
+F98,Middle East and North Africa,2053,baseline,OECD,61.1157
+F98,Middle East and North Africa,2054,baseline,OECD,62.8813
+F98,Middle East and North Africa,2055,baseline,OECD,64.7058
+F98,Middle East and North Africa,2056,baseline,OECD,66.4999
+F98,Middle East and North Africa,2057,baseline,OECD,68.3744
+F98,Middle East and North Africa,2058,baseline,OECD,70.2827
+F98,Middle East and North Africa,2059,baseline,OECD,72.2781
+F98,Middle East and North Africa,2060,baseline,OECD,74.3552
+F_O,Other Africa,1990,historical,OECD,2.7507
+F_O,Other Africa,1991,historical,OECD,2.9807
+F_O,Other Africa,1992,historical,OECD,3.305
+F_O,Other Africa,1993,historical,OECD,3.5829
+F_O,Other Africa,1994,historical,OECD,4.0864
+F_O,Other Africa,1995,historical,OECD,4.4028
+F_O,Other Africa,1996,historical,OECD,4.8917
+F_O,Other Africa,1997,historical,OECD,5.4376
+F_O,Other Africa,1998,historical,OECD,5.8763
+F_O,Other Africa,1999,historical,OECD,6.524
+F_O,Other Africa,2000,historical,OECD,7.0817
+F_O,Other Africa,2001,historical,OECD,7.474
+F_O,Other Africa,2002,historical,OECD,8.1861
+F_O,Other Africa,2003,historical,OECD,8.7693
+F_O,Other Africa,2004,historical,OECD,9.5852
+F_O,Other Africa,2005,historical,OECD,10.1217
+F_O,Other Africa,2006,historical,OECD,11.0415
+F_O,Other Africa,2007,historical,OECD,11.9558
+F_O,Other Africa,2008,historical,OECD,11.674
+F_O,Other Africa,2009,historical,OECD,12.2606
+F_O,Other Africa,2010,historical,OECD,13.4599
+F_O,Other Africa,2011,historical,OECD,14.1614
+F_O,Other Africa,2012,historical,OECD,14.8597
+F_O,Other Africa,2013,historical,OECD,15.6641
+F_O,Other Africa,2014,historical,OECD,16.1135
+F_O,Other Africa,2015,historical,OECD,17.1459
+F_O,Other Africa,2016,historical,OECD,16.8827
+F_O,Other Africa,2017,historical,OECD,17.0305
+F_O,Other Africa,2018,historical,OECD,17.454
+F_O,Other Africa,2019,historical,OECD,17.8515
+F_O,Other Africa,2019,baseline,OECD,17.8515
+F_O,Other Africa,2020,baseline,OECD,17.3596
+F_O,Other Africa,2021,baseline,OECD,17.9052
+F_O,Other Africa,2022,baseline,OECD,18.5746
+F_O,Other Africa,2023,baseline,OECD,18.9065
+F_O,Other Africa,2024,baseline,OECD,19.7301
+F_O,Other Africa,2025,baseline,OECD,20.5677
+F_O,Other Africa,2026,baseline,OECD,21.4128
+F_O,Other Africa,2027,baseline,OECD,22.3153
+F_O,Other Africa,2028,baseline,OECD,23.3376
+F_O,Other Africa,2029,baseline,OECD,24.4251
+F_O,Other Africa,2030,baseline,OECD,25.6009
+F_O,Other Africa,2031,baseline,OECD,26.7981
+F_O,Other Africa,2032,baseline,OECD,28.0604
+F_O,Other Africa,2033,baseline,OECD,29.406
+F_O,Other Africa,2034,baseline,OECD,30.8352
+F_O,Other Africa,2035,baseline,OECD,32.368
+F_O,Other Africa,2036,baseline,OECD,33.9592
+F_O,Other Africa,2037,baseline,OECD,35.7001
+F_O,Other Africa,2038,baseline,OECD,37.5254
+F_O,Other Africa,2039,baseline,OECD,39.4719
+F_O,Other Africa,2040,baseline,OECD,41.5477
+F_O,Other Africa,2041,baseline,OECD,43.712
+F_O,Other Africa,2042,baseline,OECD,46.0056
+F_O,Other Africa,2043,baseline,OECD,48.4416
+F_O,Other Africa,2044,baseline,OECD,51.0304
+F_O,Other Africa,2045,baseline,OECD,53.7605
+F_O,Other Africa,2046,baseline,OECD,56.6046
+F_O,Other Africa,2047,baseline,OECD,59.6289
+F_O,Other Africa,2048,baseline,OECD,62.8153
+F_O,Other Africa,2049,baseline,OECD,66.1914
+F_O,Other Africa,2050,baseline,OECD,69.7086
+F_O,Other Africa,2051,baseline,OECD,73.4191
+F_O,Other Africa,2052,baseline,OECD,77.2791
+F_O,Other Africa,2053,baseline,OECD,81.3986
+F_O,Other Africa,2054,baseline,OECD,85.682
+F_O,Other Africa,2055,baseline,OECD,90.2523
+F_O,Other Africa,2056,baseline,OECD,94.8779
+F_O,Other Africa,2057,baseline,OECD,99.8083
+F_O,Other Africa,2058,baseline,OECD,104.8815
+F_O,Other Africa,2059,baseline,OECD,110.2968
+F_O,Other Africa,2060,baseline,OECD,115.8697
+O6,Australia and New Zealand,1990,historical,OECD,0.5856
+O6,Australia and New Zealand,1991,historical,OECD,0.6395
+O6,Australia and New Zealand,1992,historical,OECD,0.714
+O6,Australia and New Zealand,1993,historical,OECD,0.7789
+O6,Australia and New Zealand,1994,historical,OECD,0.8934
+O6,Australia and New Zealand,1995,historical,OECD,0.9676
+O6,Australia and New Zealand,1996,historical,OECD,1.0802
+O6,Australia and New Zealand,1997,historical,OECD,1.2061
+O6,Australia and New Zealand,1998,historical,OECD,1.3086
+O6,Australia and New Zealand,1999,historical,OECD,1.4583
+O6,Australia and New Zealand,2000,historical,OECD,1.5884
+O6,Australia and New Zealand,2001,historical,OECD,1.6818
+O6,Australia and New Zealand,2002,historical,OECD,1.8475
+O6,Australia and New Zealand,2003,historical,OECD,1.9845
+O6,Australia and New Zealand,2004,historical,OECD,2.1747
+O6,Australia and New Zealand,2005,historical,OECD,2.3019
+O6,Australia and New Zealand,2006,historical,OECD,2.5167
+O6,Australia and New Zealand,2007,historical,OECD,2.7307
+O6,Australia and New Zealand,2008,historical,OECD,2.6715
+O6,Australia and New Zealand,2009,historical,OECD,2.8109
+O6,Australia and New Zealand,2010,historical,OECD,3.1101
+O6,Australia and New Zealand,2011,historical,OECD,3.2971
+O6,Australia and New Zealand,2012,historical,OECD,3.485
+O6,Australia and New Zealand,2013,historical,OECD,3.6996
+O6,Australia and New Zealand,2014,historical,OECD,3.8317
+O6,Australia and New Zealand,2015,historical,OECD,4.033
+O6,Australia and New Zealand,2016,historical,OECD,3.9947
+O6,Australia and New Zealand,2017,historical,OECD,4.1189
+O6,Australia and New Zealand,2018,historical,OECD,4.2663
+O6,Australia and New Zealand,2019,historical,OECD,4.3848
+O6,Australia and New Zealand,2019,baseline,OECD,4.3848
+O6,Australia and New Zealand,2020,baseline,OECD,4.4328
+O6,Australia and New Zealand,2021,baseline,OECD,4.545
+O6,Australia and New Zealand,2022,baseline,OECD,4.6617
+O6,Australia and New Zealand,2023,baseline,OECD,4.7687
+O6,Australia and New Zealand,2024,baseline,OECD,4.8859
+O6,Australia and New Zealand,2025,baseline,OECD,5.0095
+O6,Australia and New Zealand,2026,baseline,OECD,5.1317
+O6,Australia and New Zealand,2027,baseline,OECD,5.2582
+O6,Australia and New Zealand,2028,baseline,OECD,5.3897
+O6,Australia and New Zealand,2029,baseline,OECD,5.5309
+O6,Australia and New Zealand,2030,baseline,OECD,5.6743
+O6,Australia and New Zealand,2031,baseline,OECD,5.8216
+O6,Australia and New Zealand,2032,baseline,OECD,5.9753
+O6,Australia and New Zealand,2033,baseline,OECD,6.1391
+O6,Australia and New Zealand,2034,baseline,OECD,6.3079
+O6,Australia and New Zealand,2035,baseline,OECD,6.4842
+O6,Australia and New Zealand,2036,baseline,OECD,6.6616
+O6,Australia and New Zealand,2037,baseline,OECD,6.8503
+O6,Australia and New Zealand,2038,baseline,OECD,7.0453
+O6,Australia and New Zealand,2039,baseline,OECD,7.2418
+O6,Australia and New Zealand,2040,baseline,OECD,7.4464
+O6,Australia and New Zealand,2041,baseline,OECD,7.6765
+O6,Australia and New Zealand,2042,baseline,OECD,7.8938
+O6,Australia and New Zealand,2043,baseline,OECD,8.1026
+O6,Australia and New Zealand,2044,baseline,OECD,8.3185
+O6,Australia and New Zealand,2045,baseline,OECD,8.5591
+O6,Australia and New Zealand,2046,baseline,OECD,8.8111
+O6,Australia and New Zealand,2047,baseline,OECD,9.07
+O6,Australia and New Zealand,2048,baseline,OECD,9.3367
+O6,Australia and New Zealand,2049,baseline,OECD,9.6137
+O6,Australia and New Zealand,2050,baseline,OECD,9.8975
+O6,Australia and New Zealand,2051,baseline,OECD,10.1752
+O6,Australia and New Zealand,2052,baseline,OECD,10.46
+O6,Australia and New Zealand,2053,baseline,OECD,10.7524
+O6,Australia and New Zealand,2054,baseline,OECD,11.0537
+O6,Australia and New Zealand,2055,baseline,OECD,11.365
+O6,Australia and New Zealand,2056,baseline,OECD,11.6841
+O6,Australia and New Zealand,2057,baseline,OECD,12.0107
+O6,Australia and New Zealand,2058,baseline,OECD,12.3447
+O6,Australia and New Zealand,2059,baseline,OECD,12.6858
+O6,Australia and New Zealand,2060,baseline,OECD,13.005
+S_O,Other Asia,1990,historical,OECD,3.5413
+S_O,Other Asia,1991,historical,OECD,3.9537
+S_O,Other Asia,1992,historical,OECD,4.5021
+S_O,Other Asia,1993,historical,OECD,4.9986
+S_O,Other Asia,1994,historical,OECD,5.8252
+S_O,Other Asia,1995,historical,OECD,6.3999
+S_O,Other Asia,1996,historical,OECD,7.2383
+S_O,Other Asia,1997,historical,OECD,8.1782
+S_O,Other Asia,1998,historical,OECD,8.9713
+S_O,Other Asia,1999,historical,OECD,10.0986
+S_O,Other Asia,2000,historical,OECD,11.1026
+S_O,Other Asia,2001,historical,OECD,11.8574
+S_O,Other Asia,2002,historical,OECD,13.131
+S_O,Other Asia,2003,historical,OECD,14.2118
+S_O,Other Asia,2004,historical,OECD,15.6841
+S_O,Other Asia,2005,historical,OECD,16.7118
+S_O,Other Asia,2006,historical,OECD,18.3854
+S_O,Other Asia,2007,historical,OECD,20.0668
+S_O,Other Asia,2008,historical,OECD,19.7413
+S_O,Other Asia,2009,historical,OECD,20.8807
+S_O,Other Asia,2010,historical,OECD,23.4829
+S_O,Other Asia,2011,historical,OECD,25.2806
+S_O,Other Asia,2012,historical,OECD,27.1139
+S_O,Other Asia,2013,historical,OECD,29.1846
+S_O,Other Asia,2014,historical,OECD,30.6267
+S_O,Other Asia,2015,historical,OECD,32.047
+S_O,Other Asia,2016,historical,OECD,33.2603
+S_O,Other Asia,2017,historical,OECD,34.8014
+S_O,Other Asia,2018,historical,OECD,36.2268
+S_O,Other Asia,2019,historical,OECD,37.641
+S_O,Other Asia,2019,baseline,OECD,37.641
+S_O,Other Asia,2020,baseline,OECD,37.8685
+S_O,Other Asia,2021,baseline,OECD,39.1553
+S_O,Other Asia,2022,baseline,OECD,40.4364
+S_O,Other Asia,2023,baseline,OECD,41.8139
+S_O,Other Asia,2024,baseline,OECD,43.2608
+S_O,Other Asia,2025,baseline,OECD,44.783
+S_O,Other Asia,2026,baseline,OECD,46.3689
+S_O,Other Asia,2027,baseline,OECD,47.9235
+S_O,Other Asia,2028,baseline,OECD,49.6205
+S_O,Other Asia,2029,baseline,OECD,51.4069
+S_O,Other Asia,2030,baseline,OECD,53.2764
+S_O,Other Asia,2031,baseline,OECD,55.1917
+S_O,Other Asia,2032,baseline,OECD,57.1906
+S_O,Other Asia,2033,baseline,OECD,59.2792
+S_O,Other Asia,2034,baseline,OECD,61.4238
+S_O,Other Asia,2035,baseline,OECD,63.6497
+S_O,Other Asia,2036,baseline,OECD,65.9466
+S_O,Other Asia,2037,baseline,OECD,68.3127
+S_O,Other Asia,2038,baseline,OECD,70.7424
+S_O,Other Asia,2039,baseline,OECD,73.2467
+S_O,Other Asia,2040,baseline,OECD,75.8238
+S_O,Other Asia,2041,baseline,OECD,78.5104
+S_O,Other Asia,2042,baseline,OECD,81.2153
+S_O,Other Asia,2043,baseline,OECD,83.9727
+S_O,Other Asia,2044,baseline,OECD,86.7941
+S_O,Other Asia,2045,baseline,OECD,89.6829
+S_O,Other Asia,2046,baseline,OECD,92.6401
+S_O,Other Asia,2047,baseline,OECD,95.6463
+S_O,Other Asia,2048,baseline,OECD,98.7085
+S_O,Other Asia,2049,baseline,OECD,101.8049
+S_O,Other Asia,2050,baseline,OECD,104.9395
+S_O,Other Asia,2051,baseline,OECD,108.1373
+S_O,Other Asia,2052,baseline,OECD,111.3951
+S_O,Other Asia,2053,baseline,OECD,114.7064
+S_O,Other Asia,2054,baseline,OECD,118.0903
+S_O,Other Asia,2055,baseline,OECD,121.5244
+S_O,Other Asia,2056,baseline,OECD,124.9969
+S_O,Other Asia,2057,baseline,OECD,128.53
+S_O,Other Asia,2058,baseline,OECD,132.1651
+S_O,Other Asia,2059,baseline,OECD,135.8829
+S_O,Other Asia,2060,baseline,OECD,139.7231

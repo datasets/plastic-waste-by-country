@@ -1,0 +1,104 @@
+{
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "files": [
+    {
+      "name": "DF_PL-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PL@DF_PL/1.0?references=all",
+      "bytes": 1090273,
+      "sha256": "5731de1d91e0c1f39f8c9af3e2b4359ac1d6ca327bd9001ad0636a7836a6216f",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "DF_PL.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ENV.EEI,DSD_PL@DF_PL,1.0/all?format=csvfilewithlabels",
+      "dataflow": "OECD.ENV.EEI:DSD_PL@DF_PL(1.0)",
+      "rows": 1650,
+      "bytes": 508402,
+      "sha256": "c0e48f48364ef1a9a7c07b990e2f0d94bff78079ed2c3865ccc6d2644088c317",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "DF_PL_P-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PL_P@DF_PL_P/1.0?references=all",
+      "bytes": 1091598,
+      "sha256": "f8b272a15f7b3efde42704e6f1c93b5596b1bb6deffe9d8fb6f1e46fe8ff4a55",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "DF_PL_P.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ENV.EEI,DSD_PL_P@DF_PL_P,1.0/all?format=csvfilewithlabels",
+      "dataflow": "OECD.ENV.EEI:DSD_PL_P@DF_PL_P(1.0)",
+      "versionsListed": [
+        "1.0"
+      ],
+      "rows": 4032,
+      "bytes": 1345141,
+      "sha256": "12422f8670788d569b1833cba581081e15d248fe941d885cb1b4239d485ca3f4",
+      "retrieved": "2026-12-05"
+    },
+    {
+      "name": "DF_PU-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PU@DF_PU/1.0?references=all",
+      "bytes": 1093413,
+      "sha256": "f23aa490d1cb4a91afa63cc279f8cfd3438004aba2b0e84202ce4f7a1510f0b1",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "DF_PU.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ENV.EEI,DSD_PU@DF_PU,1.0/all?format=csvfilewithlabels",
+      "dataflow": "OECD.ENV.EEI:DSD_PU@DF_PU(1.0)",
+      "rows": 1410,
+      "bytes": 377931,
+      "sha256": "9c093eee03c9d733e19aa13efb31daf408e16dc41ac5857e21af9a036d4dd71b",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "DF_PU_P-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PU_P@DF_PU_P/1.0?references=all",
+      "bytes": 1094758,
+      "sha256": "4ba1dd3ddcb844835fa2119097a9c1ecd025fc597e97f6cb13534b06bebcfad4",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "DF_PU_P.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ENV.EEI,DSD_PU_P@DF_PU_P,1.0/all?format=csvfilewithlabels",
+      "dataflow": "OECD.ENV.EEI:DSD_PU_P@DF_PU_P(1.0)",
+      "rows": 2226,
+      "bytes": 681435,
+      "sha256": "219dde872c6894fa908956a2c59bcfeabddd3a2fea7e3ecd5b9d0d0db08b6976",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "DF_PW-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PW@DF_PW/1.0?references=all",
+      "bytes": 1088093,
+      "sha256": "157126f56ce8d22991f1676f3bff61d972f9674b53312c021b3a57322f03332b",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "DF_PW.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ENV.EEI,DSD_PW@DF_PW,1.0/all?format=csvfilewithlabels",
+      "dataflow": "OECD.ENV.EEI:DSD_PW@DF_PW(1.0)",
+      "rows": 2231,
+      "bytes": 620752,
+      "sha256": "81f1b193c742acd242029cdb0b54259065d060dce9d382a5721ce67a3c89d7bf",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "DF_PW_P-structure.xml",
+      "url": "https://sdmx.oecd.org/public/rest/dataflow/OECD.ENV.EEI/DSD_PW_P@DF_PW_P/1.0?references=all",
+      "bytes": 1088131,
+      "sha256": "5d4a76be8d7bcea0205acee07b7f3688cbaf6383ea81cd8bdf31b768f8524cb9",
+      "retrieved": "2026-12-04"
+    },
+    {
+      "name": "DF_PW_P.csv",
+      "url": "https://sdmx.oecd.org/public/rest/data/OECD.ENV.EEI,DSD_PW_P@DF_PW_P,1.0/all?format=csvfilewithlabels",
+      "dataflow": "OECD.ENV.EEI:DSD_PW_P@DF_PW_P(1.0)",
+      "rows": 3780,
+      "bytes": 1095872,
+      "sha256": "dbc31803d20ca0002207189a9de618b68fd0d647c500c6a024598e3dad72033d",
+      "retrieved": "2026-12-04"
+    }
+  ]
+}

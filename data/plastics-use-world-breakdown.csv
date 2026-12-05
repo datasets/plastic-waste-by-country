@@ -1,0 +1,2257 @@
+year,scenario,dimension,category_code,category,use
+1990,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",2.683
+1991,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",2.781
+1992,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",2.956
+1993,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",3.077
+1994,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",3.375
+1995,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",3.502
+1996,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",3.753
+1997,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",4.028
+1998,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",4.209
+1999,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",4.523
+2000,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",4.757
+2001,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",4.869
+2002,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",5.177
+2003,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",5.388
+2004,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",5.727
+2005,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",5.885
+2006,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",6.252
+2007,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",6.597
+2008,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",6.281
+2009,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",6.437
+2010,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",6.979
+2011,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",7.254
+2012,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",7.52
+2013,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",7.833
+2014,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",7.963
+2015,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",8.1
+2016,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",8.188
+2017,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",8.402
+2018,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",8.679
+2019,historical,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",8.944
+1990,historical,polymer,BIOPLASTICS,Bioplastics,0.693
+1991,historical,polymer,BIOPLASTICS,Bioplastics,0.718
+1992,historical,polymer,BIOPLASTICS,Bioplastics,0.764
+1993,historical,polymer,BIOPLASTICS,Bioplastics,0.795
+1994,historical,polymer,BIOPLASTICS,Bioplastics,0.872
+1995,historical,polymer,BIOPLASTICS,Bioplastics,0.905
+1996,historical,polymer,BIOPLASTICS,Bioplastics,0.97
+1997,historical,polymer,BIOPLASTICS,Bioplastics,1.041
+1998,historical,polymer,BIOPLASTICS,Bioplastics,1.088
+1999,historical,polymer,BIOPLASTICS,Bioplastics,1.169
+2000,historical,polymer,BIOPLASTICS,Bioplastics,1.23
+2001,historical,polymer,BIOPLASTICS,Bioplastics,1.259
+2002,historical,polymer,BIOPLASTICS,Bioplastics,1.339
+2003,historical,polymer,BIOPLASTICS,Bioplastics,1.394
+2004,historical,polymer,BIOPLASTICS,Bioplastics,1.481
+2005,historical,polymer,BIOPLASTICS,Bioplastics,1.522
+2006,historical,polymer,BIOPLASTICS,Bioplastics,1.617
+2007,historical,polymer,BIOPLASTICS,Bioplastics,1.707
+2008,historical,polymer,BIOPLASTICS,Bioplastics,1.626
+2009,historical,polymer,BIOPLASTICS,Bioplastics,1.666
+2010,historical,polymer,BIOPLASTICS,Bioplastics,1.807
+2011,historical,polymer,BIOPLASTICS,Bioplastics,1.879
+2012,historical,polymer,BIOPLASTICS,Bioplastics,1.949
+2013,historical,polymer,BIOPLASTICS,Bioplastics,2.031
+2014,historical,polymer,BIOPLASTICS,Bioplastics,2.065
+2015,historical,polymer,BIOPLASTICS,Bioplastics,2.1
+2016,historical,polymer,BIOPLASTICS,Bioplastics,2.141
+2017,historical,polymer,BIOPLASTICS,Bioplastics,2.199
+2018,historical,polymer,BIOPLASTICS,Bioplastics,2.262
+2019,historical,polymer,BIOPLASTICS,Bioplastics,2.326
+1990,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),2.172
+1991,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),2.259
+1992,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),2.408
+1993,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),2.515
+1994,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),2.767
+1995,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),2.88
+1996,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),3.096
+1997,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),3.333
+1998,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),3.493
+1999,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),3.765
+2000,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),3.972
+2001,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),4.078
+2002,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),4.349
+2003,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),4.54
+2004,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),4.839
+2005,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),4.987
+2006,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),5.314
+2007,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),5.623
+2008,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),5.37
+2009,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),5.519
+2010,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),6.01
+2011,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),6.274
+2012,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),6.532
+2013,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),6.833
+2014,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),6.977
+2015,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.1
+2016,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.164
+2017,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.3
+2018,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.522
+2019,historical,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.734
+1990,historical,polymer,FIBERS,Fibres,16.514
+1991,historical,polymer,FIBERS,Fibres,17.186
+1992,historical,polymer,FIBERS,Fibres,18.336
+1993,historical,polymer,FIBERS,Fibres,19.159
+1994,historical,polymer,FIBERS,Fibres,21.095
+1995,historical,polymer,FIBERS,Fibres,21.973
+1996,historical,polymer,FIBERS,Fibres,23.634
+1997,historical,polymer,FIBERS,Fibres,25.465
+1998,historical,polymer,FIBERS,Fibres,26.706
+1999,historical,polymer,FIBERS,Fibres,28.805
+2000,historical,polymer,FIBERS,Fibres,30.407
+2001,historical,polymer,FIBERS,Fibres,31.239
+2002,historical,polymer,FIBERS,Fibres,33.336
+2003,historical,polymer,FIBERS,Fibres,34.823
+2004,historical,polymer,FIBERS,Fibres,37.146
+2005,historical,polymer,FIBERS,Fibres,38.308
+2006,historical,polymer,FIBERS,Fibres,40.843
+2007,historical,polymer,FIBERS,Fibres,43.251
+2008,historical,polymer,FIBERS,Fibres,41.329
+2009,historical,polymer,FIBERS,Fibres,42.504
+2010,historical,polymer,FIBERS,Fibres,46.351
+2011,historical,polymer,FIBERS,Fibres,48.448
+2012,historical,polymer,FIBERS,Fibres,50.511
+2013,historical,polymer,FIBERS,Fibres,52.91
+2014,historical,polymer,FIBERS,Fibres,54.091
+2015,historical,polymer,FIBERS,Fibres,55.362
+2016,historical,polymer,FIBERS,Fibres,56.3
+2017,historical,polymer,FIBERS,Fibres,57.534
+2018,historical,polymer,FIBERS,Fibres,58.926
+2019,historical,polymer,FIBERS,Fibres,60.448
+1990,historical,polymer,HDPE,High-density polyethylene,14.371
+1991,historical,polymer,HDPE,High-density polyethylene,14.967
+1992,historical,polymer,HDPE,High-density polyethylene,15.98
+1993,historical,polymer,HDPE,High-density polyethylene,16.71
+1994,historical,polymer,HDPE,High-density polyethylene,18.411
+1995,historical,polymer,HDPE,High-density polyethylene,19.19
+1996,historical,polymer,HDPE,High-density polyethylene,20.655
+1997,historical,polymer,HDPE,High-density polyethylene,22.27
+1998,historical,polymer,HDPE,High-density polyethylene,23.369
+1999,historical,polymer,HDPE,High-density polyethylene,25.222
+2000,historical,polymer,HDPE,High-density polyethylene,26.641
+2001,historical,polymer,HDPE,High-density polyethylene,27.385
+2002,historical,polymer,HDPE,High-density polyethylene,29.24
+2003,historical,polymer,HDPE,High-density polyethylene,30.561
+2004,historical,polymer,HDPE,High-density polyethylene,32.617
+2005,historical,polymer,HDPE,High-density polyethylene,33.656
+2006,historical,polymer,HDPE,High-density polyethylene,35.901
+2007,historical,polymer,HDPE,High-density polyethylene,38.037
+2008,historical,polymer,HDPE,High-density polyethylene,36.364
+2009,historical,polymer,HDPE,High-density polyethylene,37.415
+2010,historical,polymer,HDPE,High-density polyethylene,40.725
+2011,historical,polymer,HDPE,High-density polyethylene,42.489
+2012,historical,polymer,HDPE,High-density polyethylene,44.216
+2013,historical,polymer,HDPE,High-density polyethylene,46.232
+2014,historical,polymer,HDPE,High-density polyethylene,47.178
+2015,historical,polymer,HDPE,High-density polyethylene,49.796
+2016,historical,polymer,HDPE,High-density polyethylene,50.806
+2017,historical,polymer,HDPE,High-density polyethylene,52.322
+2018,historical,polymer,HDPE,High-density polyethylene,53.937
+2019,historical,polymer,HDPE,High-density polyethylene,55.544
+1990,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",15.666
+1991,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",16.251
+1992,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",17.281
+1993,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",17.999
+1994,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",19.754
+1995,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",20.51
+1996,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",21.99
+1997,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",23.619
+1998,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",24.692
+1999,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",26.549
+2000,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",27.938
+2001,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",28.612
+2002,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",30.438
+2003,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",31.697
+2004,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",33.708
+2005,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",34.656
+2006,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",36.837
+2007,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",38.89
+2008,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",37.049
+2009,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",37.988
+2010,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",41.196
+2011,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",42.823
+2012,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",44.402
+2013,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",46.259
+2014,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",47.037
+2015,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",48.377
+2016,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",49.34
+2017,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",50.865
+2018,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",52.569
+2019,historical,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",54.303
+1990,historical,polymer,MARINE_COATINGS,Marine coatings,0.163
+1991,historical,polymer,MARINE_COATINGS,Marine coatings,0.169
+1992,historical,polymer,MARINE_COATINGS,Marine coatings,0.18
+1993,historical,polymer,MARINE_COATINGS,Marine coatings,0.187
+1994,historical,polymer,MARINE_COATINGS,Marine coatings,0.205
+1995,historical,polymer,MARINE_COATINGS,Marine coatings,0.213
+1996,historical,polymer,MARINE_COATINGS,Marine coatings,0.228
+1997,historical,polymer,MARINE_COATINGS,Marine coatings,0.245
+1998,historical,polymer,MARINE_COATINGS,Marine coatings,0.257
+1999,historical,polymer,MARINE_COATINGS,Marine coatings,0.276
+2000,historical,polymer,MARINE_COATINGS,Marine coatings,0.29
+2001,historical,polymer,MARINE_COATINGS,Marine coatings,0.297
+2002,historical,polymer,MARINE_COATINGS,Marine coatings,0.316
+2003,historical,polymer,MARINE_COATINGS,Marine coatings,0.329
+2004,historical,polymer,MARINE_COATINGS,Marine coatings,0.35
+2005,historical,polymer,MARINE_COATINGS,Marine coatings,0.36
+2006,historical,polymer,MARINE_COATINGS,Marine coatings,0.383
+2007,historical,polymer,MARINE_COATINGS,Marine coatings,0.404
+2008,historical,polymer,MARINE_COATINGS,Marine coatings,0.385
+2009,historical,polymer,MARINE_COATINGS,Marine coatings,0.395
+2010,historical,polymer,MARINE_COATINGS,Marine coatings,0.429
+2011,historical,polymer,MARINE_COATINGS,Marine coatings,0.446
+2012,historical,polymer,MARINE_COATINGS,Marine coatings,0.463
+2013,historical,polymer,MARINE_COATINGS,Marine coatings,0.483
+2014,historical,polymer,MARINE_COATINGS,Marine coatings,0.492
+2015,historical,polymer,MARINE_COATINGS,Marine coatings,0.5
+2016,historical,polymer,MARINE_COATINGS,Marine coatings,0.502
+2017,historical,polymer,MARINE_COATINGS,Marine coatings,0.509
+2018,historical,polymer,MARINE_COATINGS,Marine coatings,0.524
+2019,historical,polymer,MARINE_COATINGS,Marine coatings,0.541
+1990,historical,polymer,OTHER,Other,23.554
+1991,historical,polymer,OTHER,Other,24.437
+1992,historical,polymer,OTHER,Other,25.99
+1993,historical,polymer,OTHER,Other,27.074
+1994,historical,polymer,OTHER,Other,29.718
+1995,historical,polymer,OTHER,Other,30.861
+1996,historical,polymer,OTHER,Other,33.093
+1997,historical,polymer,OTHER,Other,35.55
+1998,historical,polymer,OTHER,Other,37.171
+1999,historical,polymer,OTHER,Other,39.972
+2000,historical,polymer,OTHER,Other,42.071
+2001,historical,polymer,OTHER,Other,43.094
+2002,historical,polymer,OTHER,Other,45.852
+2003,historical,polymer,OTHER,Other,47.758
+2004,historical,polymer,OTHER,Other,50.796
+2005,historical,polymer,OTHER,Other,52.235
+2006,historical,polymer,OTHER,Other,55.531
+2007,historical,polymer,OTHER,Other,58.638
+2008,historical,polymer,OTHER,Other,55.873
+2009,historical,polymer,OTHER,Other,57.299
+2010,historical,polymer,OTHER,Other,62.183
+2011,historical,polymer,OTHER,Other,64.684
+2012,historical,polymer,OTHER,Other,67.117
+2013,historical,polymer,OTHER,Other,69.973
+2014,historical,polymer,OTHER,Other,71.2
+2015,historical,polymer,OTHER,Other,72.603
+2016,historical,polymer,OTHER,Other,73.617
+2017,historical,polymer,OTHER,Other,75.795
+2018,historical,polymer,OTHER,Other,78.511
+2019,historical,polymer,OTHER,Other,80.96
+1990,historical,polymer,PET,Polyethylene terephthalate,6.647
+1991,historical,polymer,PET,Polyethylene terephthalate,6.916
+1992,historical,polymer,PET,Polyethylene terephthalate,7.376
+1993,historical,polymer,PET,Polyethylene terephthalate,7.706
+1994,historical,polymer,PET,Polyethylene terephthalate,8.482
+1995,historical,polymer,PET,Polyethylene terephthalate,8.833
+1996,historical,polymer,PET,Polyethylene terephthalate,9.499
+1997,historical,polymer,PET,Polyethylene terephthalate,10.233
+1998,historical,polymer,PET,Polyethylene terephthalate,10.729
+1999,historical,polymer,PET,Polyethylene terephthalate,11.57
+2000,historical,polymer,PET,Polyethylene terephthalate,12.211
+2001,historical,polymer,PET,Polyethylene terephthalate,12.543
+2002,historical,polymer,PET,Polyethylene terephthalate,13.382
+2003,historical,polymer,PET,Polyethylene terephthalate,13.976
+2004,historical,polymer,PET,Polyethylene terephthalate,14.906
+2005,historical,polymer,PET,Polyethylene terephthalate,15.37
+2006,historical,polymer,PET,Polyethylene terephthalate,16.385
+2007,historical,polymer,PET,Polyethylene terephthalate,17.348
+2008,historical,polymer,PET,Polyethylene terephthalate,16.575
+2009,historical,polymer,PET,Polyethylene terephthalate,17.043
+2010,historical,polymer,PET,Polyethylene terephthalate,18.537
+2011,historical,polymer,PET,Polyethylene terephthalate,19.325
+2012,historical,polymer,PET,Polyethylene terephthalate,20.096
+2013,historical,polymer,PET,Polyethylene terephthalate,20.997
+2014,historical,polymer,PET,Polyethylene terephthalate,21.413
+2015,historical,polymer,PET,Polyethylene terephthalate,22.514
+2016,historical,polymer,PET,Polyethylene terephthalate,22.993
+2017,historical,polymer,PET,Polyethylene terephthalate,23.607
+2018,historical,polymer,PET,Polyethylene terephthalate,24.238
+2019,historical,polymer,PET,Polyethylene terephthalate,24.918
+1990,historical,polymer,PP,Polypropene,20.804
+1991,historical,polymer,PP,Polypropene,21.585
+1992,historical,polymer,PP,Polypropene,22.96
+1993,historical,polymer,PP,Polypropene,23.921
+1994,historical,polymer,PP,Polypropene,26.262
+1995,historical,polymer,PP,Polypropene,27.278
+1996,historical,polymer,PP,Polypropene,29.259
+1997,historical,polymer,PP,Polypropene,31.44
+1998,historical,polymer,PP,Polypropene,32.884
+1999,historical,polymer,PP,Polypropene,35.376
+2000,historical,polymer,PP,Polypropene,37.248
+2001,historical,polymer,PP,Polypropene,38.17
+2002,historical,polymer,PP,Polypropene,40.632
+2003,historical,polymer,PP,Polypropene,42.341
+2004,historical,polymer,PP,Polypropene,45.058
+2005,historical,polymer,PP,Polypropene,46.361
+2006,historical,polymer,PP,Polypropene,49.315
+2007,historical,polymer,PP,Polypropene,52.107
+2008,historical,polymer,PP,Polypropene,49.682
+2009,historical,polymer,PP,Polypropene,50.985
+2010,historical,polymer,PP,Polypropene,55.357
+2011,historical,polymer,PP,Polypropene,57.614
+2012,historical,polymer,PP,Polypropene,59.815
+2013,historical,polymer,PP,Polypropene,62.397
+2014,historical,polymer,PP,Polypropene,63.531
+2015,historical,polymer,PP,Polypropene,65.416
+2016,historical,polymer,PP,Polypropene,66.631
+2017,historical,polymer,PP,Polypropene,68.522
+2018,historical,polymer,PP,Polypropene,70.652
+2019,historical,polymer,PP,Polypropene,72.805
+1990,historical,polymer,PS,Polystyrene,6.353
+1991,historical,polymer,PS,Polystyrene,6.582
+1992,historical,polymer,PS,Polystyrene,6.991
+1993,historical,polymer,PS,Polystyrene,7.273
+1994,historical,polymer,PS,Polystyrene,7.972
+1995,historical,polymer,PS,Polystyrene,8.267
+1996,historical,polymer,PS,Polystyrene,8.853
+1997,historical,polymer,PS,Polystyrene,9.498
+1998,historical,polymer,PS,Polystyrene,9.917
+1999,historical,polymer,PS,Polystyrene,10.65
+2000,historical,polymer,PS,Polystyrene,11.194
+2001,historical,polymer,PS,Polystyrene,11.451
+2002,historical,polymer,PS,Polystyrene,12.167
+2003,historical,polymer,PS,Polystyrene,12.656
+2004,historical,polymer,PS,Polystyrene,13.443
+2005,historical,polymer,PS,Polystyrene,13.805
+2006,historical,polymer,PS,Polystyrene,14.656
+2007,historical,polymer,PS,Polystyrene,15.456
+2008,historical,polymer,PS,Polystyrene,14.707
+2009,historical,polymer,PS,Polystyrene,15.063
+2010,historical,polymer,PS,Polystyrene,16.32
+2011,historical,polymer,PS,Polystyrene,16.95
+2012,historical,polymer,PS,Polystyrene,17.56
+2013,historical,polymer,PS,Polystyrene,18.279
+2014,historical,polymer,PS,Polystyrene,18.57
+2015,historical,polymer,PS,Polystyrene,18.898
+2016,historical,polymer,PS,Polystyrene,19.229
+2017,historical,polymer,PS,Polystyrene,19.82
+2018,historical,polymer,PS,Polystyrene,20.486
+2019,historical,polymer,PS,Polystyrene,21.116
+1990,historical,polymer,PUR,Polyurethane,5.371
+1991,historical,polymer,PUR,Polyurethane,5.567
+1992,historical,polymer,PUR,Polyurethane,5.915
+1993,historical,polymer,PUR,Polyurethane,6.155
+1994,historical,polymer,PUR,Polyurethane,6.75
+1995,historical,polymer,PUR,Polyurethane,7.002
+1996,historical,polymer,PUR,Polyurethane,7.502
+1997,historical,polymer,PUR,Polyurethane,8.051
+1998,historical,polymer,PUR,Polyurethane,8.409
+1999,historical,polymer,PUR,Polyurethane,9.034
+2000,historical,polymer,PUR,Polyurethane,9.5
+2001,historical,polymer,PUR,Polyurethane,9.721
+2002,historical,polymer,PUR,Polyurethane,10.333
+2003,historical,polymer,PUR,Polyurethane,10.753
+2004,historical,polymer,PUR,Polyurethane,11.426
+2005,historical,polymer,PUR,Polyurethane,11.738
+2006,historical,polymer,PUR,Polyurethane,12.467
+2007,historical,polymer,PUR,Polyurethane,13.152
+2008,historical,polymer,PUR,Polyurethane,12.52
+2009,historical,polymer,PUR,Polyurethane,12.827
+2010,historical,polymer,PUR,Polyurethane,13.906
+2011,historical,polymer,PUR,Polyurethane,14.449
+2012,historical,polymer,PUR,Polyurethane,14.977
+2013,historical,polymer,PUR,Polyurethane,15.597
+2014,historical,polymer,PUR,Polyurethane,15.854
+2015,historical,polymer,PUR,Polyurethane,16.126
+2016,historical,polymer,PUR,Polyurethane,16.359
+2017,historical,polymer,PUR,Polyurethane,16.868
+2018,historical,polymer,PUR,Polyurethane,17.485
+2019,historical,polymer,PUR,Polyurethane,18.032
+1990,historical,polymer,PVC,Polyvinyl chloride,14.701
+1991,historical,polymer,PVC,Polyvinyl chloride,15.25
+1992,historical,polymer,PVC,Polyvinyl chloride,16.217
+1993,historical,polymer,PVC,Polyvinyl chloride,16.891
+1994,historical,polymer,PVC,Polyvinyl chloride,18.537
+1995,historical,polymer,PVC,Polyvinyl chloride,19.246
+1996,historical,polymer,PVC,Polyvinyl chloride,20.634
+1997,historical,polymer,PVC,Polyvinyl chloride,22.16
+1998,historical,polymer,PVC,Polyvinyl chloride,23.164
+1999,historical,polymer,PVC,Polyvinyl chloride,24.903
+2000,historical,polymer,PVC,Polyvinyl chloride,26.202
+2001,historical,polymer,PVC,Polyvinyl chloride,26.831
+2002,historical,polymer,PVC,Polyvinyl chloride,28.538
+2003,historical,polymer,PVC,Polyvinyl chloride,29.713
+2004,historical,polymer,PVC,Polyvinyl chloride,31.59
+2005,historical,polymer,PVC,Polyvinyl chloride,32.471
+2006,historical,polymer,PVC,Polyvinyl chloride,34.505
+2007,historical,polymer,PVC,Polyvinyl chloride,36.419
+2008,historical,polymer,PVC,Polyvinyl chloride,34.685
+2009,historical,polymer,PVC,Polyvinyl chloride,35.552
+2010,historical,polymer,PVC,Polyvinyl chloride,38.565
+2011,historical,polymer,PVC,Polyvinyl chloride,40.098
+2012,historical,polymer,PVC,Polyvinyl chloride,41.587
+2013,historical,polymer,PVC,Polyvinyl chloride,43.334
+2014,historical,polymer,PVC,Polyvinyl chloride,44.071
+2015,historical,polymer,PVC,Polyvinyl chloride,45.26
+2016,historical,polymer,PVC,Polyvinyl chloride,46.093
+2017,historical,polymer,PVC,Polyvinyl chloride,47.812
+2018,historical,polymer,PVC,Polyvinyl chloride,49.751
+2019,historical,polymer,PVC,Polyvinyl chloride,51.392
+1990,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.195
+1991,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.203
+1992,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.215
+1993,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.224
+1994,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.246
+1995,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.256
+1996,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.274
+1997,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.295
+1998,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.308
+1999,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.331
+2000,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.349
+2001,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.357
+2002,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.38
+2003,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.396
+2004,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.421
+2005,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.433
+2006,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.46
+2007,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.486
+2008,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.463
+2009,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.475
+2010,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.515
+2011,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.536
+2012,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.556
+2013,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.579
+2014,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.589
+2015,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.6
+2016,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.607
+2017,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.63
+2018,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.657
+2019,historical,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.682
+2019,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",8.944
+2020,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",8.799
+2021,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",8.997
+2022,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",9.274
+2023,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",9.548
+2024,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",9.813
+2025,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",10.082
+2026,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",10.358
+2027,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",10.636
+2028,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",10.935
+2029,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",11.243
+2030,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",11.565
+2031,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",11.893
+2032,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",12.231
+2033,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",12.579
+2034,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",12.938
+2035,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",13.304
+2036,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",13.674
+2037,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",14.062
+2038,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",14.458
+2039,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",14.862
+2040,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",15.278
+2041,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",15.694
+2042,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",16.116
+2043,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",16.546
+2044,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",16.986
+2045,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",17.434
+2046,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",17.888
+2047,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",18.351
+2048,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",18.825
+2049,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",19.31
+2050,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",19.804
+2051,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",20.31
+2052,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",20.826
+2053,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",21.356
+2054,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",21.897
+2055,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",22.452
+2056,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",23.011
+2057,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",23.586
+2058,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",24.17
+2059,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",24.775
+2060,baseline,polymer,ABS_ASA_SAN,"Acrylonitrile butadiene styrene, Acrylonitrile styrene acrylate, Styrene acrylonitrile resin",25.393
+2019,baseline,polymer,BIOPLASTICS,Bioplastics,2.326
+2020,baseline,polymer,BIOPLASTICS,Bioplastics,2.294
+2021,baseline,polymer,BIOPLASTICS,Bioplastics,2.345
+2022,baseline,polymer,BIOPLASTICS,Bioplastics,2.414
+2023,baseline,polymer,BIOPLASTICS,Bioplastics,2.479
+2024,baseline,polymer,BIOPLASTICS,Bioplastics,2.543
+2025,baseline,polymer,BIOPLASTICS,Bioplastics,2.609
+2026,baseline,polymer,BIOPLASTICS,Bioplastics,2.676
+2027,baseline,polymer,BIOPLASTICS,Bioplastics,2.744
+2028,baseline,polymer,BIOPLASTICS,Bioplastics,2.816
+2029,baseline,polymer,BIOPLASTICS,Bioplastics,2.89
+2030,baseline,polymer,BIOPLASTICS,Bioplastics,2.966
+2031,baseline,polymer,BIOPLASTICS,Bioplastics,3.044
+2032,baseline,polymer,BIOPLASTICS,Bioplastics,3.124
+2033,baseline,polymer,BIOPLASTICS,Bioplastics,3.205
+2034,baseline,polymer,BIOPLASTICS,Bioplastics,3.289
+2035,baseline,polymer,BIOPLASTICS,Bioplastics,3.373
+2036,baseline,polymer,BIOPLASTICS,Bioplastics,3.458
+2037,baseline,polymer,BIOPLASTICS,Bioplastics,3.546
+2038,baseline,polymer,BIOPLASTICS,Bioplastics,3.635
+2039,baseline,polymer,BIOPLASTICS,Bioplastics,3.726
+2040,baseline,polymer,BIOPLASTICS,Bioplastics,3.818
+2041,baseline,polymer,BIOPLASTICS,Bioplastics,3.912
+2042,baseline,polymer,BIOPLASTICS,Bioplastics,4.006
+2043,baseline,polymer,BIOPLASTICS,Bioplastics,4.102
+2044,baseline,polymer,BIOPLASTICS,Bioplastics,4.199
+2045,baseline,polymer,BIOPLASTICS,Bioplastics,4.298
+2046,baseline,polymer,BIOPLASTICS,Bioplastics,4.398
+2047,baseline,polymer,BIOPLASTICS,Bioplastics,4.5
+2048,baseline,polymer,BIOPLASTICS,Bioplastics,4.603
+2049,baseline,polymer,BIOPLASTICS,Bioplastics,4.708
+2050,baseline,polymer,BIOPLASTICS,Bioplastics,4.816
+2051,baseline,polymer,BIOPLASTICS,Bioplastics,4.925
+2052,baseline,polymer,BIOPLASTICS,Bioplastics,5.035
+2053,baseline,polymer,BIOPLASTICS,Bioplastics,5.148
+2054,baseline,polymer,BIOPLASTICS,Bioplastics,5.264
+2055,baseline,polymer,BIOPLASTICS,Bioplastics,5.381
+2056,baseline,polymer,BIOPLASTICS,Bioplastics,5.5
+2057,baseline,polymer,BIOPLASTICS,Bioplastics,5.622
+2058,baseline,polymer,BIOPLASTICS,Bioplastics,5.746
+2059,baseline,polymer,BIOPLASTICS,Bioplastics,5.873
+2060,baseline,polymer,BIOPLASTICS,Bioplastics,6.006
+2019,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.734
+2020,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.607
+2021,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.707
+2022,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),7.932
+2023,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),8.166
+2024,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),8.363
+2025,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),8.554
+2026,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),8.727
+2027,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),8.903
+2028,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),9.074
+2029,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),9.252
+2030,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),9.441
+2031,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),9.649
+2032,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),9.861
+2033,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),10.075
+2034,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),10.289
+2035,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),10.512
+2036,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),10.74
+2037,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),10.967
+2038,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),11.198
+2039,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),11.441
+2040,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),11.686
+2041,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),11.921
+2042,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),12.153
+2043,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),12.383
+2044,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),12.618
+2045,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),12.859
+2046,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),13.105
+2047,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),13.343
+2048,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),13.59
+2049,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),13.829
+2050,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),14.068
+2051,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),14.308
+2052,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),14.55
+2053,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),14.793
+2054,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),15.039
+2055,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),15.285
+2056,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),15.532
+2057,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),15.782
+2058,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),16.037
+2059,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),16.296
+2060,baseline,polymer,ELASTOMERS_TYRES,Elastomers (tyres),16.564
+2019,baseline,polymer,FIBERS,Fibres,60.448
+2020,baseline,polymer,FIBERS,Fibres,58.928
+2021,baseline,polymer,FIBERS,Fibres,60.634
+2022,baseline,polymer,FIBERS,Fibres,62.571
+2023,baseline,polymer,FIBERS,Fibres,64.382
+2024,baseline,polymer,FIBERS,Fibres,66.186
+2025,baseline,polymer,FIBERS,Fibres,68.004
+2026,baseline,polymer,FIBERS,Fibres,69.874
+2027,baseline,polymer,FIBERS,Fibres,71.736
+2028,baseline,polymer,FIBERS,Fibres,73.718
+2029,baseline,polymer,FIBERS,Fibres,75.743
+2030,baseline,polymer,FIBERS,Fibres,77.81
+2031,baseline,polymer,FIBERS,Fibres,79.956
+2032,baseline,polymer,FIBERS,Fibres,82.164
+2033,baseline,polymer,FIBERS,Fibres,84.446
+2034,baseline,polymer,FIBERS,Fibres,86.775
+2035,baseline,polymer,FIBERS,Fibres,89.172
+2036,baseline,polymer,FIBERS,Fibres,91.639
+2037,baseline,polymer,FIBERS,Fibres,94.195
+2038,baseline,polymer,FIBERS,Fibres,96.792
+2039,baseline,polymer,FIBERS,Fibres,99.423
+2040,baseline,polymer,FIBERS,Fibres,102.115
+2041,baseline,polymer,FIBERS,Fibres,104.786
+2042,baseline,polymer,FIBERS,Fibres,107.479
+2043,baseline,polymer,FIBERS,Fibres,110.157
+2044,baseline,polymer,FIBERS,Fibres,112.842
+2045,baseline,polymer,FIBERS,Fibres,115.571
+2046,baseline,polymer,FIBERS,Fibres,118.305
+2047,baseline,polymer,FIBERS,Fibres,121.072
+2048,baseline,polymer,FIBERS,Fibres,123.866
+2049,baseline,polymer,FIBERS,Fibres,126.662
+2050,baseline,polymer,FIBERS,Fibres,129.423
+2051,baseline,polymer,FIBERS,Fibres,132.283
+2052,baseline,polymer,FIBERS,Fibres,135.174
+2053,baseline,polymer,FIBERS,Fibres,138.092
+2054,baseline,polymer,FIBERS,Fibres,141.037
+2055,baseline,polymer,FIBERS,Fibres,144.003
+2056,baseline,polymer,FIBERS,Fibres,146.951
+2057,baseline,polymer,FIBERS,Fibres,149.927
+2058,baseline,polymer,FIBERS,Fibres,152.929
+2059,baseline,polymer,FIBERS,Fibres,155.978
+2060,baseline,polymer,FIBERS,Fibres,159.247
+2019,baseline,polymer,HDPE,High-density polyethylene,55.544
+2020,baseline,polymer,HDPE,High-density polyethylene,54.589
+2021,baseline,polymer,HDPE,High-density polyethylene,55.831
+2022,baseline,polymer,HDPE,High-density polyethylene,57.436
+2023,baseline,polymer,HDPE,High-density polyethylene,58.969
+2024,baseline,polymer,HDPE,High-density polyethylene,60.46
+2025,baseline,polymer,HDPE,High-density polyethylene,61.974
+2026,baseline,polymer,HDPE,High-density polyethylene,63.528
+2027,baseline,polymer,HDPE,High-density polyethylene,65.087
+2028,baseline,polymer,HDPE,High-density polyethylene,66.724
+2029,baseline,polymer,HDPE,High-density polyethylene,68.413
+2030,baseline,polymer,HDPE,High-density polyethylene,70.158
+2031,baseline,polymer,HDPE,High-density polyethylene,71.95
+2032,baseline,polymer,HDPE,High-density polyethylene,73.778
+2033,baseline,polymer,HDPE,High-density polyethylene,75.632
+2034,baseline,polymer,HDPE,High-density polyethylene,77.523
+2035,baseline,polymer,HDPE,High-density polyethylene,79.43
+2036,baseline,polymer,HDPE,High-density polyethylene,81.354
+2037,baseline,polymer,HDPE,High-density polyethylene,83.339
+2038,baseline,polymer,HDPE,High-density polyethylene,85.354
+2039,baseline,polymer,HDPE,High-density polyethylene,87.409
+2040,baseline,polymer,HDPE,High-density polyethylene,89.494
+2041,baseline,polymer,HDPE,High-density polyethylene,91.608
+2042,baseline,polymer,HDPE,High-density polyethylene,93.749
+2043,baseline,polymer,HDPE,High-density polyethylene,95.939
+2044,baseline,polymer,HDPE,High-density polyethylene,98.174
+2045,baseline,polymer,HDPE,High-density polyethylene,100.441
+2046,baseline,polymer,HDPE,High-density polyethylene,102.748
+2047,baseline,polymer,HDPE,High-density polyethylene,105.075
+2048,baseline,polymer,HDPE,High-density polyethylene,107.461
+2049,baseline,polymer,HDPE,High-density polyethylene,109.892
+2050,baseline,polymer,HDPE,High-density polyethylene,112.394
+2051,baseline,polymer,HDPE,High-density polyethylene,114.92
+2052,baseline,polymer,HDPE,High-density polyethylene,117.496
+2053,baseline,polymer,HDPE,High-density polyethylene,120.136
+2054,baseline,polymer,HDPE,High-density polyethylene,122.829
+2055,baseline,polymer,HDPE,High-density polyethylene,125.588
+2056,baseline,polymer,HDPE,High-density polyethylene,128.391
+2057,baseline,polymer,HDPE,High-density polyethylene,131.271
+2058,baseline,polymer,HDPE,High-density polyethylene,134.21
+2059,baseline,polymer,HDPE,High-density polyethylene,137.236
+2060,baseline,polymer,HDPE,High-density polyethylene,140.33
+2019,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",54.303
+2020,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",53.732
+2021,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",54.816
+2022,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",56.569
+2023,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",58.237
+2024,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",59.937
+2025,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",61.696
+2026,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",63.521
+2027,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",65.376
+2028,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",67.342
+2029,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",69.39
+2030,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",71.524
+2031,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",73.725
+2032,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",75.988
+2033,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",78.3
+2034,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",80.672
+2035,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",83.074
+2036,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",85.51
+2037,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",88.041
+2038,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",90.624
+2039,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",93.271
+2040,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",95.967
+2041,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",98.717
+2042,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",101.526
+2043,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",104.415
+2044,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",107.375
+2045,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",110.39
+2046,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",113.469
+2047,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",116.59
+2048,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",119.802
+2049,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",123.083
+2050,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",126.462
+2051,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",129.882
+2052,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",133.374
+2053,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",136.959
+2054,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",140.621
+2055,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",144.381
+2056,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",148.295
+2057,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",152.322
+2058,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",156.438
+2059,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",160.686
+2060,baseline,polymer,LDPE_LLDPE,"Low-density polyethylene, Linear low-density polyethylene",165.107
+2019,baseline,polymer,MARINE_COATINGS,Marine coatings,0.541
+2020,baseline,polymer,MARINE_COATINGS,Marine coatings,0.527
+2021,baseline,polymer,MARINE_COATINGS,Marine coatings,0.543
+2022,baseline,polymer,MARINE_COATINGS,Marine coatings,0.563
+2023,baseline,polymer,MARINE_COATINGS,Marine coatings,0.584
+2024,baseline,polymer,MARINE_COATINGS,Marine coatings,0.604
+2025,baseline,polymer,MARINE_COATINGS,Marine coatings,0.623
+2026,baseline,polymer,MARINE_COATINGS,Marine coatings,0.643
+2027,baseline,polymer,MARINE_COATINGS,Marine coatings,0.662
+2028,baseline,polymer,MARINE_COATINGS,Marine coatings,0.684
+2029,baseline,polymer,MARINE_COATINGS,Marine coatings,0.706
+2030,baseline,polymer,MARINE_COATINGS,Marine coatings,0.728
+2031,baseline,polymer,MARINE_COATINGS,Marine coatings,0.751
+2032,baseline,polymer,MARINE_COATINGS,Marine coatings,0.775
+2033,baseline,polymer,MARINE_COATINGS,Marine coatings,0.8
+2034,baseline,polymer,MARINE_COATINGS,Marine coatings,0.825
+2035,baseline,polymer,MARINE_COATINGS,Marine coatings,0.852
+2036,baseline,polymer,MARINE_COATINGS,Marine coatings,0.879
+2037,baseline,polymer,MARINE_COATINGS,Marine coatings,0.908
+2038,baseline,polymer,MARINE_COATINGS,Marine coatings,0.938
+2039,baseline,polymer,MARINE_COATINGS,Marine coatings,0.968
+2040,baseline,polymer,MARINE_COATINGS,Marine coatings,0.999
+2041,baseline,polymer,MARINE_COATINGS,Marine coatings,1.029
+2042,baseline,polymer,MARINE_COATINGS,Marine coatings,1.06
+2043,baseline,polymer,MARINE_COATINGS,Marine coatings,1.09
+2044,baseline,polymer,MARINE_COATINGS,Marine coatings,1.121
+2045,baseline,polymer,MARINE_COATINGS,Marine coatings,1.152
+2046,baseline,polymer,MARINE_COATINGS,Marine coatings,1.183
+2047,baseline,polymer,MARINE_COATINGS,Marine coatings,1.215
+2048,baseline,polymer,MARINE_COATINGS,Marine coatings,1.247
+2049,baseline,polymer,MARINE_COATINGS,Marine coatings,1.279
+2050,baseline,polymer,MARINE_COATINGS,Marine coatings,1.31
+2051,baseline,polymer,MARINE_COATINGS,Marine coatings,1.343
+2052,baseline,polymer,MARINE_COATINGS,Marine coatings,1.376
+2053,baseline,polymer,MARINE_COATINGS,Marine coatings,1.41
+2054,baseline,polymer,MARINE_COATINGS,Marine coatings,1.444
+2055,baseline,polymer,MARINE_COATINGS,Marine coatings,1.479
+2056,baseline,polymer,MARINE_COATINGS,Marine coatings,1.513
+2057,baseline,polymer,MARINE_COATINGS,Marine coatings,1.548
+2058,baseline,polymer,MARINE_COATINGS,Marine coatings,1.583
+2059,baseline,polymer,MARINE_COATINGS,Marine coatings,1.62
+2060,baseline,polymer,MARINE_COATINGS,Marine coatings,1.658
+2019,baseline,polymer,OTHER,Other,80.96
+2020,baseline,polymer,OTHER,Other,78.575
+2021,baseline,polymer,OTHER,Other,80.904
+2022,baseline,polymer,OTHER,Other,83.612
+2023,baseline,polymer,OTHER,Other,86.268
+2024,baseline,polymer,OTHER,Other,88.806
+2025,baseline,polymer,OTHER,Other,91.357
+2026,baseline,polymer,OTHER,Other,93.955
+2027,baseline,polymer,OTHER,Other,96.545
+2028,baseline,polymer,OTHER,Other,99.268
+2029,baseline,polymer,OTHER,Other,102.084
+2030,baseline,polymer,OTHER,Other,105.021
+2031,baseline,polymer,OTHER,Other,107.992
+2032,baseline,polymer,OTHER,Other,111.05
+2033,baseline,polymer,OTHER,Other,114.162
+2034,baseline,polymer,OTHER,Other,117.368
+2035,baseline,polymer,OTHER,Other,120.611
+2036,baseline,polymer,OTHER,Other,123.852
+2037,baseline,polymer,OTHER,Other,127.208
+2038,baseline,polymer,OTHER,Other,130.633
+2039,baseline,polymer,OTHER,Other,134.123
+2040,baseline,polymer,OTHER,Other,137.683
+2041,baseline,polymer,OTHER,Other,141.26
+2042,baseline,polymer,OTHER,Other,144.845
+2043,baseline,polymer,OTHER,Other,148.508
+2044,baseline,polymer,OTHER,Other,152.253
+2045,baseline,polymer,OTHER,Other,156.065
+2046,baseline,polymer,OTHER,Other,159.949
+2047,baseline,polymer,OTHER,Other,163.861
+2048,baseline,polymer,OTHER,Other,167.883
+2049,baseline,polymer,OTHER,Other,171.998
+2050,baseline,polymer,OTHER,Other,176.238
+2051,baseline,polymer,OTHER,Other,180.535
+2052,baseline,polymer,OTHER,Other,184.931
+2053,baseline,polymer,OTHER,Other,189.445
+2054,baseline,polymer,OTHER,Other,194.056
+2055,baseline,polymer,OTHER,Other,198.779
+2056,baseline,polymer,OTHER,Other,203.551
+2057,baseline,polymer,OTHER,Other,208.44
+2058,baseline,polymer,OTHER,Other,213.424
+2059,baseline,polymer,OTHER,Other,218.541
+2060,baseline,polymer,OTHER,Other,223.701
+2019,baseline,polymer,PET,Polyethylene terephthalate,24.918
+2020,baseline,polymer,PET,Polyethylene terephthalate,24.674
+2021,baseline,polymer,PET,Polyethylene terephthalate,25.216
+2022,baseline,polymer,PET,Polyethylene terephthalate,25.958
+2023,baseline,polymer,PET,Polyethylene terephthalate,26.594
+2024,baseline,polymer,PET,Polyethylene terephthalate,27.251
+2025,baseline,polymer,PET,Polyethylene terephthalate,27.924
+2026,baseline,polymer,PET,Polyethylene terephthalate,28.619
+2027,baseline,polymer,PET,Polyethylene terephthalate,29.317
+2028,baseline,polymer,PET,Polyethylene terephthalate,30.05
+2029,baseline,polymer,PET,Polyethylene terephthalate,30.812
+2030,baseline,polymer,PET,Polyethylene terephthalate,31.604
+2031,baseline,polymer,PET,Polyethylene terephthalate,32.411
+2032,baseline,polymer,PET,Polyethylene terephthalate,33.235
+2033,baseline,polymer,PET,Polyethylene terephthalate,34.068
+2034,baseline,polymer,PET,Polyethylene terephthalate,34.915
+2035,baseline,polymer,PET,Polyethylene terephthalate,35.759
+2036,baseline,polymer,PET,Polyethylene terephthalate,36.596
+2037,baseline,polymer,PET,Polyethylene terephthalate,37.453
+2038,baseline,polymer,PET,Polyethylene terephthalate,38.317
+2039,baseline,polymer,PET,Polyethylene terephthalate,39.192
+2040,baseline,polymer,PET,Polyethylene terephthalate,40.071
+2041,baseline,polymer,PET,Polyethylene terephthalate,40.96
+2042,baseline,polymer,PET,Polyethylene terephthalate,41.866
+2043,baseline,polymer,PET,Polyethylene terephthalate,42.798
+2044,baseline,polymer,PET,Polyethylene terephthalate,43.747
+2045,baseline,polymer,PET,Polyethylene terephthalate,44.703
+2046,baseline,polymer,PET,Polyethylene terephthalate,45.675
+2047,baseline,polymer,PET,Polyethylene terephthalate,46.649
+2048,baseline,polymer,PET,Polyethylene terephthalate,47.651
+2049,baseline,polymer,PET,Polyethylene terephthalate,48.668
+2050,baseline,polymer,PET,Polyethylene terephthalate,49.719
+2051,baseline,polymer,PET,Polyethylene terephthalate,50.767
+2052,baseline,polymer,PET,Polyethylene terephthalate,51.831
+2053,baseline,polymer,PET,Polyethylene terephthalate,52.919
+2054,baseline,polymer,PET,Polyethylene terephthalate,54.025
+2055,baseline,polymer,PET,Polyethylene terephthalate,55.152
+2056,baseline,polymer,PET,Polyethylene terephthalate,56.293
+2057,baseline,polymer,PET,Polyethylene terephthalate,57.462
+2058,baseline,polymer,PET,Polyethylene terephthalate,58.653
+2059,baseline,polymer,PET,Polyethylene terephthalate,59.873
+2060,baseline,polymer,PET,Polyethylene terephthalate,61.173
+2019,baseline,polymer,PP,Polypropene,72.805
+2020,baseline,polymer,PP,Polypropene,71.883
+2021,baseline,polymer,PP,Polypropene,73.483
+2022,baseline,polymer,PP,Polypropene,75.672
+2023,baseline,polymer,PP,Polypropene,77.758
+2024,baseline,polymer,PP,Polypropene,79.841
+2025,baseline,polymer,PP,Polypropene,81.962
+2026,baseline,polymer,PP,Polypropene,84.147
+2027,baseline,polymer,PP,Polypropene,86.348
+2028,baseline,polymer,PP,Polypropene,88.676
+2029,baseline,polymer,PP,Polypropene,91.083
+2030,baseline,polymer,PP,Polypropene,93.577
+2031,baseline,polymer,PP,Polypropene,96.132
+2032,baseline,polymer,PP,Polypropene,98.751
+2033,baseline,polymer,PP,Polypropene,101.42
+2034,baseline,polymer,PP,Polypropene,104.152
+2035,baseline,polymer,PP,Polypropene,106.916
+2036,baseline,polymer,PP,Polypropene,109.708
+2037,baseline,polymer,PP,Polypropene,112.598
+2038,baseline,polymer,PP,Polypropene,115.535
+2039,baseline,polymer,PP,Polypropene,118.529
+2040,baseline,polymer,PP,Polypropene,121.574
+2041,baseline,polymer,PP,Polypropene,124.638
+2042,baseline,polymer,PP,Polypropene,127.746
+2043,baseline,polymer,PP,Polypropene,130.921
+2044,baseline,polymer,PP,Polypropene,134.157
+2045,baseline,polymer,PP,Polypropene,137.439
+2046,baseline,polymer,PP,Polypropene,140.773
+2047,baseline,polymer,PP,Polypropene,144.143
+2048,baseline,polymer,PP,Polypropene,147.599
+2049,baseline,polymer,PP,Polypropene,151.122
+2050,baseline,polymer,PP,Polypropene,154.733
+2051,baseline,polymer,PP,Polypropene,158.395
+2052,baseline,polymer,PP,Polypropene,162.128
+2053,baseline,polymer,PP,Polypropene,165.956
+2054,baseline,polymer,PP,Polypropene,169.856
+2055,baseline,polymer,PP,Polypropene,173.854
+2056,baseline,polymer,PP,Polypropene,177.894
+2057,baseline,polymer,PP,Polypropene,182.042
+2058,baseline,polymer,PP,Polypropene,186.266
+2059,baseline,polymer,PP,Polypropene,190.617
+2060,baseline,polymer,PP,Polypropene,195.117
+2019,baseline,polymer,PS,Polystyrene,21.116
+2020,baseline,polymer,PS,Polystyrene,20.633
+2021,baseline,polymer,PS,Polystyrene,21.142
+2022,baseline,polymer,PS,Polystyrene,21.761
+2023,baseline,polymer,PS,Polystyrene,22.363
+2024,baseline,polymer,PS,Polystyrene,22.938
+2025,baseline,polymer,PS,Polystyrene,23.518
+2026,baseline,polymer,PS,Polystyrene,24.11
+2027,baseline,polymer,PS,Polystyrene,24.703
+2028,baseline,polymer,PS,Polystyrene,25.332
+2029,baseline,polymer,PS,Polystyrene,25.981
+2030,baseline,polymer,PS,Polystyrene,26.652
+2031,baseline,polymer,PS,Polystyrene,27.343
+2032,baseline,polymer,PS,Polystyrene,28.05
+2033,baseline,polymer,PS,Polystyrene,28.771
+2034,baseline,polymer,PS,Polystyrene,29.508
+2035,baseline,polymer,PS,Polystyrene,30.255
+2036,baseline,polymer,PS,Polystyrene,31.012
+2037,baseline,polymer,PS,Polystyrene,31.798
+2038,baseline,polymer,PS,Polystyrene,32.598
+2039,baseline,polymer,PS,Polystyrene,33.416
+2040,baseline,polymer,PS,Polystyrene,34.25
+2041,baseline,polymer,PS,Polystyrene,35.098
+2042,baseline,polymer,PS,Polystyrene,35.958
+2043,baseline,polymer,PS,Polystyrene,36.84
+2044,baseline,polymer,PS,Polystyrene,37.74
+2045,baseline,polymer,PS,Polystyrene,38.657
+2046,baseline,polymer,PS,Polystyrene,39.592
+2047,baseline,polymer,PS,Polystyrene,40.539
+2048,baseline,polymer,PS,Polystyrene,41.511
+2049,baseline,polymer,PS,Polystyrene,42.504
+2050,baseline,polymer,PS,Polystyrene,43.524
+2051,baseline,polymer,PS,Polystyrene,44.56
+2052,baseline,polymer,PS,Polystyrene,45.616
+2053,baseline,polymer,PS,Polystyrene,46.701
+2054,baseline,polymer,PS,Polystyrene,47.808
+2055,baseline,polymer,PS,Polystyrene,48.945
+2056,baseline,polymer,PS,Polystyrene,50.098
+2057,baseline,polymer,PS,Polystyrene,51.286
+2058,baseline,polymer,PS,Polystyrene,52.498
+2059,baseline,polymer,PS,Polystyrene,53.749
+2060,baseline,polymer,PS,Polystyrene,55.002
+2019,baseline,polymer,PUR,Polyurethane,18.032
+2020,baseline,polymer,PUR,Polyurethane,17.493
+2021,baseline,polymer,PUR,Polyurethane,17.988
+2022,baseline,polymer,PUR,Polyurethane,18.559
+2023,baseline,polymer,PUR,Polyurethane,19.127
+2024,baseline,polymer,PUR,Polyurethane,19.657
+2025,baseline,polymer,PUR,Polyurethane,20.191
+2026,baseline,polymer,PUR,Polyurethane,20.733
+2027,baseline,polymer,PUR,Polyurethane,21.273
+2028,baseline,polymer,PUR,Polyurethane,21.841
+2029,baseline,polymer,PUR,Polyurethane,22.428
+2030,baseline,polymer,PUR,Polyurethane,23.039
+2031,baseline,polymer,PUR,Polyurethane,23.661
+2032,baseline,polymer,PUR,Polyurethane,24.299
+2033,baseline,polymer,PUR,Polyurethane,24.947
+2034,baseline,polymer,PUR,Polyurethane,25.613
+2035,baseline,polymer,PUR,Polyurethane,26.286
+2036,baseline,polymer,PUR,Polyurethane,26.96
+2037,baseline,polymer,PUR,Polyurethane,27.661
+2038,baseline,polymer,PUR,Polyurethane,28.376
+2039,baseline,polymer,PUR,Polyurethane,29.106
+2040,baseline,polymer,PUR,Polyurethane,29.852
+2041,baseline,polymer,PUR,Polyurethane,30.609
+2042,baseline,polymer,PUR,Polyurethane,31.369
+2043,baseline,polymer,PUR,Polyurethane,32.147
+2044,baseline,polymer,PUR,Polyurethane,32.944
+2045,baseline,polymer,PUR,Polyurethane,33.757
+2046,baseline,polymer,PUR,Polyurethane,34.587
+2047,baseline,polymer,PUR,Polyurethane,35.425
+2048,baseline,polymer,PUR,Polyurethane,36.286
+2049,baseline,polymer,PUR,Polyurethane,37.167
+2050,baseline,polymer,PUR,Polyurethane,38.076
+2051,baseline,polymer,PUR,Polyurethane,38.996
+2052,baseline,polymer,PUR,Polyurethane,39.938
+2053,baseline,polymer,PUR,Polyurethane,40.905
+2054,baseline,polymer,PUR,Polyurethane,41.894
+2055,baseline,polymer,PUR,Polyurethane,42.908
+2056,baseline,polymer,PUR,Polyurethane,43.934
+2057,baseline,polymer,PUR,Polyurethane,44.989
+2058,baseline,polymer,PUR,Polyurethane,46.066
+2059,baseline,polymer,PUR,Polyurethane,47.174
+2060,baseline,polymer,PUR,Polyurethane,48.274
+2019,baseline,polymer,PVC,Polyvinyl chloride,51.392
+2020,baseline,polymer,PVC,Polyvinyl chloride,49.162
+2021,baseline,polymer,PVC,Polyvinyl chloride,50.821
+2022,baseline,polymer,PVC,Polyvinyl chloride,52.376
+2023,baseline,polymer,PVC,Polyvinyl chloride,53.949
+2024,baseline,polymer,PVC,Polyvinyl chloride,55.368
+2025,baseline,polymer,PVC,Polyvinyl chloride,56.77
+2026,baseline,polymer,PVC,Polyvinyl chloride,58.182
+2027,baseline,polymer,PVC,Polyvinyl chloride,59.576
+2028,baseline,polymer,PVC,Polyvinyl chloride,61.041
+2029,baseline,polymer,PVC,Polyvinyl chloride,62.552
+2030,baseline,polymer,PVC,Polyvinyl chloride,64.115
+2031,baseline,polymer,PVC,Polyvinyl chloride,65.725
+2032,baseline,polymer,PVC,Polyvinyl chloride,67.37
+2033,baseline,polymer,PVC,Polyvinyl chloride,69.041
+2034,baseline,polymer,PVC,Polyvinyl chloride,70.751
+2035,baseline,polymer,PVC,Polyvinyl chloride,72.482
+2036,baseline,polymer,PVC,Polyvinyl chloride,74.239
+2037,baseline,polymer,PVC,Polyvinyl chloride,76.053
+2038,baseline,polymer,PVC,Polyvinyl chloride,77.906
+2039,baseline,polymer,PVC,Polyvinyl chloride,79.803
+2040,baseline,polymer,PVC,Polyvinyl chloride,81.737
+2041,baseline,polymer,PVC,Polyvinyl chloride,83.717
+2042,baseline,polymer,PVC,Polyvinyl chloride,85.722
+2043,baseline,polymer,PVC,Polyvinyl chloride,87.781
+2044,baseline,polymer,PVC,Polyvinyl chloride,89.892
+2045,baseline,polymer,PVC,Polyvinyl chloride,92.046
+2046,baseline,polymer,PVC,Polyvinyl chloride,94.254
+2047,baseline,polymer,PVC,Polyvinyl chloride,96.49
+2048,baseline,polymer,PVC,Polyvinyl chloride,98.795
+2049,baseline,polymer,PVC,Polyvinyl chloride,101.156
+2050,baseline,polymer,PVC,Polyvinyl chloride,103.604
+2051,baseline,polymer,PVC,Polyvinyl chloride,106.077
+2052,baseline,polymer,PVC,Polyvinyl chloride,108.612
+2053,baseline,polymer,PVC,Polyvinyl chloride,111.218
+2054,baseline,polymer,PVC,Polyvinyl chloride,113.889
+2055,baseline,polymer,PVC,Polyvinyl chloride,116.631
+2056,baseline,polymer,PVC,Polyvinyl chloride,119.431
+2057,baseline,polymer,PVC,Polyvinyl chloride,122.312
+2058,baseline,polymer,PVC,Polyvinyl chloride,125.267
+2059,baseline,polymer,PVC,Polyvinyl chloride,128.309
+2060,baseline,polymer,PVC,Polyvinyl chloride,131.169
+2019,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.682
+2020,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.635
+2021,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.665
+2022,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.689
+2023,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.714
+2024,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.736
+2025,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.757
+2026,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.778
+2027,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.799
+2028,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.82
+2029,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.842
+2030,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.864
+2031,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.888
+2032,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.912
+2033,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.937
+2034,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.962
+2035,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,0.988
+2036,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.015
+2037,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.043
+2038,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.071
+2039,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.1
+2040,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.13
+2041,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.159
+2042,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.19
+2043,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.221
+2044,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.253
+2045,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.285
+2046,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.319
+2047,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.353
+2048,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.388
+2049,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.424
+2050,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.461
+2051,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.499
+2052,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.538
+2053,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.578
+2054,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.62
+2055,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.662
+2056,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.705
+2057,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.749
+2058,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.795
+2059,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.842
+2060,baseline,polymer,ROAD_MARKING_COATINGS,Road marking coatings,1.885
+1990,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,21.872
+1991,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,22.684
+1992,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,24.119
+1993,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,25.116
+1994,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,27.558
+1995,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,28.606
+1996,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,30.661
+1997,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,32.922
+1998,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,34.405
+1999,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,36.978
+2000,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,38.897
+2001,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,39.82
+2002,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,42.341
+2003,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,44.072
+2004,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,46.843
+2005,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,48.135
+2006,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,51.134
+2007,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,53.952
+2008,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,51.366
+2009,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,52.633
+2010,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,57.087
+2011,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,59.35
+2012,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,61.545
+2013,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,64.123
+2014,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,65.204
+2015,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,66.882
+2016,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,68.234
+2017,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,71.105
+2018,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,74.301
+2019,historical,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,76.893
+1990,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,13.77
+1991,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,14.277
+1992,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,15.177
+1993,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,15.801
+1994,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,17.336
+1995,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,17.993
+1996,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,19.286
+1997,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,20.708
+1998,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,21.642
+1999,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,23.263
+2000,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,24.474
+2001,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,25.06
+2002,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,26.654
+2003,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,27.751
+2004,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,29.506
+2005,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,30.332
+2006,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,32.236
+2007,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,34.029
+2008,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,32.415
+2009,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,33.233
+2010,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,36.041
+2011,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,37.465
+2012,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,38.849
+2013,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,40.476
+2014,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,41.161
+2015,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,42.235
+2016,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,42.938
+2017,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,44.026
+2018,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,45.307
+2019,historical,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,46.662
+1990,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,5.251
+1991,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,5.444
+1992,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,5.787
+1993,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,6.024
+1994,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,6.608
+1995,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,6.858
+1996,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,7.349
+1997,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,7.89
+1998,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,8.245
+1999,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,8.861
+2000,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,9.321
+2001,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,9.542
+2002,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,10.147
+2003,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,10.562
+2004,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,11.228
+2005,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,11.54
+2006,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,12.262
+2007,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,12.941
+2008,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,12.324
+2009,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,12.633
+2010,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,13.699
+2011,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,14.24
+2012,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,14.766
+2013,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,15.383
+2014,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,15.643
+2015,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,15.942
+2016,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,15.903
+2017,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,16.264
+2018,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,16.815
+2019,historical,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,17.305
+1990,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,0.817
+1991,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,0.846
+1992,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,0.898
+1993,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,0.934
+1994,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.024
+1995,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.062
+1996,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.136
+1997,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.219
+1998,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.272
+1999,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.365
+2000,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.434
+2001,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.466
+2002,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.557
+2003,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.618
+2004,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.717
+2005,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.762
+2006,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.869
+2007,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.969
+2008,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.872
+2009,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,1.915
+2010,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.067
+2011,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.139
+2012,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.207
+2013,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.288
+2014,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.315
+2015,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.427
+2016,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.419
+2017,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.495
+2018,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.599
+2019,historical,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.683
+1990,historical,application,MARINE_COATINGS,Marine Coatings,0.163
+1991,historical,application,MARINE_COATINGS,Marine Coatings,0.169
+1992,historical,application,MARINE_COATINGS,Marine Coatings,0.18
+1993,historical,application,MARINE_COATINGS,Marine Coatings,0.187
+1994,historical,application,MARINE_COATINGS,Marine Coatings,0.205
+1995,historical,application,MARINE_COATINGS,Marine Coatings,0.213
+1996,historical,application,MARINE_COATINGS,Marine Coatings,0.228
+1997,historical,application,MARINE_COATINGS,Marine Coatings,0.245
+1998,historical,application,MARINE_COATINGS,Marine Coatings,0.257
+1999,historical,application,MARINE_COATINGS,Marine Coatings,0.276
+2000,historical,application,MARINE_COATINGS,Marine Coatings,0.29
+2001,historical,application,MARINE_COATINGS,Marine Coatings,0.297
+2002,historical,application,MARINE_COATINGS,Marine Coatings,0.316
+2003,historical,application,MARINE_COATINGS,Marine Coatings,0.329
+2004,historical,application,MARINE_COATINGS,Marine Coatings,0.35
+2005,historical,application,MARINE_COATINGS,Marine Coatings,0.36
+2006,historical,application,MARINE_COATINGS,Marine Coatings,0.383
+2007,historical,application,MARINE_COATINGS,Marine Coatings,0.404
+2008,historical,application,MARINE_COATINGS,Marine Coatings,0.385
+2009,historical,application,MARINE_COATINGS,Marine Coatings,0.395
+2010,historical,application,MARINE_COATINGS,Marine Coatings,0.429
+2011,historical,application,MARINE_COATINGS,Marine Coatings,0.446
+2012,historical,application,MARINE_COATINGS,Marine Coatings,0.463
+2013,historical,application,MARINE_COATINGS,Marine Coatings,0.483
+2014,historical,application,MARINE_COATINGS,Marine Coatings,0.492
+2015,historical,application,MARINE_COATINGS,Marine Coatings,0.5
+2016,historical,application,MARINE_COATINGS,Marine Coatings,0.502
+2017,historical,application,MARINE_COATINGS,Marine Coatings,0.509
+2018,historical,application,MARINE_COATINGS,Marine Coatings,0.524
+2019,historical,application,MARINE_COATINGS,Marine Coatings,0.541
+1990,historical,application,OTHER,Other,19.433
+1991,historical,application,OTHER,Other,20.16
+1992,historical,application,OTHER,Other,21.44
+1993,historical,application,OTHER,Other,22.333
+1994,historical,application,OTHER,Other,24.513
+1995,historical,application,OTHER,Other,25.454
+1996,historical,application,OTHER,Other,27.294
+1997,historical,application,OTHER,Other,29.319
+1998,historical,application,OTHER,Other,30.655
+1999,historical,application,OTHER,Other,32.965
+2000,historical,application,OTHER,Other,34.694
+2001,historical,application,OTHER,Other,35.538
+2002,historical,application,OTHER,Other,37.812
+2003,historical,application,OTHER,Other,39.383
+2004,historical,application,OTHER,Other,41.888
+2005,historical,application,OTHER,Other,43.074
+2006,historical,application,OTHER,Other,45.793
+2007,historical,application,OTHER,Other,48.356
+2008,historical,application,OTHER,Other,46.076
+2009,historical,application,OTHER,Other,47.253
+2010,historical,application,OTHER,Other,51.246
+2011,historical,application,OTHER,Other,53.273
+2012,historical,application,OTHER,Other,55.242
+2013,historical,application,OTHER,Other,57.555
+2014,historical,application,OTHER,Other,58.528
+2015,historical,application,OTHER,Other,60.28
+2016,historical,application,OTHER,Other,61.139
+2017,historical,application,OTHER,Other,62.728
+2018,historical,application,OTHER,Other,64.576
+2019,historical,application,OTHER,Other,66.315
+1990,historical,application,PACKAGING,Packaging,39.82
+1991,historical,application,PACKAGING,Packaging,41.35
+1992,historical,application,PACKAGING,Packaging,44.021
+1993,historical,application,PACKAGING,Packaging,45.901
+1994,historical,application,PACKAGING,Packaging,50.433
+1995,historical,application,PACKAGING,Packaging,52.424
+1996,historical,application,PACKAGING,Packaging,56.273
+1997,historical,application,PACKAGING,Packaging,60.512
+1998,historical,application,PACKAGING,Packaging,63.337
+1999,historical,application,PACKAGING,Packaging,68.182
+2000,historical,application,PACKAGING,Packaging,71.837
+2001,historical,application,PACKAGING,Packaging,73.664
+2002,historical,application,PACKAGING,Packaging,78.464
+2003,historical,application,PACKAGING,Packaging,81.814
+2004,historical,application,PACKAGING,Packaging,87.116
+2005,historical,application,PACKAGING,Packaging,89.684
+2006,historical,application,PACKAGING,Packaging,95.452
+2007,historical,application,PACKAGING,Packaging,100.909
+2008,historical,application,PACKAGING,Packaging,96.262
+2009,historical,application,PACKAGING,Packaging,98.835
+2010,historical,application,PACKAGING,Packaging,107.333
+2011,historical,application,PACKAGING,Packaging,111.73
+2012,historical,application,PACKAGING,Packaging,116.018
+2013,historical,application,PACKAGING,Packaging,121.045
+2014,historical,application,PACKAGING,Packaging,123.263
+2015,historical,application,PACKAGING,Packaging,128.013
+2016,historical,application,PACKAGING,Packaging,130.902
+2017,historical,application,PACKAGING,Packaging,134.632
+2018,historical,application,PACKAGING,Packaging,138.448
+2019,historical,application,PACKAGING,Packaging,142.599
+1990,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.007
+1991,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.007
+1992,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.008
+1993,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.008
+1994,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.009
+1995,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.009
+1996,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.01
+1997,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.011
+1998,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.011
+1999,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.012
+2000,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.013
+2001,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.013
+2002,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.014
+2003,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.015
+2004,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.016
+2005,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.017
+2006,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.018
+2007,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.019
+2008,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.018
+2009,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.019
+2010,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.021
+2011,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.022
+2012,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.023
+2013,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.024
+2014,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.024
+2015,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.025
+2016,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.026
+2017,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.026
+2018,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.027
+2019,historical,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.027
+1990,historical,application,ROAD_MARKING,Road Marking,0.195
+1991,historical,application,ROAD_MARKING,Road Marking,0.203
+1992,historical,application,ROAD_MARKING,Road Marking,0.215
+1993,historical,application,ROAD_MARKING,Road Marking,0.224
+1994,historical,application,ROAD_MARKING,Road Marking,0.246
+1995,historical,application,ROAD_MARKING,Road Marking,0.256
+1996,historical,application,ROAD_MARKING,Road Marking,0.274
+1997,historical,application,ROAD_MARKING,Road Marking,0.295
+1998,historical,application,ROAD_MARKING,Road Marking,0.308
+1999,historical,application,ROAD_MARKING,Road Marking,0.331
+2000,historical,application,ROAD_MARKING,Road Marking,0.349
+2001,historical,application,ROAD_MARKING,Road Marking,0.357
+2002,historical,application,ROAD_MARKING,Road Marking,0.38
+2003,historical,application,ROAD_MARKING,Road Marking,0.396
+2004,historical,application,ROAD_MARKING,Road Marking,0.421
+2005,historical,application,ROAD_MARKING,Road Marking,0.433
+2006,historical,application,ROAD_MARKING,Road Marking,0.46
+2007,historical,application,ROAD_MARKING,Road Marking,0.486
+2008,historical,application,ROAD_MARKING,Road Marking,0.463
+2009,historical,application,ROAD_MARKING,Road Marking,0.475
+2010,historical,application,ROAD_MARKING,Road Marking,0.515
+2011,historical,application,ROAD_MARKING,Road Marking,0.536
+2012,historical,application,ROAD_MARKING,Road Marking,0.556
+2013,historical,application,ROAD_MARKING,Road Marking,0.579
+2014,historical,application,ROAD_MARKING,Road Marking,0.589
+2015,historical,application,ROAD_MARKING,Road Marking,0.6
+2016,historical,application,ROAD_MARKING,Road Marking,0.607
+2017,historical,application,ROAD_MARKING,Road Marking,0.63
+2018,historical,application,ROAD_MARKING,Road Marking,0.657
+2019,historical,application,ROAD_MARKING,Road Marking,0.682
+1990,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,7.199
+1991,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,7.519
+1992,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,8.05
+1993,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,8.441
+1994,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,9.325
+1995,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,9.747
+1996,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,10.519
+1997,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,11.371
+1998,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,11.964
+1999,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,12.946
+2000,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,13.71
+2001,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,14.129
+2002,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,15.125
+2003,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,15.848
+2004,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,16.956
+2005,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,17.539
+2006,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,18.755
+2007,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,19.919
+2008,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,19.089
+2009,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,19.688
+2010,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,21.582
+2011,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,22.674
+2012,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,23.758
+2013,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,25.009
+2014,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,25.691
+2015,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,26.332
+2016,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,26.903
+2017,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,27.482
+2018,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,28.057
+2019,historical,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,28.759
+1990,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,4.438
+1991,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,4.61
+1992,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,4.909
+1993,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,5.119
+1994,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,5.626
+1995,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,5.849
+1996,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,6.28
+1997,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,6.754
+1998,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,7.07
+1999,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,7.612
+2000,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,8.021
+2001,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,8.226
+2002,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,8.762
+2003,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,9.137
+2004,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,9.73
+2005,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,10.017
+2006,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,10.662
+2007,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,11.272
+2008,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,10.753
+2009,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,11.041
+2010,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,11.998
+2011,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,12.497
+2012,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,12.985
+2013,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,13.555
+2014,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,13.812
+2015,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,14.186
+2016,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,14.348
+2017,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,14.554
+2018,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,14.812
+2019,historical,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,15.116
+1990,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,14.752
+1991,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,15.342
+1992,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,16.358
+1993,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,17.082
+1994,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,18.797
+1995,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,19.567
+1996,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,21.033
+1997,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,22.649
+1998,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,23.738
+1999,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,25.588
+2000,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,26.995
+2001,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,27.717
+2002,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,29.559
+2003,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,30.859
+2004,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,32.898
+2005,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,33.907
+2006,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,36.129
+2007,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,38.237
+2008,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,36.516
+2009,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,37.531
+2010,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,40.853
+2011,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,42.623
+2012,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,44.358
+2013,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,46.381
+2014,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,47.333
+2015,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,48.23
+2016,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,48.885
+2017,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,50.434
+2018,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,52.553
+2019,historical,application,TRANSPORTATION_-_OTHER,Transportation - other,54.431
+1990,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,2.172
+1991,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,2.259
+1992,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,2.408
+1993,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,2.515
+1994,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,2.767
+1995,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,2.88
+1996,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,3.096
+1997,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,3.333
+1998,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,3.493
+1999,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,3.765
+2000,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,3.972
+2001,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,4.078
+2002,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,4.349
+2003,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,4.54
+2004,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,4.839
+2005,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,4.987
+2006,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,5.314
+2007,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,5.623
+2008,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,5.37
+2009,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,5.519
+2010,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,6.01
+2011,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,6.274
+2012,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,6.532
+2013,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,6.833
+2014,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,6.977
+2015,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.1
+2016,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.164
+2017,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.3
+2018,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.522
+2019,historical,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.734
+2019,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,76.893
+2020,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,72.429
+2021,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,75.379
+2022,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,77.761
+2023,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,80.193
+2024,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,82.328
+2025,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,84.401
+2026,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,86.466
+2027,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,88.482
+2028,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,90.596
+2029,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,92.771
+2030,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,95.015
+2031,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,97.34
+2032,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,99.713
+2033,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,102.122
+2034,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,104.582
+2035,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,107.076
+2036,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,109.623
+2037,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,112.244
+2038,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,114.922
+2039,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,117.666
+2040,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,120.461
+2041,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,123.336
+2042,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,126.26
+2043,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,129.267
+2044,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,132.354
+2045,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,135.506
+2046,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,138.746
+2047,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,142.033
+2048,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,145.433
+2049,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,148.92
+2050,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,152.547
+2051,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,156.208
+2052,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,159.969
+2053,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,163.838
+2054,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,167.811
+2055,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,171.893
+2056,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,176.078
+2057,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,180.389
+2058,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,184.818
+2059,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,189.38
+2060,baseline,application,BUILDING_AND_CONSTRUCTION,Buildings & Construction,193.481
+2019,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,46.662
+2020,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,46.427
+2021,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,47.141
+2022,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,48.517
+2023,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,49.814
+2024,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,51.15
+2025,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,52.527
+2026,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,53.957
+2027,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,55.406
+2028,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,56.964
+2029,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,58.583
+2030,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,60.267
+2031,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,62.009
+2032,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,63.803
+2033,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,65.644
+2034,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,67.525
+2035,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,69.432
+2036,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,71.367
+2037,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,73.378
+2038,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,75.422
+2039,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,77.503
+2040,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,79.62
+2041,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,81.776
+2042,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,83.974
+2043,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,86.212
+2044,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,88.491
+2045,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,90.811
+2046,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,93.162
+2047,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,95.553
+2048,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,97.989
+2049,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,100.468
+2050,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,102.984
+2051,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,105.564
+2052,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,108.186
+2053,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,110.87
+2054,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,113.597
+2055,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,116.394
+2056,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,119.197
+2057,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,122.082
+2058,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,125.008
+2059,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,128.031
+2060,baseline,application,CONSUMER___INSTITUTIONAL_PRODUCTS,Consumer & Institutional products,131.242
+2019,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,17.305
+2020,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,17.181
+2021,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,17.507
+2022,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,17.959
+2023,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,18.469
+2024,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,18.917
+2025,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,19.362
+2026,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,19.823
+2027,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,20.291
+2028,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,20.806
+2029,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,21.333
+2030,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,21.879
+2031,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,22.431
+2032,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,23.002
+2033,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,23.597
+2034,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,24.223
+2035,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,24.871
+2036,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,25.534
+2037,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,26.252
+2038,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,26.991
+2039,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,27.754
+2040,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,28.556
+2041,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,29.342
+2042,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,30.136
+2043,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,30.953
+2044,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,31.788
+2045,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,32.641
+2046,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,33.506
+2047,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,34.403
+2048,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,35.317
+2049,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,36.261
+2050,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,37.216
+2051,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,38.204
+2052,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,39.211
+2053,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,40.252
+2054,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,41.314
+2055,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,42.416
+2056,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,43.523
+2057,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,44.675
+2058,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,45.845
+2059,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,47.068
+2060,baseline,application,ELECTRICAL_ELECTRONIC,Electrical/Electronics,48.266
+2019,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.683
+2020,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.694
+2021,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.724
+2022,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.788
+2023,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.855
+2024,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.913
+2025,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,2.969
+2026,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.022
+2027,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.073
+2028,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.125
+2029,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.175
+2030,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.227
+2031,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.279
+2032,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.33
+2033,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.381
+2034,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.432
+2035,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.48
+2036,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.529
+2037,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.583
+2038,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.637
+2039,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.692
+2040,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.748
+2041,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.804
+2042,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.862
+2043,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.919
+2044,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,3.976
+2045,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.033
+2046,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.091
+2047,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.148
+2048,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.206
+2049,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.266
+2050,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.327
+2051,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.386
+2052,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.445
+2053,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.505
+2054,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.565
+2055,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.626
+2056,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.687
+2057,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.749
+2058,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.811
+2059,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.874
+2060,baseline,application,INDUSTRIAL_MACHINERY,Industrial/Machinery,4.928
+2019,baseline,application,MARINE_COATINGS,Marine Coatings,0.541
+2020,baseline,application,MARINE_COATINGS,Marine Coatings,0.527
+2021,baseline,application,MARINE_COATINGS,Marine Coatings,0.543
+2022,baseline,application,MARINE_COATINGS,Marine Coatings,0.563
+2023,baseline,application,MARINE_COATINGS,Marine Coatings,0.584
+2024,baseline,application,MARINE_COATINGS,Marine Coatings,0.604
+2025,baseline,application,MARINE_COATINGS,Marine Coatings,0.623
+2026,baseline,application,MARINE_COATINGS,Marine Coatings,0.643
+2027,baseline,application,MARINE_COATINGS,Marine Coatings,0.662
+2028,baseline,application,MARINE_COATINGS,Marine Coatings,0.684
+2029,baseline,application,MARINE_COATINGS,Marine Coatings,0.706
+2030,baseline,application,MARINE_COATINGS,Marine Coatings,0.728
+2031,baseline,application,MARINE_COATINGS,Marine Coatings,0.751
+2032,baseline,application,MARINE_COATINGS,Marine Coatings,0.775
+2033,baseline,application,MARINE_COATINGS,Marine Coatings,0.8
+2034,baseline,application,MARINE_COATINGS,Marine Coatings,0.825
+2035,baseline,application,MARINE_COATINGS,Marine Coatings,0.852
+2036,baseline,application,MARINE_COATINGS,Marine Coatings,0.879
+2037,baseline,application,MARINE_COATINGS,Marine Coatings,0.908
+2038,baseline,application,MARINE_COATINGS,Marine Coatings,0.938
+2039,baseline,application,MARINE_COATINGS,Marine Coatings,0.968
+2040,baseline,application,MARINE_COATINGS,Marine Coatings,0.999
+2041,baseline,application,MARINE_COATINGS,Marine Coatings,1.029
+2042,baseline,application,MARINE_COATINGS,Marine Coatings,1.06
+2043,baseline,application,MARINE_COATINGS,Marine Coatings,1.09
+2044,baseline,application,MARINE_COATINGS,Marine Coatings,1.121
+2045,baseline,application,MARINE_COATINGS,Marine Coatings,1.152
+2046,baseline,application,MARINE_COATINGS,Marine Coatings,1.183
+2047,baseline,application,MARINE_COATINGS,Marine Coatings,1.215
+2048,baseline,application,MARINE_COATINGS,Marine Coatings,1.247
+2049,baseline,application,MARINE_COATINGS,Marine Coatings,1.279
+2050,baseline,application,MARINE_COATINGS,Marine Coatings,1.31
+2051,baseline,application,MARINE_COATINGS,Marine Coatings,1.343
+2052,baseline,application,MARINE_COATINGS,Marine Coatings,1.376
+2053,baseline,application,MARINE_COATINGS,Marine Coatings,1.41
+2054,baseline,application,MARINE_COATINGS,Marine Coatings,1.444
+2055,baseline,application,MARINE_COATINGS,Marine Coatings,1.479
+2056,baseline,application,MARINE_COATINGS,Marine Coatings,1.513
+2057,baseline,application,MARINE_COATINGS,Marine Coatings,1.548
+2058,baseline,application,MARINE_COATINGS,Marine Coatings,1.583
+2059,baseline,application,MARINE_COATINGS,Marine Coatings,1.62
+2060,baseline,application,MARINE_COATINGS,Marine Coatings,1.658
+2019,baseline,application,OTHER,Other,66.315
+2020,baseline,application,OTHER,Other,66.004
+2021,baseline,application,OTHER,Other,66.978
+2022,baseline,application,OTHER,Other,68.725
+2023,baseline,application,OTHER,Other,70.47
+2024,baseline,application,OTHER,Other,72.138
+2025,baseline,application,OTHER,Other,73.872
+2026,baseline,application,OTHER,Other,75.661
+2027,baseline,application,OTHER,Other,77.465
+2028,baseline,application,OTHER,Other,79.349
+2029,baseline,application,OTHER,Other,81.309
+2030,baseline,application,OTHER,Other,83.355
+2031,baseline,application,OTHER,Other,85.423
+2032,baseline,application,OTHER,Other,87.539
+2033,baseline,application,OTHER,Other,89.668
+2034,baseline,application,OTHER,Other,91.848
+2035,baseline,application,OTHER,Other,94.031
+2036,baseline,application,OTHER,Other,96.181
+2037,baseline,application,OTHER,Other,98.412
+2038,baseline,application,OTHER,Other,100.686
+2039,baseline,application,OTHER,Other,103.005
+2040,baseline,application,OTHER,Other,105.363
+2041,baseline,application,OTHER,Other,107.797
+2042,baseline,application,OTHER,Other,110.215
+2043,baseline,application,OTHER,Other,112.689
+2044,baseline,application,OTHER,Other,115.228
+2045,baseline,application,OTHER,Other,117.825
+2046,baseline,application,OTHER,Other,120.478
+2047,baseline,application,OTHER,Other,123.131
+2048,baseline,application,OTHER,Other,125.844
+2049,baseline,application,OTHER,Other,128.616
+2050,baseline,application,OTHER,Other,131.489
+2051,baseline,application,OTHER,Other,134.377
+2052,baseline,application,OTHER,Other,137.323
+2053,baseline,application,OTHER,Other,140.347
+2054,baseline,application,OTHER,Other,143.433
+2055,baseline,application,OTHER,Other,146.594
+2056,baseline,application,OTHER,Other,149.795
+2057,baseline,application,OTHER,Other,153.085
+2058,baseline,application,OTHER,Other,156.45
+2059,baseline,application,OTHER,Other,159.911
+2060,baseline,application,OTHER,Other,163.489
+2019,baseline,application,PACKAGING,Packaging,142.599
+2020,baseline,application,PACKAGING,Packaging,141.569
+2021,baseline,application,PACKAGING,Packaging,144.351
+2022,baseline,application,PACKAGING,Packaging,148.609
+2023,baseline,application,PACKAGING,Packaging,152.499
+2024,baseline,application,PACKAGING,Packaging,156.48
+2025,baseline,application,PACKAGING,Packaging,160.584
+2026,baseline,application,PACKAGING,Packaging,164.837
+2027,baseline,application,PACKAGING,Packaging,169.144
+2028,baseline,application,PACKAGING,Packaging,173.676
+2029,baseline,application,PACKAGING,Packaging,178.374
+2030,baseline,application,PACKAGING,Packaging,183.238
+2031,baseline,application,PACKAGING,Packaging,188.238
+2032,baseline,application,PACKAGING,Packaging,193.347
+2033,baseline,application,PACKAGING,Packaging,198.535
+2034,baseline,application,PACKAGING,Packaging,203.828
+2035,baseline,application,PACKAGING,Packaging,209.16
+2036,baseline,application,PACKAGING,Packaging,214.543
+2037,baseline,application,PACKAGING,Packaging,220.096
+2038,baseline,application,PACKAGING,Packaging,225.732
+2039,baseline,application,PACKAGING,Packaging,231.484
+2040,baseline,application,PACKAGING,Packaging,237.312
+2041,baseline,application,PACKAGING,Packaging,243.217
+2042,baseline,application,PACKAGING,Packaging,249.243
+2043,baseline,application,PACKAGING,Packaging,255.425
+2044,baseline,application,PACKAGING,Packaging,261.739
+2045,baseline,application,PACKAGING,Packaging,268.136
+2046,baseline,application,PACKAGING,Packaging,274.644
+2047,baseline,application,PACKAGING,Packaging,281.21
+2048,baseline,application,PACKAGING,Packaging,287.957
+2049,baseline,application,PACKAGING,Packaging,294.826
+2050,baseline,application,PACKAGING,Packaging,301.904
+2051,baseline,application,PACKAGING,Packaging,309.025
+2052,baseline,application,PACKAGING,Packaging,316.277
+2053,baseline,application,PACKAGING,Packaging,323.71
+2054,baseline,application,PACKAGING,Packaging,331.287
+2055,baseline,application,PACKAGING,Packaging,339.048
+2056,baseline,application,PACKAGING,Packaging,347.037
+2057,baseline,application,PACKAGING,Packaging,355.244
+2058,baseline,application,PACKAGING,Packaging,363.626
+2059,baseline,application,PACKAGING,Packaging,372.259
+2060,baseline,application,PACKAGING,Packaging,381.379
+2019,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.027
+2020,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.325
+2021,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.224
+2022,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.156
+2023,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.11
+2024,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.079
+2025,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.057
+2026,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.043
+2027,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.034
+2028,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.027
+2029,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.022
+2030,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.019
+2031,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.017
+2032,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.016
+2033,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.015
+2034,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.014
+2035,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.014
+2036,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.014
+2037,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.013
+2038,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.013
+2039,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.013
+2040,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.012
+2041,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.013
+2042,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.013
+2043,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.013
+2044,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.014
+2045,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.014
+2046,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.014
+2047,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.015
+2048,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.015
+2049,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.015
+2050,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.016
+2051,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.016
+2052,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.016
+2053,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.016
+2054,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.017
+2055,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.017
+2056,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.017
+2057,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.018
+2058,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.018
+2059,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.018
+2060,baseline,application,PERSONAL_CARE_PRODUCTS,Personal Care products,0.018
+2019,baseline,application,ROAD_MARKING,Road Marking,0.682
+2020,baseline,application,ROAD_MARKING,Road Marking,0.635
+2021,baseline,application,ROAD_MARKING,Road Marking,0.665
+2022,baseline,application,ROAD_MARKING,Road Marking,0.689
+2023,baseline,application,ROAD_MARKING,Road Marking,0.714
+2024,baseline,application,ROAD_MARKING,Road Marking,0.736
+2025,baseline,application,ROAD_MARKING,Road Marking,0.757
+2026,baseline,application,ROAD_MARKING,Road Marking,0.778
+2027,baseline,application,ROAD_MARKING,Road Marking,0.799
+2028,baseline,application,ROAD_MARKING,Road Marking,0.82
+2029,baseline,application,ROAD_MARKING,Road Marking,0.842
+2030,baseline,application,ROAD_MARKING,Road Marking,0.864
+2031,baseline,application,ROAD_MARKING,Road Marking,0.888
+2032,baseline,application,ROAD_MARKING,Road Marking,0.912
+2033,baseline,application,ROAD_MARKING,Road Marking,0.937
+2034,baseline,application,ROAD_MARKING,Road Marking,0.962
+2035,baseline,application,ROAD_MARKING,Road Marking,0.988
+2036,baseline,application,ROAD_MARKING,Road Marking,1.015
+2037,baseline,application,ROAD_MARKING,Road Marking,1.043
+2038,baseline,application,ROAD_MARKING,Road Marking,1.071
+2039,baseline,application,ROAD_MARKING,Road Marking,1.1
+2040,baseline,application,ROAD_MARKING,Road Marking,1.13
+2041,baseline,application,ROAD_MARKING,Road Marking,1.159
+2042,baseline,application,ROAD_MARKING,Road Marking,1.19
+2043,baseline,application,ROAD_MARKING,Road Marking,1.221
+2044,baseline,application,ROAD_MARKING,Road Marking,1.253
+2045,baseline,application,ROAD_MARKING,Road Marking,1.285
+2046,baseline,application,ROAD_MARKING,Road Marking,1.319
+2047,baseline,application,ROAD_MARKING,Road Marking,1.353
+2048,baseline,application,ROAD_MARKING,Road Marking,1.388
+2049,baseline,application,ROAD_MARKING,Road Marking,1.424
+2050,baseline,application,ROAD_MARKING,Road Marking,1.461
+2051,baseline,application,ROAD_MARKING,Road Marking,1.499
+2052,baseline,application,ROAD_MARKING,Road Marking,1.538
+2053,baseline,application,ROAD_MARKING,Road Marking,1.578
+2054,baseline,application,ROAD_MARKING,Road Marking,1.62
+2055,baseline,application,ROAD_MARKING,Road Marking,1.662
+2056,baseline,application,ROAD_MARKING,Road Marking,1.705
+2057,baseline,application,ROAD_MARKING,Road Marking,1.749
+2058,baseline,application,ROAD_MARKING,Road Marking,1.795
+2059,baseline,application,ROAD_MARKING,Road Marking,1.842
+2060,baseline,application,ROAD_MARKING,Road Marking,1.885
+2019,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,28.759
+2020,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,28.051
+2021,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,28.933
+2022,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,29.882
+2023,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,30.785
+2024,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,31.684
+2025,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,32.593
+2026,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,33.529
+2027,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,34.459
+2028,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,35.448
+2029,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,36.452
+2030,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,37.466
+2031,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,38.529
+2032,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,39.621
+2033,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,40.754
+2034,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,41.904
+2035,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,43.097
+2036,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,44.338
+2037,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,45.613
+2038,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,46.905
+2039,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,48.209
+2040,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,49.541
+2041,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,50.855
+2042,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,52.174
+2043,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,53.464
+2044,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,54.744
+2045,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,56.045
+2046,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,57.336
+2047,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,58.641
+2048,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,59.945
+2049,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,61.229
+2050,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,62.464
+2051,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,63.759
+2052,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,65.056
+2053,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,66.343
+2054,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,67.63
+2055,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,68.905
+2056,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,70.16
+2057,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,71.407
+2058,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,72.655
+2059,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,73.905
+2060,baseline,application,TEXTILE_SECTOR_-_CLOTHING,Textile sector - Clothing,75.296
+2019,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,15.116
+2020,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,14.763
+2021,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,15.118
+2022,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,15.533
+2023,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,15.892
+2024,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,16.259
+2025,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,16.626
+2026,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,17.007
+2027,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,17.385
+2028,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,17.797
+2029,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,18.215
+2030,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,18.636
+2031,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,19.08
+2032,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,19.536
+2033,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,20.013
+2034,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,20.501
+2035,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,21.006
+2036,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,21.536
+2037,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,22.095
+2038,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,22.665
+2039,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,23.244
+2040,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,23.841
+2041,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,24.431
+2042,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,25.033
+2043,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,25.63
+2044,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,26.227
+2045,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,26.832
+2046,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,27.436
+2047,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,28.052
+2048,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,28.671
+2049,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,29.29
+2050,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,29.896
+2051,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,30.53
+2052,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,31.172
+2053,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,31.822
+2054,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,32.479
+2055,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,33.145
+2056,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,33.803
+2057,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,34.471
+2058,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,35.143
+2059,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,35.829
+2060,baseline,application,TEXTILE_SECTOR_-_OTHERS,Textile sector - others,36.575
+2019,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,54.431
+2020,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,51.319
+2021,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,53.824
+2022,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,56.272
+2023,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,58.586
+2024,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,60.853
+2025,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,63.094
+2026,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,65.359
+2027,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,67.602
+2028,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,69.953
+2029,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,72.383
+2030,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,74.929
+2031,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,77.485
+2032,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,80.132
+2033,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,82.842
+2034,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,85.646
+2035,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,88.493
+2036,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,91.338
+2037,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,94.266
+2038,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,97.255
+2039,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,100.292
+2040,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,103.384
+2041,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,106.426
+2042,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,109.474
+2043,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,112.579
+2044,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,115.749
+2045,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,118.958
+2046,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,122.225
+2047,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,125.51
+2048,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,128.906
+2049,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,132.378
+2050,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,135.95
+2051,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,139.581
+2052,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,143.307
+2053,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,147.132
+2054,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,151.041
+2055,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,155.038
+2056,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,159.05
+2057,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,163.139
+2058,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,167.293
+2059,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,171.537
+2060,baseline,application,TRANSPORTATION_-_OTHER,Transportation - other,175.845
+2019,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.734
+2020,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.607
+2021,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.707
+2022,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,7.932
+2023,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,8.166
+2024,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,8.363
+2025,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,8.554
+2026,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,8.727
+2027,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,8.903
+2028,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,9.074
+2029,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,9.252
+2030,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,9.441
+2031,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,9.649
+2032,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,9.861
+2033,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,10.075
+2034,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,10.289
+2035,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,10.512
+2036,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,10.74
+2037,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,10.967
+2038,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,11.198
+2039,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,11.441
+2040,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,11.686
+2041,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,11.921
+2042,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,12.153
+2043,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,12.383
+2044,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,12.618
+2045,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,12.859
+2046,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,13.105
+2047,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,13.343
+2048,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,13.59
+2049,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,13.829
+2050,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,14.068
+2051,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,14.308
+2052,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,14.55
+2053,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,14.793
+2054,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,15.039
+2055,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,15.285
+2056,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,15.532
+2057,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,15.782
+2058,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,16.037
+2059,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,16.296
+2060,baseline,application,TRANSPORTATION_-_TYRES,Transportation - tyres,16.564
+1990,historical,type,PRIMARY,Primary,127.972
+1991,historical,type,PRIMARY,Primary,132.687
+1992,historical,type,PRIMARY,Primary,141.039
+1993,historical,type,PRIMARY,Primary,146.833
+1994,historical,type,PRIMARY,Primary,161.078
+1995,historical,type,PRIMARY,Primary,167.172
+1996,historical,type,PRIMARY,Primary,179.16
+1997,historical,type,PRIMARY,Primary,192.348
+1998,historical,type,PRIMARY,Primary,200.999
+1999,historical,type,PRIMARY,Primary,216.024
+2000,historical,type,PRIMARY,Primary,227.233
+2001,historical,type,PRIMARY,Primary,232.627
+2002,historical,type,PRIMARY,Primary,247.372
+2003,historical,type,PRIMARY,Primary,257.502
+2004,historical,type,PRIMARY,Primary,273.726
+2005,historical,type,PRIMARY,Primary,281.32
+2006,historical,type,PRIMARY,Primary,298.902
+2007,historical,type,PRIMARY,Primary,315.447
+2008,historical,type,PRIMARY,Primary,300.402
+2009,historical,type,PRIMARY,Primary,307.896
+2010,historical,type,PRIMARY,Primary,333.993
+2011,historical,type,PRIMARY,Primary,347.281
+2012,historical,type,PRIMARY,Primary,360.19
+2013,historical,type,PRIMARY,Primary,375.356
+2014,historical,type,PRIMARY,Primary,381.778
+2015,historical,type,PRIMARY,Primary,388.2
+2016,historical,type,PRIMARY,Primary,394.616
+2017,historical,type,PRIMARY,Primary,405.678
+2018,historical,type,PRIMARY,Primary,418.399
+2019,historical,type,PRIMARY,Primary,430.642
+1990,historical,type,SECONDARY,Secondary,1.914
+1991,historical,type,SECONDARY,Secondary,2.183
+1992,historical,type,SECONDARY,Secondary,2.53
+1993,historical,type,SECONDARY,Secondary,2.853
+1994,historical,type,SECONDARY,Secondary,3.369
+1995,historical,type,SECONDARY,Secondary,3.745
+1996,historical,type,SECONDARY,Secondary,4.28
+1997,historical,type,SECONDARY,Secondary,4.88
+1998,historical,type,SECONDARY,Secondary,5.398
+1999,historical,type,SECONDARY,Secondary,6.121
+2000,historical,type,SECONDARY,Secondary,6.776
+2001,historical,type,SECONDARY,Secondary,7.281
+2002,historical,type,SECONDARY,Secondary,8.108
+2003,historical,type,SECONDARY,Secondary,8.821
+2004,historical,type,SECONDARY,Secondary,9.781
+2005,historical,type,SECONDARY,Secondary,10.468
+2006,historical,type,SECONDARY,Secondary,11.563
+2007,historical,type,SECONDARY,Secondary,12.669
+2008,historical,type,SECONDARY,Secondary,12.507
+2009,historical,type,SECONDARY,Secondary,13.273
+2010,historical,type,SECONDARY,Secondary,14.888
+2011,historical,type,SECONDARY,Secondary,15.989
+2012,historical,type,SECONDARY,Secondary,17.111
+2013,historical,type,SECONDARY,Secondary,18.381
+2014,historical,type,SECONDARY,Secondary,19.254
+2015,historical,type,SECONDARY,Secondary,24.551
+2016,historical,type,SECONDARY,Secondary,25.354
+2017,historical,type,SECONDARY,Secondary,26.506
+2018,historical,type,SECONDARY,Secondary,27.801
+2019,historical,type,SECONDARY,Secondary,29.104
+2019,baseline,type,PRIMARY,Primary,430.642
+2020,baseline,type,PRIMARY,Primary,420.314
+2021,baseline,type,PRIMARY,Primary,430.46
+2022,baseline,type,PRIMARY,Primary,443.106
+2023,baseline,type,PRIMARY,Primary,455.322
+2024,baseline,type,PRIMARY,Primary,466.969
+2025,baseline,type,PRIMARY,Primary,478.693
+2026,baseline,type,PRIMARY,Primary,490.639
+2027,baseline,type,PRIMARY,Primary,502.564
+2028,baseline,type,PRIMARY,Primary,515.1
+2029,baseline,type,PRIMARY,Primary,528.005
+2030,baseline,type,PRIMARY,Primary,541.339
+2031,baseline,type,PRIMARY,Primary,555.062
+2032,baseline,type,PRIMARY,Primary,569.135
+2033,baseline,type,PRIMARY,Primary,583.485
+2034,baseline,type,PRIMARY,Primary,598.168
+2035,baseline,type,PRIMARY,Primary,613.076
+2036,baseline,type,PRIMARY,Primary,628.176
+2037,baseline,type,PRIMARY,Primary,643.789
+2038,baseline,type,PRIMARY,Primary,659.676
+2039,baseline,type,PRIMARY,Primary,675.893
+2040,baseline,type,PRIMARY,Primary,692.405
+2041,baseline,type,PRIMARY,Primary,708.98
+2042,baseline,type,PRIMARY,Primary,725.731
+2043,baseline,type,PRIMARY,Primary,742.774
+2044,baseline,type,PRIMARY,Primary,760.141
+2045,baseline,type,PRIMARY,Primary,777.821
+2046,baseline,type,PRIMARY,Primary,795.851
+2047,baseline,type,PRIMARY,Primary,814.035
+2048,baseline,type,PRIMARY,Primary,832.683
+2049,baseline,type,PRIMARY,Primary,851.627
+2050,baseline,type,PRIMARY,Primary,870.995
+2051,baseline,type,PRIMARY,Primary,890.7
+2052,baseline,type,PRIMARY,Primary,910.776
+2053,baseline,type,PRIMARY,Primary,931.333
+2054,baseline,type,PRIMARY,Primary,952.304
+2055,baseline,type,PRIMARY,Primary,973.735
+2056,baseline,type,PRIMARY,Primary,995.5
+2057,baseline,type,PRIMARY,Primary,1017.775
+2058,baseline,type,PRIMARY,Primary,1040.468
+2059,baseline,type,PRIMARY,Primary,1063.761
+2060,baseline,type,PRIMARY,Primary,1087.449
+2019,baseline,type,SECONDARY,Secondary,29.104
+2020,baseline,type,SECONDARY,Secondary,29.217
+2021,baseline,type,SECONDARY,Secondary,30.634
+2022,baseline,type,SECONDARY,Secondary,32.282
+2023,baseline,type,SECONDARY,Secondary,33.815
+2024,baseline,type,SECONDARY,Secondary,35.535
+2025,baseline,type,SECONDARY,Secondary,37.328
+2026,baseline,type,SECONDARY,Secondary,39.213
+2027,baseline,type,SECONDARY,Secondary,41.142
+2028,baseline,type,SECONDARY,Secondary,43.22
+2029,baseline,type,SECONDARY,Secondary,45.413
+2030,baseline,type,SECONDARY,Secondary,47.724
+2031,baseline,type,SECONDARY,Secondary,50.056
+2032,baseline,type,SECONDARY,Secondary,52.452
+2033,baseline,type,SECONDARY,Secondary,54.899
+2034,baseline,type,SECONDARY,Secondary,57.412
+2035,baseline,type,SECONDARY,Secondary,59.936
+2036,baseline,type,SECONDARY,Secondary,62.461
+2037,baseline,type,SECONDARY,Secondary,65.082
+2038,baseline,type,SECONDARY,Secondary,67.758
+2039,baseline,type,SECONDARY,Secondary,70.476
+2040,baseline,type,SECONDARY,Secondary,73.248
+2041,baseline,type,SECONDARY,Secondary,76.127
+2042,baseline,type,SECONDARY,Secondary,79.054
+2043,baseline,type,SECONDARY,Secondary,82.072
+2044,baseline,type,SECONDARY,Secondary,85.16
+2045,baseline,type,SECONDARY,Secondary,88.278
+2046,baseline,type,SECONDARY,Secondary,91.394
+2047,baseline,type,SECONDARY,Secondary,94.573
+2048,baseline,type,SECONDARY,Secondary,97.825
+2049,baseline,type,SECONDARY,Secondary,101.175
+2050,baseline,type,SECONDARY,Secondary,104.635
+2051,baseline,type,SECONDARY,Secondary,108.101
+2052,baseline,type,SECONDARY,Secondary,111.651
+2053,baseline,type,SECONDARY,Secondary,115.286
+2054,baseline,type,SECONDARY,Secondary,118.973
+2055,baseline,type,SECONDARY,Secondary,122.767
+2056,baseline,type,SECONDARY,Secondary,126.599
+2057,baseline,type,SECONDARY,Secondary,130.563
+2058,baseline,type,SECONDARY,Secondary,134.614
+2059,baseline,type,SECONDARY,Secondary,138.808
+2060,baseline,type,SECONDARY,Secondary,143.178
+2019,global-ambition,type,PRIMARY,Primary,430.642
+2020,global-ambition,type,PRIMARY,Primary,420.314
+2021,global-ambition,type,PRIMARY,Primary,430.46
+2022,global-ambition,type,PRIMARY,Primary,433.677
+2023,global-ambition,type,PRIMARY,Primary,427.656
+2024,global-ambition,type,PRIMARY,Primary,421.348
+2025,global-ambition,type,PRIMARY,Primary,415.276
+2026,global-ambition,type,PRIMARY,Primary,409.483
+2027,global-ambition,type,PRIMARY,Primary,403.569
+2028,global-ambition,type,PRIMARY,Primary,398.058
+2029,global-ambition,type,PRIMARY,Primary,392.632
+2030,global-ambition,type,PRIMARY,Primary,387.246
+2031,global-ambition,type,PRIMARY,Primary,392.241
+2032,global-ambition,type,PRIMARY,Primary,397.081
+2033,global-ambition,type,PRIMARY,Primary,401.723
+2034,global-ambition,type,PRIMARY,Primary,406.283
+2035,global-ambition,type,PRIMARY,Primary,410.55
+2036,global-ambition,type,PRIMARY,Primary,414.632
+2037,global-ambition,type,PRIMARY,Primary,418.629
+2038,global-ambition,type,PRIMARY,Primary,422.371
+2039,global-ambition,type,PRIMARY,Primary,426.285
+2040,global-ambition,type,PRIMARY,Primary,429.89
+2041,global-ambition,type,PRIMARY,Primary,433.162
+2042,global-ambition,type,PRIMARY,Primary,436.012
+2043,global-ambition,type,PRIMARY,Primary,438.82
+2044,global-ambition,type,PRIMARY,Primary,441.339
+2045,global-ambition,type,PRIMARY,Primary,443.499
+2046,global-ambition,type,PRIMARY,Primary,445.421
+2047,global-ambition,type,PRIMARY,Primary,446.826
+2048,global-ambition,type,PRIMARY,Primary,448.375
+2049,global-ambition,type,PRIMARY,Primary,449.782
+2050,global-ambition,type,PRIMARY,Primary,450.832
+2051,global-ambition,type,PRIMARY,Primary,451.82
+2052,global-ambition,type,PRIMARY,Primary,453.081
+2053,global-ambition,type,PRIMARY,Primary,455.568
+2054,global-ambition,type,PRIMARY,Primary,457.89
+2055,global-ambition,type,PRIMARY,Primary,460.403
+2056,global-ambition,type,PRIMARY,Primary,463.633
+2057,global-ambition,type,PRIMARY,Primary,466.347
+2058,global-ambition,type,PRIMARY,Primary,470.896
+2059,global-ambition,type,PRIMARY,Primary,477.216
+2060,global-ambition,type,PRIMARY,Primary,485.506
+2019,global-ambition,type,SECONDARY,Secondary,29.104
+2020,global-ambition,type,SECONDARY,Secondary,29.217
+2021,global-ambition,type,SECONDARY,Secondary,30.634
+2022,global-ambition,type,SECONDARY,Secondary,33.385
+2023,global-ambition,type,SECONDARY,Secondary,35.437
+2024,global-ambition,type,SECONDARY,Secondary,37.769
+2025,global-ambition,type,SECONDARY,Secondary,40.269
+2026,global-ambition,type,SECONDARY,Secondary,42.963
+2027,global-ambition,type,SECONDARY,Secondary,45.805
+2028,global-ambition,type,SECONDARY,Secondary,48.925
+2029,global-ambition,type,SECONDARY,Secondary,52.297
+2030,global-ambition,type,SECONDARY,Secondary,55.932
+2031,global-ambition,type,SECONDARY,Secondary,60.682
+2032,global-ambition,type,SECONDARY,Secondary,65.798
+2033,global-ambition,type,SECONDARY,Secondary,71.258
+2034,global-ambition,type,SECONDARY,Secondary,77.016
+2035,global-ambition,type,SECONDARY,Secondary,83.144
+2036,global-ambition,type,SECONDARY,Secondary,89.536
+2037,global-ambition,type,SECONDARY,Secondary,96.388
+2038,global-ambition,type,SECONDARY,Secondary,103.673
+2039,global-ambition,type,SECONDARY,Secondary,110.984
+2040,global-ambition,type,SECONDARY,Secondary,118.793
+2041,global-ambition,type,SECONDARY,Secondary,127.115
+2042,global-ambition,type,SECONDARY,Secondary,135.971
+2043,global-ambition,type,SECONDARY,Secondary,145.108
+2044,global-ambition,type,SECONDARY,Secondary,154.77
+2045,global-ambition,type,SECONDARY,Secondary,164.99
+2046,global-ambition,type,SECONDARY,Secondary,175.672
+2047,global-ambition,type,SECONDARY,Secondary,186.988
+2048,global-ambition,type,SECONDARY,Secondary,198.505
+2049,global-ambition,type,SECONDARY,Secondary,210.445
+2050,global-ambition,type,SECONDARY,Secondary,223.157
+2051,global-ambition,type,SECONDARY,Secondary,236.078
+2052,global-ambition,type,SECONDARY,Secondary,249.062
+2053,global-ambition,type,SECONDARY,Secondary,261.125
+2054,global-ambition,type,SECONDARY,Secondary,273.674
+2055,global-ambition,type,SECONDARY,Secondary,286.421
+2056,global-ambition,type,SECONDARY,Secondary,298.676
+2057,global-ambition,type,SECONDARY,Secondary,311.89
+2058,global-ambition,type,SECONDARY,Secondary,323.404
+2059,global-ambition,type,SECONDARY,Secondary,333.397
+2060,global-ambition,type,SECONDARY,Secondary,341.638
+2019,region-action,type,PRIMARY,Primary,430.642
+2020,region-action,type,PRIMARY,Primary,420.314
+2021,region-action,type,PRIMARY,Primary,430.46
+2022,region-action,type,PRIMARY,Primary,439.772
+2023,region-action,type,PRIMARY,Primary,447.725
+2024,region-action,type,PRIMARY,Primary,454.927
+2025,region-action,type,PRIMARY,Primary,462.022
+2026,region-action,type,PRIMARY,Primary,469.138
+2027,region-action,type,PRIMARY,Primary,475.998
+2028,region-action,type,PRIMARY,Primary,483.225
+2029,region-action,type,PRIMARY,Primary,490.549
+2030,region-action,type,PRIMARY,Primary,497.996
+2031,region-action,type,PRIMARY,Primary,504.409
+2032,region-action,type,PRIMARY,Primary,510.829
+2033,region-action,type,PRIMARY,Primary,517.165
+2034,region-action,type,PRIMARY,Primary,523.438
+2035,region-action,type,PRIMARY,Primary,529.709
+2036,region-action,type,PRIMARY,Primary,535.767
+2037,region-action,type,PRIMARY,Primary,541.876
+2038,region-action,type,PRIMARY,Primary,547.856
+2039,region-action,type,PRIMARY,Primary,553.746
+2040,region-action,type,PRIMARY,Primary,559.55
+2041,region-action,type,PRIMARY,Primary,566.913
+2042,region-action,type,PRIMARY,Primary,574.253
+2043,region-action,type,PRIMARY,Primary,581.417
+2044,region-action,type,PRIMARY,Primary,588.46
+2045,region-action,type,PRIMARY,Primary,595.49
+2046,region-action,type,PRIMARY,Primary,602.837
+2047,region-action,type,PRIMARY,Primary,609.867
+2048,region-action,type,PRIMARY,Primary,616.866
+2049,region-action,type,PRIMARY,Primary,623.84
+2050,region-action,type,PRIMARY,Primary,630.763
+2051,region-action,type,PRIMARY,Primary,638.372
+2052,region-action,type,PRIMARY,Primary,646.062
+2053,region-action,type,PRIMARY,Primary,653.824
+2054,region-action,type,PRIMARY,Primary,662.63
+2055,region-action,type,PRIMARY,Primary,671.459
+2056,region-action,type,PRIMARY,Primary,680.124
+2057,region-action,type,PRIMARY,Primary,689.064
+2058,region-action,type,PRIMARY,Primary,697.997
+2059,region-action,type,PRIMARY,Primary,708.275
+2060,region-action,type,PRIMARY,Primary,721.351
+2019,region-action,type,SECONDARY,Secondary,29.104
+2020,region-action,type,SECONDARY,Secondary,29.217
+2021,region-action,type,SECONDARY,Secondary,30.634
+2022,region-action,type,SECONDARY,Secondary,33.31
+2023,region-action,type,SECONDARY,Secondary,35.688
+2024,region-action,type,SECONDARY,Secondary,38.363
+2025,region-action,type,SECONDARY,Secondary,41.228
+2026,region-action,type,SECONDARY,Secondary,44.316
+2027,region-action,type,SECONDARY,Secondary,47.584
+2028,region-action,type,SECONDARY,Secondary,51.166
+2029,region-action,type,SECONDARY,Secondary,55.039
+2030,region-action,type,SECONDARY,Secondary,59.22
+2031,region-action,type,SECONDARY,Secondary,63.541
+2032,region-action,type,SECONDARY,Secondary,68.119
+2033,region-action,type,SECONDARY,Secondary,72.951
+2034,region-action,type,SECONDARY,Secondary,78.051
+2035,region-action,type,SECONDARY,Secondary,83.245
+2036,region-action,type,SECONDARY,Secondary,88.68
+2037,region-action,type,SECONDARY,Secondary,94.475
+2038,region-action,type,SECONDARY,Secondary,100.551
+2039,region-action,type,SECONDARY,Secondary,106.894
+2040,region-action,type,SECONDARY,Secondary,113.485
+2041,region-action,type,SECONDARY,Secondary,120.654
+2042,region-action,type,SECONDARY,Secondary,127.966
+2043,region-action,type,SECONDARY,Secondary,135.72
+2044,region-action,type,SECONDARY,Secondary,143.865
+2045,region-action,type,SECONDARY,Secondary,152.234
+2046,region-action,type,SECONDARY,Secondary,160.613
+2047,region-action,type,SECONDARY,Secondary,169.425
+2048,region-action,type,SECONDARY,Secondary,178.651
+2049,region-action,type,SECONDARY,Secondary,188.192
+2050,region-action,type,SECONDARY,Secondary,198.217
+2051,region-action,type,SECONDARY,Secondary,207.756
+2052,region-action,type,SECONDARY,Secondary,217.553
+2053,region-action,type,SECONDARY,Secondary,227.682
+2054,region-action,type,SECONDARY,Secondary,237.189
+2055,region-action,type,SECONDARY,Secondary,247.091
+2056,region-action,type,SECONDARY,Secondary,257.432
+2057,region-action,type,SECONDARY,Secondary,267.988
+2058,region-action,type,SECONDARY,Secondary,278.949
+2059,region-action,type,SECONDARY,Secondary,289.182
+2060,region-action,type,SECONDARY,Secondary,296.739
