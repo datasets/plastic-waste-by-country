@@ -2,7 +2,7 @@
   "name": "plastic-waste-by-country",
   "title": "Plastic Waste by Country and Region",
   "description": "How much plastic the world uses, throws away, recycles and loses to rivers and seas, by region, with projections to 2060. Only 9% of the 350 million tonnes of plastic waste in 2019 was recycled.",
-  "status": "structured",
+  "status": "monitored",
   "keywords": [
     "plastic waste by country",
     "plastic pollution",
@@ -16,7 +16,7 @@
   ],
   "licenses": [
     {
-      "name": "OECD Terms and Conditions (Data)",
+      "name": "OECD Terms of Use",
       "path": "https://www.oecd.org/en/about/terms-conditions.html"
     }
   ],
@@ -47,8 +47,9 @@
     }
   ],
   "upkeep": {
-    "mode": "frozen",
-    "snapshot": "2026-12-04"
+    "mode": "living",
+    "refresh": "annual",
+    "workflow": ".github/workflows/update.yml"
   },
   "resources": [
     {
@@ -813,7 +814,7 @@
       "description": "Plastic waste that is mismanaged or littered, in million tonnes. China, Other Asia and Other Africa account for half of the 79 million tonnes worldwide. In Other Africa it is 64% of the region's plastic waste, in the United States 4%.",
       "spec": {
         "height": 420,
-        "marginLeft": 210,
+        "marginLeft": 285,
         "x": {
           "tickFormat": ",d",
           "label": "Million tonnes, 2019",
@@ -1103,7 +1104,7 @@
             "x": "year",
             "y": "v",
             "text": "label",
-            "dy": -8,
+            "dy": -14,
             "dx": 0,
             "textAnchor": "end"
           }

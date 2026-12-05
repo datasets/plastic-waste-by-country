@@ -44,4 +44,4 @@ The terms page (https://www.oecd.org/en/about/terms-conditions.html) answers scr
 
 ## Upkeep
 
-This dataset is a frozen snapshot of 4-5 December 2026 (to be confirmed after a test refresh run).
+This dataset is updated when OECD publishes a new vintage of the Global Plastics Outlook data (the current one is from 2022, with estimates to 2019; no new release is announced). A GitHub Actions job (`update.yml`) re-fetches the six OECD dataflows on the 12th of each month. If the data changed, the rebuilt files go to a review branch with an issue, not straight to the main branch, because the figures quoted above and in the chart descriptions need updating and checking first. The job fails, and publishes nothing, if a download fails or the structure changes or the build's consistency checks fail. A test run on a GitHub runner on 5 December 2026 downloaded all six dataflows and found no change. The fetch script calls `curl` because OECD answers Node's built-in `fetch` with HTTP 500 on the larger files. The chart titles, descriptions and labels in `datapackage.json` are hand-written, so update them on each refresh.
