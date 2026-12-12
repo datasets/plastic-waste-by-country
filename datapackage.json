@@ -1,7 +1,7 @@
 {
   "name": "plastic-waste-by-country",
   "title": "Plastic Waste by Country and Region",
-  "description": "How much plastic the world uses, throws away, recycles and loses to rivers and seas, by region, with projections to 2060. Only 9% of the 350 million tonnes of plastic waste in 2019 was recycled.",
+  "description": "Only 9% of the 350 million tonnes of plastic waste the world threw away in 2019 was recycled. How much plastic each region uses, throws away, recycles and loses to rivers and seas, with OECD projections to 2060.",
   "status": "monitored",
   "keywords": [
     "plastic waste by country",
@@ -635,7 +635,7 @@
   "views": [
     {
       "name": "world-plastic-waste",
-      "title": "World plastic waste, 2000 to 2060",
+      "title": "Plastic waste more than doubled in 20 years and could nearly triple by 2060",
       "resourceName": "plastic-waste",
       "specType": "plot",
       "description": "Plastic waste has more than doubled since 2000, from 156 to 353 million tonnes in 2019. OECD's baseline projection has it near 1,000 million tonnes by 2060; under its Global Ambition policy scenario it is about 680, with most of it recycled.",
@@ -808,7 +808,7 @@
     },
     {
       "name": "mismanaged-waste-by-region",
-      "title": "Mismanaged plastic waste by region, 2019",
+      "title": "China, the rest of Asia and Africa account for half the world's mismanaged plastic",
       "resourceName": "regions-2019",
       "specType": "plot",
       "description": "Plastic waste that is mismanaged or littered, in million tonnes. China, Other Asia and Other Africa account for half of the 79 million tonnes worldwide. In Other Africa it is 64% of the region's plastic waste, in the United States 4%.",
@@ -924,7 +924,7 @@
     },
     {
       "name": "plastic-leakage-world",
-      "title": "Plastic leaking into the environment since 1990",
+      "title": "Plastic leaking into the environment has nearly quadrupled since 1990",
       "resourceName": "plastic-leakage",
       "specType": "plot",
       "description": "OECD's estimate of plastic leaking from mismanaged and littered waste rose from 5 to 19 million tonnes between 1990 and 2019. Its projection of macroplastic leakage reaches 38 by 2060 on current policy, and about 1 under Global Ambition. Microplastics add 3 in 2019 (not drawn).",
