@@ -40,10 +40,6 @@
     {
       "title": "OECD, Global Plastics Outlook: Policy Scenarios to 2060 (projections)",
       "path": "https://doi.org/10.1787/aa1edf33-en"
-    },
-    {
-      "title": "OECD Data Explorer SDMX API (how the data were retrieved)",
-      "path": "https://sdmx.oecd.org/public/rest/"
     }
   ],
   "upkeep": {
@@ -808,10 +804,10 @@
     },
     {
       "name": "mismanaged-waste-by-region",
-      "title": "China, the rest of Asia and Africa account for half the world's mismanaged plastic",
+      "title": "Three regions account for half the world's mismanaged plastic: China, Other Asia and Other Africa",
       "resourceName": "regions-2019",
       "specType": "plot",
-      "description": "Plastic waste that is mismanaged or littered, in million tonnes. China, Other Asia and Other Africa account for half of the 79 million tonnes worldwide. In Other Africa it is 64% of the region's plastic waste, in the United States 4%.",
+      "description": "Plastic waste that is mismanaged or littered, in million tonnes. India, North Africa and OECD Asia are counted separately. China, Other Asia and Other Africa account for half of the 79 million tonnes worldwide. In Other Africa it is 64% of the region's plastic waste, in the United States 4%.",
       "spec": {
         "height": 420,
         "marginLeft": 285,
