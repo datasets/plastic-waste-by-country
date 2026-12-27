@@ -805,118 +805,118 @@
     {
       "name": "mismanaged-waste-by-region",
       "title": "Three regions account for half the world's mismanaged plastic: China, Other Asia and Other Africa",
-      "resourceName": "regions-2019",
-      "specType": "plot",
+      "specType": "vega-lite",
       "description": "Plastic waste that is mismanaged or littered, in million tonnes. India, North Africa and OECD Asia are counted separately. China, Other Asia and Other Africa account for half of the 79 million tonnes worldwide. In Other Africa it is 64% of the region's plastic waste, in the United States 4%.",
       "spec": {
-        "height": 420,
-        "marginLeft": 285,
-        "x": {
-          "tickFormat": ",d",
-          "label": "Million tonnes, 2019",
-          "domain": [
-            0,
-            21
-          ]
-        },
-        "y": {
-          "grid": false
-        },
-        "marks": [
+        "width": "container",
+        "height": 540,
+        "transform": [
           {
-            "type": "barX",
-            "x": "mismanaged_or_littered",
-            "y": "region",
-            "fill": "#111827",
-            "sort": "mismanaged_or_littered"
+            "filter": "isValid(datum.mismanaged_or_littered) && datum.mismanaged_or_littered !== ''"
           },
           {
-            "type": "text",
-            "staticData": [
-              {
-                "region": "Canada",
-                "v": 0.474725,
-                "label": "0.5"
-              },
-              {
-                "region": "United States",
-                "v": 2.587695,
-                "label": "2.6"
-              },
-              {
-                "region": "European Union countries in OECD",
-                "v": 2.313658,
-                "label": "2.3"
-              },
-              {
-                "region": "Other OECD America",
-                "v": 2.377575,
-                "label": "2.4"
-              },
-              {
-                "region": "OECD Asia",
-                "v": 0.278673,
-                "label": "0.3"
-              },
-              {
-                "region": "Non-European Union countries in OECD Europe",
-                "v": 1.352447,
-                "label": "1.4"
-              },
-              {
-                "region": "European Union non-OECD countries",
-                "v": 0.263721,
-                "label": "0.3"
-              },
-              {
-                "region": "Other non-OECD Eurasia",
-                "v": 6.610657,
-                "label": "6.6"
-              },
-              {
-                "region": "China (People’s Republic of)",
-                "v": 17.702494,
-                "label": "17.7"
-              },
-              {
-                "region": "India",
-                "v": 8.558165,
-                "label": "8.6"
-              },
-              {
-                "region": "Latin America",
-                "v": 8.159869,
-                "label": "8.2"
-              },
-              {
-                "region": "Middle East and North Africa",
-                "v": 6.732529,
-                "label": "6.7"
-              },
-              {
-                "region": "Other Africa",
-                "v": 10.335598,
-                "label": "10.3"
-              },
-              {
-                "region": "Australia and New Zealand",
-                "v": 0.127853,
-                "label": "0.1"
-              },
-              {
-                "region": "Other Asia",
-                "v": 11.45402,
-                "label": "11.5"
-              }
-            ],
-            "x": "v",
-            "y": "region",
-            "text": "label",
-            "textAnchor": "start",
-            "dx": 4
+            "calculate": "toNumber(datum.mismanaged_or_littered)",
+            "as": "v"
+          },
+          {
+            "calculate": "format(datum.v, '.1f') + ''",
+            "as": "t"
+          },
+          {
+            "calculate": "0",
+            "as": "zero"
           }
-        ]
-      }
+        ],
+        "encoding": {
+          "y": {
+            "field": "region",
+            "type": "nominal",
+            "sort": {
+              "field": "v",
+              "op": "max",
+              "order": "descending"
+            },
+            "axis": null
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "height": 12,
+              "yOffset": 8
+            },
+            "encoding": {
+              "x": {
+                "field": "v",
+                "type": "quantitative",
+                "axis": null,
+                "scale": {
+                  "domain": [
+                    0,
+                    21.6
+                  ],
+                  "nice": false
+                }
+              },
+              "color": {
+                "condition": {
+                  "test": "indexof(['Other Asia','Other Africa'], datum.region) >= 0 || indexof(datum.region,'China') == 0",
+                  "value": "#f97316"
+                },
+                "value": "#9ca3af"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dy": -7,
+              "fontSize": 13,
+              "color": "#111827",
+              "limit": 520
+            },
+            "encoding": {
+              "x": {
+                "field": "zero",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "region"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "align": "left",
+              "dx": 5,
+              "dy": 8,
+              "fontSize": 13,
+              "fontWeight": "bold",
+              "color": "#111827"
+            },
+            "encoding": {
+              "x": {
+                "field": "v",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "t"
+              }
+            }
+          }
+        ],
+        "config": {
+          "view": {
+            "stroke": null
+          }
+        }
+      },
+      "resources": [
+        "regions-2019"
+      ]
     },
     {
       "name": "plastic-leakage-world",
